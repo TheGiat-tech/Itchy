@@ -63,7 +63,9 @@ export function localCalendar(date=new Date()) {
  return {date:parts.year+"-"+parts.month+"-"+parts.day,year:Number(parts.year),month:Number(parts.month),day:Number(parts.day)};
 }
 export function weeklyTopic(date=new Date(), used=new Set()) {
- const d=localCalendar(date), choices=seasonal[d.month-1], offset=Math.floor((d.day-1)/7)%choices.length;
+ const d=localCalendar(date), base=seasonal[d.month-1];
+ const choices=[...base,[base[0][0]+"-inspection",base[0][1],"בדיקה מעשית של סימנים מוקדמים בדירה שכורה; החלטה אם נדרש איש מקצוע"],[base[1][0]+"-building",base[1][1],"מניעה בשטח המשותף בבניין והבחנה בין אחריות הדייר לרשות המקומית"]];
+ const offset=Math.floor((d.day-1)/7)%choices.length;
  for(let i=0;i<choices.length;i++){
    const [slug,name,angle]=choices[(offset+i)%choices.length];
    const id="season-"+d.year+"-"+slug;
@@ -122,7 +124,7 @@ async function generate(topic,prior){
  const sources=reliableSources(draft.grounding);
  const parsed=json(draft.text);
  validateDraft(parsed,prior);
- const reviewPrompt=policy+"\nAct as a critical independent editor, not the author. Independently research using Google Search and verify species, Israeli occurrence, health/safety, season, legality, factual claims, originality of wording, usefulness and that the title matches. Reject generic repetitive content and invented information. Check the image brief corresponds to the exact article rather than generic species picture. Return JSON only {pass:boolean,score:number,reason:string}; pass only if all material claims verified and score >= 90/100. Topic: "+JSON.stringify(topic)+"\nDraft: "+JSON.stringify(parsed)+"\nGrounded source titles: "+JSON.stringify(sources.map(s=>s.title));
+ const reviewPrompt=policy+"\nAct as a critical independent editor, not the author. Independently research using Google Search and verify species, Israeli occurrence, health/safety, season, legality, factual claims, originality of wording, usefulness and that the title matches. Reject generic repetitive content and invented information. Check the image brief corresponds to the exact article rather than generic species picture. Return JSON only {pass:boolean,score:number,reason:string,findings:string[]}; include independently researched factual findings to support the review; pass only if all material claims verified and score >= 90/100. Topic: "+JSON.stringify(topic)+"\nDraft: "+JSON.stringify(parsed)+"\nGrounded source titles: "+JSON.stringify(sources.map(s=>s.title));
  const review=await request(reviewer,[{text:reviewPrompt}],{tools:[{google_search:{}}]});
  const reviewSources=reliableSources(review.grounding);
  const verdict=json(review.text);
