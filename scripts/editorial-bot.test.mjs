@@ -30,7 +30,8 @@ test("reject short drafts, HTML and generic image prompts",()=>{
 
 test("authored manuscripts have valid distinct text, image briefs and catalog IDs",()=>{
  const drafts=authoredDrafts(), ids=new Set(seedPlan().map(t=>t.id)), previous=[];
- assert.ok(drafts.size>=8);
+ assert.equal(drafts.size,ids.size,"Every planned guide must have a complete authored manuscript");
+ for(const id of ids) assert.ok(drafts.has(id),id+" missing manuscript");
  for(const [id,d] of drafts){
   assert.ok(ids.has(id),id+" not in catalog");
   assert.ok(Array.isArray(d.sources)&&d.sources.length>=2,id+" missing sources");
