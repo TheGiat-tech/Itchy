@@ -1,12 +1,11 @@
 name: 🤖 Generate Daily Article
 
 on:
-  schedule:
-    - cron: '0 8 * * *'
   workflow_dispatch:
 
 jobs:
   generate-article:
+    if: ${{ false }} # paused during editorial rebuild
     runs-on: ubuntu-latest
     permissions:
       contents: write
