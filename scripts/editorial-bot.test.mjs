@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {inventory,seedPlan,localCalendar,weeklyTopic,similarity,validateDraft} from "./editorial-bot.mjs";
+import {inventory,seedPlan,localCalendar,weeklyTopic,similarity,validateDraft,authoredDrafts} from "./editorial-bot.mjs";
 test("catalog has exactly two distinct angles per pest",()=>{
  const catalog=inventory(), plan=seedPlan(catalog);
  assert.ok(catalog.length>=20);
@@ -26,4 +26,17 @@ test("reject short drafts, HTML and generic image prompts",()=>{
  assert.throws(()=>validateDraft({...valid,imageBrief:"ant"}));
  assert.throws(()=>validateDraft(valid,[{title:"כותרת אחרת",body:valid.body}]));
  assert.equal(similarity(valid.body,valid.body),1);
+});
+
+test("authored manuscripts have valid distinct text, image briefs and catalog IDs",()=>{
+ const drafts=authoredDrafts(), ids=new Set(seedPlan().map(t=>t.id)), previous=[];
+ assert.ok(drafts.size>=8);
+ for(const [id,d] of drafts){
+  assert.ok(ids.has(id),id+" not in catalog");
+  assert.ok(Array.isArray(d.sources)&&d.sources.length>=2,id+" missing sources");
+  assert.ok(d.sources.every(s=>s[1].startsWith("https://")));
+  assert.equal(validateDraft(d,previous),true,id);
+  previous.push(d);
+ }
+ console.log("Authored manuscript coverage: "+drafts.size+"/"+ids.size);
 });
