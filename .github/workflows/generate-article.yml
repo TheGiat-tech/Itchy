@@ -22,6 +22,7 @@ on:
       - 'content/editorial-authored/**'
       - 'content/pests/**'
       - '.github/workflows/generate-article.yml'
+      - '.github/workflows/fix-article-images.yml'
       - 'app/page.tsx'
       - 'lib/mdx.ts'
 concurrency:
