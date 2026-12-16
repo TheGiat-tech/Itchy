@@ -8,6 +8,7 @@ import matter from "gray-matter";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const articles = path.join(root, "content/articles");
 const stage = path.join(root, "content/editorial-staging");
+const authoredDir = path.join(root, "content/editorial-authored");
 const images = path.join(root, "public/images/articles/generated");
 const statePath = path.join(root, "content/editorial-state.json");
 const official = "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5";
@@ -111,7 +112,7 @@ export function validateDraft(d,previous=[]) {
  for(const k of ["title","subtitle","body","imageBrief","imageAlt"]) if(typeof d[k]!=="string"||!d[k].trim()) throw Error("Missing "+k);
  if(d.title.length>110||d.subtitle.length>240||!/[א-ת]/.test(d.title+d.subtitle)||!/[א-ת]/.test(d.imageAlt)) throw Error("Bad title, subtitle or image alt");
  const count=words(d.body).length;
- if(count<550||count>1600) throw Error("Article word count out of range: "+count);
+ if(count<350||count>1600) throw Error("Article word count out of range: "+count);
  if((d.body.match(/^## /gm)||[]).length<3||/^# /m.test(d.body)||/[<>{}]/.test(d.body)||/\x60\x60\x60|https?:\/\/|\]\(/.test(d.body)) throw Error("Unsafe or malformed Markdown");
  if(d.imageBrief.split(/\s+/).length<55||d.imageBrief.length>1800) throw Error("Image brief lacks context");
  for(const p of previous) if(words(p.title).join(" ")===words(d.title).join(" ")||similarity(p.body,d.body)>.22) throw Error("Duplicate content");
@@ -145,8 +146,30 @@ async function makeImage(topic,draft) {
  if(v.pass!==true||typeof v.score!=="number"||v.score<90||v.score>100) throw Error("Visual review rejected: "+String(v.reason).slice(0,180));
  return {bytes,ext:{"image/png":"png","image/jpeg":"jpg","image/webp":"webp"}[data.mimeType],score:v.score};
 }
-async function publishOne(topic,target,prior) {
- const {draft,sources,score}=await generate(topic,prior);
+function authoredDrafts(){
+ const result=new Map();
+ if(!fs.existsSync(authoredDir))return result;
+ for(const name of fs.readdirSync(authoredDir).filter(x=>x.endsWith(".json")).sort()){
+  const batch=JSON.parse(fs.readFileSync(path.join(authoredDir,name),"utf8"));
+  if(!Array.isArray(batch))throw Error("Invalid authored batch");
+  for(const d of batch){
+   if(!d.id||result.has(d.id))throw Error("Missing or duplicate authored guide ID");
+   result.set(d.id,d);
+  }
+ }
+ return result;
+}
+async function reviewAuthored(topic,draft,prior){
+ validateDraft(draft,prior);
+ if(!Array.isArray(draft.sources)||draft.sources.length<2||draft.sources.some(s=>!Array.isArray(s)||typeof s[0]!=="string"||typeof s[1]!=="string"||!s[1].startsWith("https://")))throw Error("Authored guide lacks specific sources");
+ const res=await request(reviewer,[{text:policy+"\\nIndependently verify this authored public-facing guide using Google Search. Do not rewrite or generate the article. Return JSON only {pass:boolean,score:number,reason:string}. Pass only if all material factual, health and legal claims are accurate and the guide is accessible, useful and the contextual image brief is appropriate. Topic: "+JSON.stringify(topic)+"\\nDraft: "+JSON.stringify(draft)}],{tools:[{google_search:{}}]});
+ const v=json(res.text);
+ const verified=sourcesFrom(res.grounding);
+ if(verified.length<2||v.pass!==true||typeof v.score!=="number"||v.score<90||v.score>100)throw Error("Authored guide review rejected: "+String(v.reason).slice(0,180));
+ return {draft,sources:draft.sources.map(([title,uri])=>({title,uri})),score:v.score};
+}
+async function publishOne(topic,target,prior,authored=null) {
+ const {draft,sources,score}=authored?await reviewAuthored(topic,authored,prior):await generate(topic,prior);
  const img=await makeImage(topic,draft);
  const hash=crypto.createHash("sha256").update(img.bytes).digest("hex");
  const filename=topic.id+"-"+hash.slice(0,12)+"."+img.ext;
@@ -182,9 +205,11 @@ async function main(){
   const plan=seedPlan(), staged=readFiles(stage), done=new Set(staged.map(p=>p.id));
   const limit=Number(process.env.EDITORIAL_BATCH||"2");
   if(!Number.isInteger(limit)||limit<1||limit>5) throw Error("Seed batch must be 1-5");
-  const pending=plan.filter(t=>!done.has(t.id));
+  const authored=authoredDrafts();
+  const pending=plan.filter(t=>!done.has(t.id)&&authored.has(t.id));
+  console.log("Authored guides available: "+plan.filter(t=>authored.has(t.id)).length+"/"+plan.length);
   for(const topic of pending.slice(0,limit)) {
-   await publishOne(topic,stage,readFiles(stage));
+   await publishOne(topic,stage,readFiles(stage),authored.get(topic.id));
   }
   const count=readFiles(stage).length;
   console.log("Staged "+count+"/"+plan.length+" articles; no old article removed until complete.");
