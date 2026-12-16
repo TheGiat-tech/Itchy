@@ -1,10 +1,11 @@
-name: 🖼️ Fix Article Images
+name: Legacy stock-image repair (disabled)
 
 on:
   workflow_dispatch:
 
 jobs:
   fix-images:
+    if: ${{ false }} # Original editorial illustrations must not be replaced with stock images.
     runs-on: ubuntu-latest
     permissions:
       contents: write
