@@ -35,7 +35,7 @@ export function inventory() {
  for (const file of fs.readdirSync(dir).filter(f=>/\.mdx?$/.test(f)).sort()) {
    const slug=file.replace(/\.mdx?$/,"");
    const d=matter(fs.readFileSync(path.join(dir,file),"utf8")).data;
-   if (d.title) records.set(slug,{slug,name:String(d.title).split(" (")[0],latin:String(d.titleLatin||""),category:String(d.category||"other")});
+   if (d.title) records.set(slug,{slug,name:String(d.titleHebrew||d.title).split(" (")[0],latin:String(d.titleLatin||d.scientificName||""),category:String(d.category||"other")});
  }
  for (const [slug,name,latin,category] of extras) if (!records.has(slug)) records.set(slug,{slug,name,latin,category});
  return [...records.values()].sort((a,b)=>a.slug.localeCompare(b.slug));
