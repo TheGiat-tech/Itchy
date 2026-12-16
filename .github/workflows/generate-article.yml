@@ -1,42 +1,72 @@
-name: 🤖 Generate Daily Article
-
+name: Itchy editorial publishing
 on:
+  schedule:
+    - cron: '0 8 * * 0'
+    - cron: '0 5 * * *'
   workflow_dispatch:
-
+    inputs:
+      mode:
+        description: 'seed = build replacement library; weekly = publish one seasonal article'
+        type: choice
+        options: [seed, weekly]
+        default: seed
+      batch:
+        description: 'Seed articles per run (1–5)'
+        type: choice
+        options: ['1', '2', '3', '4', '5']
+        default: '2'
+  pull_request:
+    paths:
+      - 'scripts/editorial-bot.mjs'
+      - 'scripts/editorial-bot.test.mjs'
+      - '.github/workflows/generate-article.yml'
+      - 'app/page.tsx'
+      - 'lib/mdx.ts'
+concurrency:
+  group: itchy-editorial-${{ github.event_name == 'pull_request' && github.ref || 'publication' }}
+  cancel-in-progress: false
 jobs:
-  generate-article:
-    if: ${{ false }} # paused during editorial rebuild
+  validate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node --check scripts/editorial-bot.mjs && node --test scripts/editorial-bot.test.mjs
+      - run: npx tsc --noEmit
+  publish:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && (github.event.schedule != '0 5 * * *' || vars.EDITORIAL_AUTO_SEED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
     permissions:
       contents: write
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js 24
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
         with:
           node-version: '24'
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Generate daily article
+      - run: npm ci
+      - name: Research, write, verify and generate original image
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          GENERATE_ARTICLE_IMAGES: ${{ vars.GENERATE_ARTICLE_IMAGES }}
+          EDITORIAL_TEXT_MODEL: ${{ vars.EDITORIAL_TEXT_MODEL }}
+          EDITORIAL_REVIEW_MODEL: ${{ vars.EDITORIAL_REVIEW_MODEL }}
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: node scripts/daily-bot.mjs
-
-      - name: Commit and push generated article
+          EDITORIAL_MODE: ${{ inputs.mode || (github.event.schedule == '0 5 * * *' && 'seed' || 'weekly') }}
+          EDITORIAL_BATCH: ${{ inputs.batch || '5' }}
+        run: node scripts/editorial-bot.mjs
+      - name: Verify generated site before committing
+        run: npm run build
+      - name: Commit validated content and local image files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add content/articles/ scripts/pointer.json
-          if [ -d public/images/articles/generated ]; then
-            git add public/images/articles/generated/
-          fi
-          git diff --cached --quiet || (git commit -m "🤖 Auto-generated daily article" && git push origin ${{ github.event.repository.default_branch }})
+          git add -A -- content public/images/articles/
+          git diff --cached --quiet || (git commit -m "Itchy: validated editorial content" && git push origin HEAD)
