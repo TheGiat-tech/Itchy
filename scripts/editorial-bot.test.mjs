@@ -1,0 +1,29 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {inventory,seedPlan,localCalendar,weeklyTopic,similarity,validateDraft} from "./editorial-bot.mjs";
+test("catalog has exactly two distinct angles per pest",()=>{
+ const catalog=inventory(), plan=seedPlan(catalog);
+ assert.ok(catalog.length>=20);
+ assert.equal(plan.length,catalog.length*2);
+ assert.equal(new Set(plan.map(x=>x.id)).size,plan.length);
+ for(const p of catalog) assert.equal(plan.filter(x=>x.slug===p.slug).length,2);
+});
+test("Israel date, seasonal variation and non-repetition",()=>{
+ assert.equal(localCalendar(new Date("2026-12-31T22:30:00Z")).date,"2027-01-01");
+ const date=new Date("2026-12-16T12:00:00Z");
+ const first=weeklyTopic(date), used=new Set([first.id]);
+ assert.equal(first.season,12);
+ assert.notEqual(weeklyTopic(date,used).id,first.id);
+ for(let i=0;i<4;i++)used.add(weeklyTopic(date,used).id);
+ assert.equal(weeklyTopic(date,used),null);
+ assert.notEqual(weeklyTopic(new Date("2026-07-16T12:00:00Z")).slug,first.slug);
+});
+test("reject short drafts, HTML and generic image prompts",()=>{
+ const valid={title:"נמלים במטבח",subtitle:"זיהוי סימנים ומניעה בבית",imageAlt:"נמלים ליד הכיור במטבח",imageBrief:Array(70).fill("context").join(" "),body:"## זיהוי\n"+Array(200).fill("בדיקת סימנים במטבח").join(" ")+"\n## מניעה\nתוכן\n## טיפול\nתוכן"};
+ assert.equal(validateDraft(valid),true);
+ assert.throws(()=>validateDraft({...valid,body:"קצר"}));
+ assert.throws(()=>validateDraft({...valid,body:valid.body+"<script>"}));
+ assert.throws(()=>validateDraft({...valid,imageBrief:"ant"}));
+ assert.throws(()=>validateDraft(valid,[{title:"כותרת אחרת",body:valid.body}]));
+ assert.equal(similarity(valid.body,valid.body),1);
+});
