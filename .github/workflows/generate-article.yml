@@ -70,7 +70,8 @@ jobs:
           EDITORIAL_BATCH: ${{ inputs.batch || '5' }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "push" ]; then
-            export EDITORIAL_BATCH="$(node -e 'const x=require("./.github/editorial-seed-request.json"); if (!Number.isInteger(x.batch)||x.batch<1||x.batch>5) process.exit(1); process.stdout.write(String(x.batch))')"
+            EDITORIAL_BATCH="$(node -e 'const x=require("./.github/editorial-seed-request.json"); if (!Number.isInteger(x.batch)||x.batch<1||x.batch>5) process.exit(1); process.stdout.write(String(x.batch))')"
+            export EDITORIAL_BATCH
           fi
           node scripts/editorial-bot.mjs
       - name: Verify generated site before committing
