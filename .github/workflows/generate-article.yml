@@ -19,6 +19,8 @@ on:
     paths:
       - 'scripts/editorial-bot.mjs'
       - 'scripts/editorial-bot.test.mjs'
+      - 'content/editorial-authored/**'
+      - 'content/pests/**'
       - '.github/workflows/generate-article.yml'
       - 'app/page.tsx'
       - 'lib/mdx.ts'
