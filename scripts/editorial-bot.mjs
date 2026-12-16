@@ -11,6 +11,7 @@ const stage = path.join(root, "content/editorial-staging");
 const authoredDir = path.join(root, "content/editorial-authored");
 const images = path.join(root, "public/images/articles/generated");
 const statePath = path.join(root, "content/editorial-state.json");
+const seedReportPath = path.join(root, "content/editorial-seed-status.json");
 const official = "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5";
 const key = process.env.GEMINI_API_KEY;
 const writer = process.env.EDITORIAL_TEXT_MODEL || "gemini-2.5-flash";
@@ -194,6 +195,9 @@ function installSeed(plan){
  for(const p of staged) fs.renameSync(path.join(stage,p.id+".mdx"),path.join(articles,p.id+".mdx"));
  fs.writeFileSync(statePath,JSON.stringify(state,null,2)+"\n");
 }
+export function seedQueue(plan, done, authored, failures={}){
+ return plan.filter(t=>!done.has(t.id)&&authored.has(t.id)).sort((a,b)=>(failures[a.id]?.attempts||0)-(failures[b.id]?.attempts||0));
+}
 async function main(){
  const mode=process.env.EDITORIAL_MODE||"weekly";
  if(!["seed","weekly"].includes(mode)) throw Error("Invalid editorial mode");
@@ -201,18 +205,30 @@ async function main(){
  if(active&&mode==="seed"){console.log("Seed already activated.");return;}
  if(!active&&mode==="weekly"){console.log("Seed not activated; weekly publication skipped.");return;}
  if(!imageModel) throw Error("GEMINI_IMAGE_MODEL must be explicitly configured; no fallback or unapproved model.");
+ if(!key) throw Error("GEMINI_API_KEY is missing");
  if(mode==="seed"){
   const plan=seedPlan(), staged=readFiles(stage), done=new Set(staged.map(p=>p.id));
   const limit=Number(process.env.EDITORIAL_BATCH||"2");
   if(!Number.isInteger(limit)||limit<1||limit>5) throw Error("Seed batch must be 1-5");
   const authored=authoredDrafts();
-  const pending=plan.filter(t=>!done.has(t.id)&&authored.has(t.id));
-  console.log("Authored guides available: "+plan.filter(t=>authored.has(t.id)).length+"/"+plan.length);
+  if(authored.size!==plan.length||plan.some(t=>!authored.has(t.id))) throw Error("Incomplete authored inventory");
+  const report=fs.existsSync(seedReportPath)?JSON.parse(fs.readFileSync(seedReportPath,"utf8")):{failures:{}};
+  const failures=report.failures||{};
+  const pending=seedQueue(plan,done,authored,failures);
+  console.log("Authored guides available: "+plan.length+"/"+plan.length);
+  // A rejected manuscript or image must not silently publish or block unrelated guides.
   for(const topic of pending.slice(0,limit)) {
-   await publishOne(topic,stage,readFiles(stage),authored.get(topic.id));
+   try {
+    await publishOne(topic,stage,readFiles(stage),authored.get(topic.id));
+    delete failures[topic.id];
+   } catch(err) {
+    failures[topic.id]={attempts:(failures[topic.id]?.attempts||0)+1,reason:String(err.message||err).slice(0,240)};
+    console.log("::warning::Editorial seed rejected "+topic.id+": "+failures[topic.id].reason.replace(/[\r\n]/g," "));
+   }
   }
   const count=readFiles(stage).length;
-  console.log("Staged "+count+"/"+plan.length+" articles; no old article removed until complete.");
+  fs.writeFileSync(seedReportPath,JSON.stringify({authored:authored.size,staged:count,total:plan.length,failures,updatedAt:localCalendar().date},null,2)+"\n");
+  console.log("Staged "+count+"/"+plan.length+" articles; "+Object.keys(failures).length+" recorded rejections; no old article removed until complete.");
   if(count===plan.length) installSeed(plan);
  } else {
   const prior=readFiles(articles), today=localCalendar().date;
