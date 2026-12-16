@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {inventory,seedPlan,localCalendar,weeklyTopic,similarity,validateDraft,authoredDrafts} from "./editorial-bot.mjs";
+import {inventory,seedPlan,localCalendar,weeklyTopic,similarity,validateDraft,authoredDrafts,seedQueue} from "./editorial-bot.mjs";
 test("catalog has exactly two distinct angles per pest",()=>{
  const catalog=inventory(), plan=seedPlan(catalog);
  assert.ok(catalog.length>=20);
@@ -40,4 +40,9 @@ test("authored manuscripts have valid distinct text, image briefs and catalog ID
   previous.push(d);
  }
  console.log("Authored manuscript coverage: "+drafts.size+"/"+ids.size);
+});
+
+test("seed retries cannot block untouched authored guides",()=>{
+ const plan=["a","b","c","d","e"].map(id=>({id})), done=new Set(["d"]), authored=new Map(plan.map(t=>[t.id,{}]));
+ assert.deepEqual(seedQueue(plan,done,authored,{a:{attempts:3},b:{attempts:1}}).map(t=>t.id),["c","e","b","a"]);
 });
