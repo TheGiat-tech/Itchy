@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import fs from "fs";
 import path from "path";
 import Footer from "@/components/Footer";
 import SearchBar from "@/components/SearchBar";
 import CategoryGrid from "@/components/CategoryGrid";
 import SeasonalPestsSlider from "@/components/SeasonalPestsSlider";
-import { getAllPests } from "@/lib/mdx"; 
+import { getAllPests, getAllArticles, getArticleDisplayTitle, getPostImage } from "@/lib/mdx"; 
 
 export const metadata: Metadata = {
   title: "Itchy – אנציקלופדיית המזיקים של ישראל",
@@ -16,30 +15,6 @@ export const metadata: Metadata = {
 };
 
 export const revalidate = 60; 
-
-// 4 הכתבות בצד - עם המלל, התמונות והקישורים הנכונים לפי הסדר שביקשת
-const FIXED_SIDEBAR_POSTS = [
-  {
-    title: "יתוש האנופלס (Anopheles) – המדריך המלא",
-    slug: "anopheles-mosquito",
-    img: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Anopheles_stephensi.jpeg/960px-Anopheles_stephensi.jpeg"
-  },
-  {
-    title: "אורי כדורי (טחבית גלגולית) – האם הוא מזיק?",
-    slug: "armadillidium-vulgare-pill-bug",
-    img: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Armadillidium_vulgare_male.jpg/960px-Armadillidium_vulgare_male.jpg"
-  },
-  {
-    title: "יתוש הנמר האסיאתי – איך להתמודד עם המטרד",
-    slug: "asian-tiger-mosquito",
-    img: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/CDC-Gathany-Aedes-albopictus-1.jpg/960px-CDC-Gathany-Aedes-albopictus-1.jpg"
-  },
-  {
-    title: "פשפש המיטה – זיהוי, מניעה ודרכי טיפול יעילות",
-    slug: "bed-bug",
-    img: "https://upload.wikimedia.org/wikipedia/commons/3/35/Bed_bug%2C_Cimex_lectularius_%289627010587%29.jpg"
-  }
-];
 
 // 4 המוצרים הנבחרים מחנות Shopify/Zurmarket
 const SHOP_PRODUCTS = [
@@ -113,15 +88,21 @@ function getRandomTips(count: number): string[] {
 export default async function HomePage() {
   const allPests: any[] = getAllPests() || [];
 
-  // קיבוע הנתונים של הכתבה הראשית באופן ישיר כדי למנוע בעיות שליפה מה-MDX
-  const heroPost = {
-    titleHebrew: "אל תקראו למדביר לפני שתקראו את זה!",
-    subtitle: "טעויות של מאות שקלים שרוב הישראלים עושים בכל קיץ, ואיך אתם יכולים לפתור את רוב בעיות המזיקים בבית לגמרי בעצמכם, עם חומרים נכונים ובחצי מחיר.",
-    category: "מדריך זיהוי",
-    image: "/images/articles/dont-call-exterminator.jfif",
-    fixedUrl: "/articles/hero-article" // כתובת קיימת בפועל לפי קובץ התוכן
-  };
-  
+  const recent = getAllArticles().slice(0, 5);
+  const hero = recent[0];
+  const heroPost = hero ? {
+    titleHebrew: getArticleDisplayTitle(hero.frontmatter),
+    subtitle: hero.frontmatter.subtitle || hero.frontmatter.description || "",
+    category: hero.frontmatter.category || "מדריכים",
+    image: getPostImage(hero.frontmatter, hero.slug),
+    fixedUrl: "/articles/" + hero.slug
+  } : null;
+  const sidebarPosts = recent.slice(1).map(post => ({
+    title: getArticleDisplayTitle(post.frontmatter),
+    slug: post.slug,
+    img: getPostImage(post.frontmatter, post.slug)
+  }));
+
   // מינים פולשים לרצועה התחתונה
   let invasivePests = allPests.filter(p => p.category === "מינים פולשים" || p.pestType === "פולש").slice(0, 4);
   if (invasivePests.length === 0 && allPests.length > 4) {
@@ -167,16 +148,10 @@ export default async function HomePage() {
           
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             
-            {/* הכתבה הגדולה קבועה בדף הבית - מתוקנת ומקושרת ישירות בצורה קשיחה */}
-            <div className="lg:col-span-2 bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-shadow">
+            {/* Latest published article */}
+            {heroPost && <div className="lg:col-span-2 bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-shadow">
               <div className="relative h-64 sm:h-[420px] w-full bg-gray-100">
-                <Image 
-                  src={heroPost.image} 
-                  alt={heroPost.titleHebrew} 
-                  fill 
-                  className="object-cover"
-                  priority
-                />
+                <img src={heroPost.image} alt={heroPost.titleHebrew} className="w-full h-full object-cover" />
               </div>
               <div className="p-6">
                 <div className="mb-2">
@@ -199,12 +174,12 @@ export default async function HomePage() {
                   </Link>
                 </div>
               </div>
-            </div>
+            </div>}
 
             {/* הכתבות בצד */}
             <div className="space-y-4">
               <h3 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">עדכונים אחרונים</h3>
-              {FIXED_SIDEBAR_POSTS.map((post, idx) => (
+              {sidebarPosts.map((post, idx) => (
                 <div key={idx} className="flex gap-4 bg-white p-3 rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
                   <div className="relative w-20 h-20 flex-shrink-0 rounded-md overflow-hidden bg-gray-50 border border-gray-100">
                     <img 
@@ -214,7 +189,7 @@ export default async function HomePage() {
                     />
                   </div>
                   <div className="flex flex-col justify-between py-1 flex-1">
-                    <Link href={`/pests/${post.slug}`}>
+                    <Link href={`/articles/${post.slug}`}>
                       <h4 className="font-bold text-sm text-gray-900 hover:text-orange-600 line-clamp-2 transition-colors leading-snug cursor-pointer">
                         {post.title}
                       </h4>
