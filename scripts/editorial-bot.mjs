@@ -146,7 +146,7 @@ async function makeImage(topic,draft) {
  if(v.pass!==true||typeof v.score!=="number"||v.score<90||v.score>100) throw Error("Visual review rejected: "+String(v.reason).slice(0,180));
  return {bytes,ext:{"image/png":"png","image/jpeg":"jpg","image/webp":"webp"}[data.mimeType],score:v.score};
 }
-function authoredDrafts(){
+export function authoredDrafts(){
  const result=new Map();
  if(!fs.existsSync(authoredDir))return result;
  for(const name of fs.readdirSync(authoredDir).filter(x=>x.endsWith(".json")).sort()){
@@ -217,7 +217,7 @@ async function main(){
  } else {
   const prior=readFiles(articles), today=localCalendar().date;
   const last=prior.filter(p=>p.id.startsWith("season-")).map(p=>String(p.data.date)).sort().at(-1);
-  if(last&&(Date.parse(today)-Date.parse(last))<6*86400000){console.log("Weekly publication already occurred.");return;}
+  if(last&&(Date.parse(today)-Date.parse(last))<7*86400000){console.log("Weekly publication already occurred.");return;}
   const topic=weeklyTopic(new Date(),new Set(prior.map(p=>p.id)));
   if(!topic){console.log("No distinct seasonal topic available.");return;}
   await publishOne(topic,articles,prior);
