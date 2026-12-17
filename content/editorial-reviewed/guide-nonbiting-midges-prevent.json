@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-nonbiting-midges-prevent",
+  "draftSha256": "82ce2dd1c324db5957add3f294d2c20227f3bd25396ea23529e9d244136d1eee",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli study of aquatic Chironomidae and environmental health guidance support nuisance around water and lights; reviewed screen and targeted light reduction without indiscriminate treatment of water.",
+    "sources": [
+      [
+        "מחקר ישראלי – ימשושים ומפגעים בסביבת מאגרי שפכים",
+        "https://pubmed.ncbi.nlm.nih.gov/12831126/"
+      ],
+      [
+        "הרשות לבריאות סביבתית בהונג קונג – ימשושים שאינם עוקצים",
+        "https://www.fehd.gov.hk/english/pestcontrol/pest-blood.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Evening balcony near water, closed screened door and downward-directed warm external lamp, clean natural setting without visible flying insects.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Evening balcony near water, closed screened door and downward-directed warm external lamp, clean natural setting without visible flying insects.",
+      "limitations": "Prevention context only; fixture design does not establish a measured illumination or guaranteed reduction.",
+      "imageSha256": "72678026bb339c3da75c9e546f1bb704fed7e742cab3229c877950fde0b3a78e"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one original photorealistic landscape 16:9 article image for Itchy Israel. Evening on a modest Israeli apartment balcony with an intact tightly fitting insect screen sliding door and low shielded outdoor warm amber lamp clearly aimed downward at floor rather than open sky; dark vegetation and a freshwater pond far in the distance. Credible modern Israeli building, no person required, everyday lighting, low nuisance rather than infestation. No visible insects or other arthropods, no exaggeration, no chemicals, no text or logos. Sharp realistic architecture and mesh.",
+    "sha256": "72678026bb339c3da75c9e546f1bb704fed7e742cab3229c877950fde0b3a78e",
+    "path": "/images/articles/generated/guide-nonbiting-midges-prevent-72678026bb33.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-stable-fly-prevent",
+  "draftSha256": "608e3557b891644f26182c73dab02a09a1cb08653838c6aa720f2b86d13eebb4",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula and Merck link stable fly breeding with moist decaying plant material and other organic substrates, supporting source reduction and professional assessment rather than reliance on adult killing.",
+    "sources": [
+      [
+        "קוטיקולה – זבוב השוקיים",
+        "https://www.cuticula.co.il/זבוב-השוקיים-stomoxys-calcitrans/"
+      ],
+      [
+        "Merck Veterinary Manual – זבוב השוקיים",
+        "https://www.merckvetmanual.com/integumentary-system/flies/stable-flies"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Rural garden seating beside a fresh pile of cut green grass and separate closed compost bin, showing the possible breeding-risk context without a depicted fly.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Rural garden seating beside a fresh pile of cut green grass and separate closed compost bin, showing the possible breeding-risk context without a depicted fly.",
+      "limitations": "Potential source illustration only; the image cannot establish moisture, infestation or presence of larvae.",
+      "imageSha256": "42b59f01462e58c5311d330aeba7b1acad778086e036434e16d23e7fa585718c"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one original photorealistic landscape horizontal 16:9 editorial photograph of an Israeli rural home garden patio: ordinary outdoor chairs set well away from a small damp heap of freshly cut grass on the ground beside a tidy closed compost container, low wooden garden fence and vegetation visible. The source of organic damp material in proximity to a sitting area is obvious; ordinary daylight, credible scale, not a disgusting mess or misleading waste pile, no animals or visible insects, no wounds, chemicals, no text or watermarks.",
+    "sha256": "42b59f01462e58c5311d330aeba7b1acad778086e036434e16d23e7fa585718c",
+    "path": "/images/articles/generated/guide-stable-fly-prevent-42b59f01462e.webp"
+  }
+}

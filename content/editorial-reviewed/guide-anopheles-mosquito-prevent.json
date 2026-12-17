@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-anopheles-mosquito-prevent",
+  "draftSha256": "694620b0e5c77ee5c2fafff6934731ffa945ec699b0a0967226eb70a0b610355",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC malaria prevention and WHO malaria-free certification support destination-specific travel risk advice, preventive clothing and screens alongside professional travel-health consultation.",
+    "sources": [
+      [
+        "ארגון הבריאות העולמי – מדינות ללא מלריה מקומית",
+        "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
+      ],
+      [
+        "CDC – מחזור החיים של יתושי אנופלס",
+        "https://www.cdc.gov/mosquitoes/about/life-cycle-of-anopheles-mosquitoes.html"
+      ],
+      [
+        "CDC – מניעת מלריה",
+        "https://www.cdc.gov/malaria/prevention/index.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Open suitcase with folded long clothes in a guest room next to a screened window. No visible insect, medical product claim or diagnostic imagery.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Open suitcase with folded long clothes in a guest room next to a screened window. No visible insect, medical product claim or diagnostic imagery.",
+      "limitations": "Travel preparation scene only; no guarantee of protection or identifiable species.",
+      "imageSha256": "04de428e3ec6aefa6220963bf8ea633ef1570e83cfc528ee299083d3ed22ac69"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one original photorealistic horizontal 16:9 professional editorial illustration for a travel-malaria prevention article, a relatable bedroom preparation scene in an Israeli apartment: open unbranded suitcase with neatly folded lightweight long-sleeved shirts, long trousers and plain travel essentials beside a securely screened window overlooking greenery. The visible screen is clear and realistic, no products with fabricated labels, medication, passports, clinical documents, or visible insect; natural soft morning daylight, believable materials, no text, words or logos, not stock-photo staged.",
+    "sha256": "04de428e3ec6aefa6220963bf8ea633ef1570e83cfc528ee299083d3ed22ac69",
+    "path": "/images/articles/generated/guide-anopheles-mosquito-prevent-04de428e3ec6.webp"
+  }
+}

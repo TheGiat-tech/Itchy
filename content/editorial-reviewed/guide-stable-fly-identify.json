@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-stable-fly-identify",
+  "draftSha256": "aad84e43b077c94db299a8542c5f4e5a263f6d5c7af7383457f0c345f5fc796d",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula and Merck describe Stomoxys calcitrans biting around legs, housefly-like body, forward-projecting proboscis and development in decaying organic material.",
+    "sources": [
+      [
+        "קוטיקולה – זבוב השוקיים",
+        "https://www.cuticula.co.il/זבוב-השוקיים-stomoxys-calcitrans/"
+      ],
+      [
+        "Merck Veterinary Manual – זבוב השוקיים",
+        "https://www.merckvetmanual.com/integumentary-system/flies/stable-flies"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Compact gray-brown fly by a shoe and small screw on a patio; anterior rigid projecting dark proboscis, reddish compound eye, patterned abdomen and transparent folded wings.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Stomoxys calcitrans (stable fly illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Stomoxys_calcitrans_(1).jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cuticula.co.il/זבוב-השוקיים-stomoxys-calcitrans/",
+        "https://www.merckvetmanual.com/integumentary-system/flies/stable-flies"
+      ],
+      "observedFeatures": [
+        "Rigid forward-projecting piercing proboscis",
+        "Large reddish compound eye",
+        "Compact gray-brown fly body",
+        "Patterned segmented abdomen",
+        "One pair of translucent wings",
+        "Slender thoracic walking legs"
+      ],
+      "findings": "Compact gray-brown fly by a shoe and small screw on a patio; anterior rigid projecting dark proboscis, reddish compound eye, patterned abdomen and transparent folded wings.",
+      "limitations": "Far-side legs partly hidden by the body; close-up visual reference is illustrative, not a microscopic determination.",
+      "imageSha256": "25dbbd3e3b42153b3db409422d27203b262a48d7cea200791e4714d1cf71735b"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one new ORIGINAL photorealistic 16:9 landscape editorial image for Itchy Israel article on stable fly Stomoxys calcitrans. Normal Israeli garden patio with low pale outdoor tile, an adult's closed shoe/sock-covered ankle at safe distance. A single small naturally sized stable fly on the tile by a small 8mm screw/pebble; authentic 5–7mm body, small gray muscid fly with restrained longitudinal thorax stripes and mottled abdomen, dark red-brown compound eyes, short antennae and distinctly forward-directed rigid straight slender piercing proboscis from underside of head (key feature), one pair transparent wing blades, six jointed legs attached to thorax. Attached actual specimen image only for anatomy comparison, do not copy pose or image. Make the fly small but sharply visible, surrounding tile and seating context clearly evident. No biting, no blood, no invented spike or extra legs/wings, no logos, text or pesticide.",
+    "sha256": "25dbbd3e3b42153b3db409422d27203b262a48d7cea200791e4714d1cf71735b",
+    "path": "/images/articles/generated/guide-stable-fly-identify-25dbbd3e3b42.webp"
+  }
+}
