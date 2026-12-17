@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-brown-banded-cockroach-prevent",
+  "draftSha256": "bf453c9abfb93e6778fd8381eb88d671fbac136a76fb9c30ac37ae138a171ab3",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Utah and UC IPM describe high, warm dry harborages and furniture, supporting inspection of accessible seams and reducing clutter without disassembling electrical equipment.",
+    "sources": [
+      [
+        "אוניברסיטת יוטה – תיקן פסים חום",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/brown-banded-cockroach"
+      ],
+      [
+        "אוניברסיטת קליפורניה – תיקנים: זיהוי ומניעה",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Woman kneeling by an upright upholstered chair and using small flashlight at an accessible lower upholstery seam; a carton and entry door are visible. No insects or chemical products.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Woman kneeling by an upright upholstered chair and using small flashlight at an accessible lower upholstery seam; a carton and entry door are visible. No insects or chemical products.",
+      "limitations": "Context only; a furniture inspection cannot prove the item is pest-free.",
+      "imageSha256": "47343acdfe1567c364445372f96dafea3ddf4cc95cd4e2d47c08e9fe569d7b7e"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for an Israeli public pest control guide. Photorealistic horizontal editorial photograph of an ordinary secondhand upholstered chair and a wooden side table on a well-lit Israeli apartment entry area, adult inspecting accessible underside seams using a small flashlight without dismantling furniture. Natural textures and realistic context, a cardboard carton nearby. No obvious insects required, no chemical spray, no text, no unsafe lifting. IMPORTANT: no visible insect or arthropod anywhere, show relevant prevention behavior and environment only. If describing ants in the brief, show their likely route being inspected, not actual ants. No insect silhouettes, no labels, no logo, no watermark. Realistic human anatomy, neutral documentary photography, not stock-photo posing.",
+    "sha256": "47343acdfe1567c364445372f96dafea3ddf4cc95cd4e2d47c08e9fe569d7b7e",
+    "path": "/images/articles/generated/guide-brown-banded-cockroach-prevent-47343acdfe15.webp"
+  }
+}

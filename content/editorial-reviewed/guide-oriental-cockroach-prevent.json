@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-oriental-cockroach-prevent",
+  "draftSha256": "d996e8dbcc565aa11b6541f1c263aeee26a8259a396beb6309fb794a9a6b3265",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Reviewed UC IPM cockroach guidance and Utah extension species guidance: damp dark areas, water and harborage management, sanitation and exclusion without unsafe drain opening.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – תיקנים: זיהוי ומניעה",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "אוניברסיטת יוטה – תיקן מזרחי",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/oriental-cockroach"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Maintenance worker inspecting a damp patch by utility pipes and intact drain cover, with raised storage shelving. No visible cockroach, pesticide or opened plumbing.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Maintenance worker inspecting a damp patch by utility pipes and intact drain cover, with raised storage shelving. No visible cockroach, pesticide or opened plumbing.",
+      "limitations": "Context illustration only; dampness is a possible risk cue, not evidence of infestation.",
+      "imageSha256": "8effa69088ecb8e9309fad282b3bd0bcf7099d45c517371a0abe125aab215920"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for an Israeli public pest control guide. Realistic horizontal editorial photograph of a well-kept Israeli apartment building storage corridor, shelving raised clear of floor, a visible intact floor drain cover and utility pipes along one wall. A building maintenance worker looking at a small damp patch without removing plumbing. Neutral natural and indoor lighting, no chemical spraying, no unsafe entry, one realistic dark cockroach only if naturally present, no text. IMPORTANT: no visible insect or arthropod anywhere, show relevant prevention behavior and environment only. If describing ants in the brief, show their likely route being inspected, not actual ants. No insect silhouettes, no labels, no logo, no watermark. Realistic human anatomy, neutral documentary photography, not stock-photo posing.",
+    "sha256": "8effa69088ecb8e9309fad282b3bd0bcf7099d45c517371a0abe125aab215920",
+    "path": "/images/articles/generated/guide-oriental-cockroach-prevent-8effa69088ec.webp"
+  }
+}

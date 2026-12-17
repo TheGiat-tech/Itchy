@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-camponotus-carpenter-ant-identify",
+  "draftSha256": "514d86b8222fc28af495a20c8ededddad3e642a8304b21cef7627729ed43a593",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and Maryland Extension support species-dependent carpenter ant nesting in wood, rounded thorax and single petiole, moisture-associated risks, and the fact that frass alone is not diagnostic; no wood-feeding claim.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – קמפוניות במבנים",
+        "https://ipm.ucanr.edu/home-and-landscape/carpenter-ants/"
+      ],
+      [
+        "אוניברסיטת מרילנד – נמלי עץ ולחות",
+        "https://www.extension.umd.edu/resource/carpenter-ants"
+      ],
+      [
+        "AntWeb – Camponotus aethiops בישראל",
+        "https://www.antweb.org/images.do?countryName=Israel&genus=camponotus&rank=species&species=aethiops"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Black Camponotus-like single worker beside weathered wood and tiny wood particles, with rounded dorsal mesosoma, upright single petiole scale, oval shiny gaster, bent antennae and slender reddish-brown legs. Replaced first bulky macro version.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Camponotus aethiops-like worker (genus illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Camponotus_aethiops_workers.jpg",
+        "https://commons.wikimedia.org/wiki/File:Camponotus_aethiops_profilo.jpg"
+      ],
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/carpenter-ants/",
+        "https://www.extension.umd.edu/resource/carpenter-ants",
+        "https://www.antweb.org/images.do?countryName=Israel&genus=camponotus&rank=species&species=aethiops"
+      ],
+      "observedFeatures": [
+        "Glossy dark head and oval gaster",
+        "Rounded dorsal thoracic profile",
+        "One visible upright petiole scale",
+        "Paired elbowed antennae",
+        "Thin dark reddish jointed walking legs",
+        "Sparse body hairs and no wings"
+      ],
+      "findings": "Black Camponotus-like single worker beside weathered wood and tiny wood particles, with rounded dorsal mesosoma, upright single petiole scale, oval shiny gaster, bent antennae and slender reddish-brown legs. Replaced first bulky macro version.",
+      "limitations": "Near-side legs readable, other legs partly overlapped; morphology is genus-level only and wood particles cannot diagnose nesting.",
+      "imageSha256": "445dcb2cf5ca3723ca3749ae53bb608854882b8ec573aa819f5f343e4e39aa83"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original wide 16:9 realistic environmental editorial photograph for a public pest guide. Low angle near bottom of an older wooden doorframe with some localized moisture staining, a few sawdust particles beside a tiny seam. In foreground precisely ONE black wingless Camponotus aethiops-like WORKER ant about 6–8 mm body length, not queen, not magnified to giant proportions, body only 8–12 percent of frame width. Match supplied LIVE WORKER photograph anatomy: head rounded, tiny black eyes, normal mandibles, two fine gently elbowed antennae, long slender convex smooth dorsal thorax not bulky queen-like or armor-like, one narrow upright petiole scale, oval shiny black abdomen subtle segment boundaries, six very fine dark reddish legs all rooted in thorax. Natural walking posture, camera close enough to distinguish the one-node waist and curved back, but with the doorway visible as context. Modest realistic grain texture, natural window light. No extra legs, no raised hind leg, no extra spines, no wings or wing scars. No text, label or logo.",
+    "sha256": "445dcb2cf5ca3723ca3749ae53bb608854882b8ec573aa819f5f343e4e39aa83",
+    "path": "/images/articles/generated/guide-camponotus-carpenter-ant-identify-445dcb2cf5ca.webp"
+  }
+}

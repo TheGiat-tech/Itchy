@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-israeli-builder-ant-identify",
+  "draftSha256": "a56aab37cbd5b0d20aefd63a162b34504c74b19fc25574ddc7b03e632f9cb58c",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "AntWeb confirms the Israeli type locality and documented worker specimens; AntWiki notes limited natural-history knowledge including a nest under stone; Israeli guide describes dark glossy workers and low waist, without relying on mounds alone.",
+    "sources": [
+      [
+        "AntWeb – תיעוד Tapinoma israele בישראל",
+        "https://www.antweb.org/description.do?countryName=Israel&genus=tapinoma&rank=species&species=israele&subfamily=dolichoderinae"
+      ],
+      [
+        "AntWiki – תפוצה ומקורות של Tapinoma israele",
+        "https://antwiki.org/wiki/Tapinoma_israele"
+      ],
+      [
+        "מגדיר מקומי – בנאית ישראלית",
+        "https://www.rimi.co.il/wp-content/uploads/מגדיר-חרקים-מאוחד.pdf#page=33"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "One small dark brown-black worker on gritty stone beside soil and plants, with slender mesosoma, fine brown legs, elbowed antennae and one inconspicuous waist node; second version rejected the oversized bulky thorax from the first.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Tapinoma israele-like worker (genus-level illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%90%D7%99%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA_%D7%A2%D7%9C_%D7%A4%D7%A8%D7%97%D7%99_%D7%A6%D7%9E%D7%97_%D7%91%D7%AA-%D7%A9%D7%91%D7%A2_%D7%9E%D7%98%D7%A4%D7%A1%D7%AA.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tapinoma_erraticum_casent0173200_profile_1.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.antweb.org/description.do?countryName=Israel&genus=tapinoma&rank=species&species=israele&subfamily=dolichoderinae",
+        "https://antwiki.org/wiki/Tapinoma_israele",
+        "https://www.rimi.co.il/wp-content/uploads/מגדיר-חרקים-מאוחד.pdf#page=33"
+      ],
+      "observedFeatures": [
+        "Dark slightly shiny body and oval gaster",
+        "Small black compound eye on distinct head",
+        "Two fine elbowed antennae",
+        "Slender thorax and fine jointed walking legs",
+        "Single short waist connection rather than two prominent nodes"
+      ],
+      "findings": "One small dark brown-black worker on gritty stone beside soil and plants, with slender mesosoma, fine brown legs, elbowed antennae and one inconspicuous waist node; second version rejected the oversized bulky thorax from the first.",
+      "limitations": "Actual species photo used for context and coloration, related T. erraticum specimen for genus morphology only. Some far-side legs are occluded; precise species characters cannot be resolved.",
+      "imageSha256": "d287ba5f0f508b140a4486b83e0aba4502e43a27c7d7ce1b28177dce24e60fc1"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal documentary environmental macro photograph of a natural tiny Tapinoma israele-like wingless worker walking on a beige garden paving stone near a shallow soil-filled joint in an Israeli home garden. Refer to the actual Tapinoma israele flower photo for scale/color and the related Tapinoma erraticum side photo only for genus body structure. NOT queen, no wing scars: small narrow unobtrusive smoothly contoured thorax with no bulky armor plates, narrow black-brown somewhat elongated head, uncomplicated oval dark gaster with few faint segment boundaries, a low inconspicuous waist mostly hidden by its gaster, slender light-brown legs. Two normal fine elbowed antennae, all six small slender legs attached to the narrow thorax, no legs from abdomen. True tiny 2–4 mm-scale, not extreme macro: ant body spans only 8–12% width of image, close-focus foreground insect plus coarse gritty stone, a few grains of dirt and green plants in background. Natural midday light, realistic field photography, no oversized mandibular teeth, no exaggerated segmentation, no second ant, no text or labels.",
+    "sha256": "d287ba5f0f508b140a4486b83e0aba4502e43a27c7d7ce1b28177dce24e60fc1",
+    "path": "/images/articles/generated/guide-israeli-builder-ant-identify-d287ba5f0f50.webp"
+  }
+}
