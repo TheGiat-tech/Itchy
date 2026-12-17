@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-longhorn-crazy-ant-identify",
+  "draftSha256": "e6633a171d9a50a790b3faa927b1909be1338264dd9456f52a6e9b17103bb7e7",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "מקור UF מאשר גוף זעיר, מחושים ורגליים ארוכים ודפוס תנועה מהיר ולא סדיר; תיעוד אוספי הטבע בישראל תומך בהקשר המקומי. אין זיהוי ודאי לפי התנהגות בלבד.",
+    "sources": [
+      [
+        "אוניברסיטת פלורידה – אצנית ארוכת מחוש",
+        "https://ask.ifas.ufl.edu/publication/IN299"
+      ],
+      [
+        "אוספי הטבע הלאומיים, אוניברסיטת תל אביב – תיעוד מינים פולשים",
+        "https://smnh.tau.ac.il/wp-content/uploads/2020/02/Annual_report_2010.pdf"
+      ],
+      [
+        "Insectour – מה אוכלות הנמלים?",
+        "https://www.insectour.com/מה-אוכלות-הנמלים"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "שתי אצניות כהות על אדן חלון במטבח; אחת סמוך לסדק, רגליים ארוכות, מחושים דקים ומכופפים בפרק, גוף קטן ביחס לראש הבורג בקדמת התמונה. הרקע מציג מטבח וחלון ללא תוספות גרפיות.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Paratrechina longicornis-like workers",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Paratrechina_longicornis_(A._Narendra).jpg"
+      ],
+      "scientificReferences": [
+        "https://ask.ifas.ufl.edu/publication/IN299",
+        "https://smnh.tau.ac.il/wp-content/uploads/2020/02/Annual_report_2010.pdf"
+      ],
+      "observedFeatures": [
+        "גוף צר כהה בגווני חום ושחור",
+        "גסטר כהה אליפטי וחיבור מותני צר",
+        "רגליים בהירות ודקות ארוכות ביחס לגוף",
+        "מחושים ארוכים בעלי מפרק כיפוף ניכר",
+        "שתי פועלות ללא כנפיים בסביבה ביתית"
+      ],
+      "findings": "נבדק מול תצלום ייחוס אמיתי של האצנית. בניסיון המתוקן נראים מחושים עם פרקי כיפוף, גוף מוארך, גסטר כהה ורגליים דקות. הנמלים קטנות ביחס לבורג ולחלון ונראות בתנוחות שונות.",
+      "limitations": "מידת הבורג אינה ניתנת למדידה מתמונה והפרספקטיבה מונעת מדידה מדויקת; חפיפה מגבילה ספירת כל הרגליים, פרקי המחושים וצומת המותן. מדובר באיור מקורי להמחשה ולא באימות מין במעבדה.",
+      "imageSha256": "78976ba2f0b0718b6641af8195564faed736e8e3fbdb76bfa4201df7fd1b3f8c"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create a NEW original wide photorealistic editorial image for Itchy Israel, using the attached entomological reference solely to understand the anatomy of Paratrechina longicornis, not copying its photo or pose. Show two independently posed tiny dark brown to black slender workers on the white kitchen window sill beside a narrow crevice, counter visible, typical Israeli home and foliage. Realistic scale: body ~2.5 mm, one 9 mm diameter screw head nearby at the same plane. Match the reference's actual body form: short narrow head, oval dark gaster, ONE distinct petiole node, long thin legs, particularly long rigid straight scapes on the two elbowed antennae with evident angular articulations, then curved thin flagellum beyond the elbow. Exactly six legs attached to the mesosoma, no unusual mandibles, no wings, no clubs. The large environment remains visible and the two ants are small but sharp, a different composition from the biological reference. No captions, text, watermark, diagram, exaggerated macro scale or posed swarm. Natural documentary light.",
+    "sha256": "78976ba2f0b0718b6641af8195564faed736e8e3fbdb76bfa4201df7fd1b3f8c",
+    "path": "/images/articles/generated/guide-longhorn-crazy-ant-identify-78976ba2f0b0.webp"
+  }
+}
