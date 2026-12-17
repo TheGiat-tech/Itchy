@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 
 MODEL = "black-forest-labs/FLUX.2-klein-4B"
@@ -19,6 +20,7 @@ def main():
     p.add_argument("--max-images", type=int, default=1)
     p.add_argument("--id", action="append")
     p.add_argument("--variant", type=int, default=0)
+    p.add_argument("--weekly-draft", type=Path, help="One season-* article JSON; candidate only")
     p.add_argument("--revision", help="Exact Hugging Face commit; otherwise resolve once and record")
     a = p.parse_args()
     if not 1 <= a.max_images <= 150 or a.variant < 0:
@@ -35,13 +37,21 @@ def main():
     revision = info.sha
     a.output.mkdir(parents=True, exist_ok=True)
     records = {}
-    for f in sorted((a.repo/"content/editorial-authored").glob("*.json")):
-        for d in json.loads(f.read_text(encoding="utf-8")):
-            if d["id"] in records:
-                raise SystemExit("Duplicate authored ID")
-            records[d["id"]] = d
-    if len(records) != 150:
-        raise SystemExit("Expected the complete 150-article inventory.")
+    if a.weekly_draft:
+        d = json.loads(a.weekly_draft.read_text(encoding="utf-8"))
+        if not isinstance(d, dict) or not isinstance(d.get("id"), str) or not re.fullmatch(r"season-[0-9]{4}-[a-z0-9-]+",d["id"]) or not isinstance(d.get("imageBrief"), str) or len(d["imageBrief"]) < 150:
+            raise SystemExit("Expected one dated weekly editorial draft and contextual image brief.")
+        if a.max_images != 1:
+            raise SystemExit("Weekly generation is limited to one image candidate.")
+        records[d["id"]] = d
+    else:
+        for f in sorted((a.repo/"content/editorial-authored").glob("*.json")):
+            for d in json.loads(f.read_text(encoding="utf-8")):
+                if d["id"] in records:
+                    raise SystemExit("Duplicate authored ID")
+                records[d["id"]] = d
+        if len(records) != 150:
+            raise SystemExit("Expected the complete 150-article inventory.")
     if a.id and any(i not in records for i in a.id):
         raise SystemExit("Unknown requested article ID.")
     choices = [records[i] for i in (a.id or sorted(records))]
