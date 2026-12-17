@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-drain-fly-identify",
+  "draftSha256": "a6a2efc83998fe27e77d8121859d070590d5f0a5d1887d71b600815bccdc95a9",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Minnesota confirms hairy dark mothlike nonbiting adults, larvae developing in moist organic drain film and possible sewage leaks; the text avoids diagnosis or certainty from appearance and recommends appropriate professional investigation of persistent sources.",
+    "sources": [
+      [
+        "אוניברסיטת מינסוטה – זבובים בבית",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/flies"
+      ],
+      [
+        "אוניברסיטת מינסוטה – זיהוי יתוש עש",
+        "https://apps.extension.umn.edu/garden/diagnose/insect/indoor/flies/small/moth-flies.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Two earlier drafts rejected (overscale; replacement lacked recognizable moth-like wings). Final detail reviewed: broad fuzzy mottled wings and antennae on pale tile next to sink and faucet, small in-frame. Scale is illustrative rather than measured; anatomy visually consistent with a drain moth fly, no claim of exact identification.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create an original photorealistic 16:9 pest education editorial photograph; actual household bathroom context with ceramic pale tile, chrome sink faucet, white sink and softly out-of-focus bathroom mirror. IMPORTANT: one accurately identifiable small adult drain moth fly (Psychodidae, Clogmia albipunctata) resting on the pale vertical tile beside the sink. Show its DISTINCT broad rounded triangular fuzzy wings, held rooflike together forming a small heart or inverted teardrop silhouette, mottled dark gray with a few tiny pale dots, slender short legs, two thin antennae. It must look like a tiny fuzzy MOTH, NOT spider, NOT mosquito, NOT ordinary narrow-winged fruit fly. Compose close environmental view, the fly in crisp focus ~3-4 mm long, located near a grout line 2 mm wide for size reference; its wing outline clearly visible and realistically about twice grout width, sufficiently readable while most of frame shows faucet/sink context. Soft natural daylight, real domestic bathroom, no captions, no text, no watermark. No exaggerated insect size or infestation.",
+    "sha256": "41e2e8d02dc410b2ce9a7cc170b7b5302b30c5e8d9e70ef63d6e0be9505242f4",
+    "path": "/images/articles/generated/guide-drain-fly-identify-41e2e8d02dc4.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-silverfish-identify",
+  "draftSha256": "1d408ce34ac933db2cf319850c18dd486e191d83f13bd90075b759d7ad4e5e71",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour, Health Canada and UC IPM confirm wingless tapered silverfish, two antennae, three tail bristles, hiding behavior, moisture association and potential paper/glue damage; no bite attribution or claim that every sighting means a leak.",
+    "sources": [
+      [
+        "UC IPM – דג הכסף וקרוביו",
+        "https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/"
+      ],
+      [
+        "משרד הבריאות הקנדי – דג הכסף",
+        "https://www.canada.ca/en/health-canada/services/pest-control-tips/silverfish-firebrats.html"
+      ],
+      [
+        "Insectour – זנב־זיפאים",
+        "https://www.insectour.com/זְנַב־זִיפָאִים"
+      ],
+      [
+        "קוטיקולה – חרקים מזיקים במוזאונים, ארכיונים וספריות",
+        "https://www.cuticula.co.il/חרקים-מזיקים-במוזאונים-ארכיונים-ספרי/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "First draft rejected for oversized insect; replacement shows small tapered silvery wingless insect with tail filaments by base of bathroom cabinet, context of tiled floor and rug; crop inspected, illustrative rather than diagnostic.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal landscape 16:9 realistic magazine editorial image of a normal Israeli bathroom floor beside a bath mat and cabinet, from a low angle. A single small natural silverfish (Lepisma) crawls near the tile baseboard, flattened tapered silvery-gray body approximately 10–12 mm long excluding tail and antennae; the body is only twice the thickness of a grout line and far smaller than a tile. Exactly three slender rear tail filaments, two antennae, six short legs, no wings, no pincers. Show the small insect as a subtle part of the ordinary bathroom environment. Natural evening light, no text, no logos or products.",
+    "sha256": "52123c31630ad4effe475d53c143334f326b9741cdf5a8c8320917e040ef5efe",
+    "path": "/images/articles/generated/guide-silverfish-identify-52123c31630a.webp"
+  }
+}

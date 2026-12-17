@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-indian-meal-moth-identify",
+  "draftSha256": "0bc0593c6dd3e8f07b311051f6859e9fb8b3d1fbec85a158448e9bc9f38590f6",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms the two-tone Indianmeal moth, larval webbing and diversity of dry foods affected; indoor moth guidance distinguishes clothes moths. Infested products discarded, not sprayed; no identification from one moth alone.",
+    "sources": [
+      [
+        "UC IPM – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ],
+      [
+        "UC IPM – עש במזון",
+        "https://ipm.ucanr.edu/PMG/invertebrates/links.caterpillars-indoor.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Initial moth image rejected for overly large pest; replacement shows a small two-toned folded-wing moth on a pantry shelf adjacent to oats and jars, plausible scale and anatomy inspected in enlarged crop. Contextual illustration, not a species identification photograph.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal 16:9 editorial illustration of a real home pantry, with an opened clear bag of oatmeal with a modest fine silk strand, sealed glass jars of rice and lentils, and one small Indianmeal moth (Plodia interpunctella) resting near the adjacent shelf lip. Crucially, the moth's actual resting body length is only 8 to 10 mm, roughly the length of ONE oat flake in the bag, and its body is only about 1/15 of the width of the nearest 150 mm jar. Its narrow folded forewings are pale cream-gray on their basal third near the head, distinctly reddish copper-brown on the outer two thirds. Make the moth a small feature of the scene, not enlarged. Show the pantry context and natural daylight; no text, logos, labels, or graphics.",
+    "sha256": "aeaacd2a0f9fa50d50a68fe6a587f0b97398ccb75c8257047c22fc984903dff1",
+    "path": "/images/articles/generated/guide-indian-meal-moth-identify-aeaacd2a0f9f.webp"
+  }
+}

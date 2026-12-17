@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-rice-weevil-prevent",
+  "draftSha256": "a378dff201938b6638578def70fe7abc69109bcc71076d03e6919b08d6bf0ac2",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM pantry guidance supports tight containers, clean dry refill, separating old from new stock and removing infested products; Maine and USU confirm rice weevil internal grain development and other stored-grain sources. No treatment guarantees or indiscriminate spraying.",
+    "sources": [
+      [
+        "אוניברסיטת מיין – חדקונית האורז",
+        "https://extension.umaine.edu/home-and-garden-ipm/fact-sheets/common-name-listing/rice-weevil/"
+      ],
+      [
+        "אוניברסיטת יוטה – זיהוי חדקונית האורז",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/rice-weevil"
+      ],
+      [
+        "UC IPM – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original realistic home kitchen: hands examining rice before placing into an empty jar, open pantry nearby; clear context for separating and inspecting stocks.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. Natural horizontal lifestyle editorial photograph of an Israeli home kitchen counter with an empty clean airtight storage jar, a separate shallow dish containing dry uncooked rice, and an adult checking the grains before refilling the jar. The pantry shelf is visible behind the counter. Show this specific preventive routine, with realistic hands and proportions, simple domestic objects, no bugs required, no branding, no text, no chemical products, warm daylight. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
+    "sha256": "31dd9360077d27937b4c14a03d03c34d74877cf90f61f63b2e78c59f7db4e3cd",
+    "path": "/images/articles/generated/guide-rice-weevil-prevent-31dd9360077d.webp"
+  }
+}
