@@ -1,7 +1,9 @@
 {
   "authored": 150,
-  "staged": 31,
+  "staged": 40,
   "total": 150,
+  "morphologyReviewed": 9,
+  "morphologyTarget": 150,
   "mode": "offline-reviewed",
   "updatedAt": "2026-12-17"
 }
