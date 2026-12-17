@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-pine-processionary-prevent",
+  "draftSha256": "9a2a97d7b4bc83ce1ab19bcd97c84449482449d44e5ee983ebbe14df4545dafa",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula, Education Ministry KKL warning, and Israeli health ministry corroborate winter pine silk nests, avoidance of irritating hairs and safe reporting; article appropriately avoids unsupervised treatments and diagnosis by photograph.",
+    "sources": [
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות ומגע בתהלוכן",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "קוטיקולה – תהלוכן האורן",
+        "https://www.cuticula.co.il/תהלוכן-האורן-טוואי-התהלוכה-processionary-pine-moth/"
+      ],
+      [
+        "משרד החינוך – אזהרת קק״ל למטיילים",
+        "https://hadshon.education.gov.il/articles/the-pine-procession/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Initial generated nest rejected as translucent spider-web-like. Replacement inspected enlarged: a compact opaque cream-white fibrous silk pouch encloses branch-tip needles on mature pine, plausible size and position, distant empty fenced playground. Compared against named T. wilkinsoni silk shelter photo; no caterpillars visible.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "contextReferenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Thaumetopoea_wilkinsoni_silken_web_nest_in_Cyprus.jpg"
+      ],
+      "findings": "Initial generated nest rejected as translucent spider-web-like. Replacement inspected enlarged: a compact opaque cream-white fibrous silk pouch encloses branch-tip needles on mature pine, plausible size and position, distant empty fenced playground. Compared against named T. wilkinsoni silk shelter photo; no caterpillars visible.",
+      "limitations": "Silk shelter illustration, not proof of an active colony or definitive species diagnosis.",
+      "imageSha256": "028287a0454347cbf58bb07c43497056fd71436f9106ce582077649c3c6f48f7"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "ONE single horizontal 16:9 photorealistic original environmental editorial photograph for public pest education in Israel, not a collage. Winter afternoon, Israeli local public kindergarten playground seen from outside the fence, mature Aleppo pine Pinus halepensis by empty swings. On a sun-exposed branch toward the top of the tree there is a single credible nest of local pine processionary moth Thaumetopoea wilkinsoni. The nest is NOT a spider web: a dense opaque creamy-white cottony multilayer silk pouch, irregular elongated roughly fist-to-small-melon size tangled around terminal clusters of long narrow green pine needles, with some brown needles incorporated into opaque cocoon-like silk mass. The actual silk communal shelter looks like a thick fibrous cloth bag or tangled cotton, not a thin transparent web; no radiating star-shaped strands, no orb web, and no wasp paper hexagons. Nest proportion small relative to tree, noticeable by its white mass on upper branch. Natural distant view, documentary composition with tree crown and recognizable playground. No children, no person, no visible animals or insects, no signs, labels, letters, logos or pesticides, no magnification inset. One image.",
+    "sha256": "028287a0454347cbf58bb07c43497056fd71436f9106ce582077649c3c6f48f7",
+    "path": "/images/articles/generated/guide-pine-processionary-prevent-028287a04543.webp"
+  }
+}
