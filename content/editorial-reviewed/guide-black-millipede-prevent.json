@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-black-millipede-prevent",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו הקשר בין לחות וחומר צמחי מתפרק, סף כניסה והרחקת פסולת ממוקדת במקום טיפול כולל בגינה.",
+    "sources": [
+      [
+        "מחקר בישראל – רב־רגל שחור",
+        "https://kmkjournals.com/upload/PDF/REJ/33/ent33_4_513_515.pdf"
+      ],
+      [
+        "University of Maryland – millipedes",
+        "https://extension.umd.edu/resource/millipedes"
+      ],
+      [
+        "MedlinePlus – millipede secretion",
+        "https://medlineplus.gov/ency/article/002846.htm"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Garden entrance with a person raking old leaves away from door, bucket and gloves; no discernible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Garden entrance with a person raking old leaves away from door, bucket and gloves; no discernible arthropod.",
+      "limitations": "Context-only preventive illustration; no animal visible, no species or anatomical identification claimed.",
+      "imageSha256": "f44b24b3678e115cd634c33217da4f5fd33a70f90ccde524c8f9b0f98708c428",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Garden entrance with a person raking old leaves away from door, bucket and gloves; no discernible arthropod. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "f44b24b3678e115cd634c33217da4f5fd33a70f90ccde524c8f9b0f98708c428",
+    "path": "/images/articles/generated/guide-black-millipede-prevent-f44b24b3678e.webp"
+  },
+  "draftSha256": "7965cebecb2499b76130c34d8a3b75999472708fef48a6ba5366aa611e002038"
+}

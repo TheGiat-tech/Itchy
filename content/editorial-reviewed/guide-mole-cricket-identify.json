@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-mole-cricket-identify",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "אומת קיום מינים נבדלים בישראל וזהירות בזיהוי Gryllotalpa tali; נבדקו רגלי חפירה, סביבת קרקע ופגיעה אפשרית בשתילים.",
+    "sources": [
+      [
+        "מחקר מיון – ערצבים בישראל",
+        "https://doi.org/10.1046/j.1365-3113.1998.00048.x"
+      ],
+      [
+        "Orthoptera Species File – G. tali",
+        "https://orthoptera.speciesfile.org/otus/837565"
+      ],
+      [
+        "University of California Riverside – crickets",
+        "https://entomology.ucr.edu/we-ch-12"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Brown mole cricket beside small soil opening and young vegetable plants; broad digging forelegs rather than pincers, large pronotum and two rear cerci.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Gryllotalpa_gryllotalpa.jpg"
+      ],
+      "findings": "Brown mole cricket beside small soil opening and young vegetable plants; broad digging forelegs rather than pincers, large pronotum and two rear cerci.",
+      "limitations": "Reference is G. gryllotalpa and supports genus traits only; far-side digging leg and fine tooth structure are partly hidden. Israeli species cannot be diagnosed here.",
+      "imageSha256": "f323b125b3ac61fc44d6f85b602ddeef3ac55b4f4e3b62055db8b6a9d19bb295",
+      "taxon": "Gryllotalpa sp. (genus-level illustration)",
+      "scientificReferences": [
+        "https://doi.org/10.1046/j.1365-3113.1998.00048.x",
+        "https://orthoptera.speciesfile.org/otus/837565",
+        "https://entomology.ucr.edu/we-ch-12"
+      ],
+      "observedFeatures": [
+        "Broad reinforced shovel-like forelegs with dark teeth",
+        "Brown broad rounded pronotum",
+        "Elongated segmented abdomen and two rear cerci",
+        "Folded veined wings along the back",
+        "Brown slightly velvety body in moist soil"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Brown mole cricket beside small soil opening and young vegetable plants; broad digging forelegs rather than pincers, large pronotum and two rear cerci. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Broad reinforced shovel-like forelegs with dark teeth; Brown broad rounded pronotum; Elongated segmented abdomen and two rear cerci; Folded veined wings along the back; Brown slightly velvety body in moist soil. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "f323b125b3ac61fc44d6f85b602ddeef3ac55b4f4e3b62055db8b6a9d19bb295",
+    "path": "/images/articles/generated/guide-mole-cricket-identify-f323b125b3ac.webp"
+  },
+  "draftSha256": "3684b1efe7465c03f2265c7c71ba22135ae911f4b0ec743fdf4297a5d2a90f0f"
+}

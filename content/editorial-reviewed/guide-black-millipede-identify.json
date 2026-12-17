@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-black-millipede-identify",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו המבנה הגלילי, ההתכדרות, האקולוגיה המקומית וההבחנה מנדלים; ההנחיות למגע בהפרשות תואמות MedlinePlus.",
+    "sources": [
+      [
+        "מחקר בישראל – רב־רגל שחור",
+        "https://kmkjournals.com/upload/PDF/REJ/33/ent33_4_513_515.pdf"
+      ],
+      [
+        "University of Maryland – millipedes",
+        "https://extension.umd.edu/resource/millipedes"
+      ],
+      [
+        "MedlinePlus – millipede secretion",
+        "https://medlineplus.gov/ency/article/002846.htm"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Dark cylindrical spiral with compact ventral legs on moist leaf litter and limestone chips; no centipede-like long lateral legs.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Archispirostreptus_syriacus_(20210503_075132_crop_37x18).jpg",
+        "https://commons.wikimedia.org/wiki/File:Archispirostreptus_syriacus.JPG"
+      ],
+      "findings": "Dark cylindrical spiral with compact ventral legs on moist leaf litter and limestone chips; no centipede-like long lateral legs.",
+      "limitations": "Inner legs and individual ring pairs are partly hidden by the coil; exact segment count and species diagnosis cannot be confirmed from illustration.",
+      "imageSha256": "4abe9acd8afaa13e657609a992db7aa259566002a46dbcb6c47b22ab8eb90652",
+      "taxon": "Archispirostreptus syriacus (illustrative)",
+      "scientificReferences": [
+        "https://kmkjournals.com/upload/PDF/REJ/33/ent33_4_513_515.pdf",
+        "https://extension.umd.edu/resource/millipedes",
+        "https://medlineplus.gov/ency/article/002846.htm"
+      ],
+      "observedFeatures": [
+        "Dark glossy cylindrical trunk",
+        "Numerous narrow transverse body rings",
+        "Short reddish-brown legs tucked underneath",
+        "Defensive spiral coil on leaf litter"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Dark cylindrical spiral with compact ventral legs on moist leaf litter and limestone chips; no centipede-like long lateral legs. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Dark glossy cylindrical trunk; Numerous narrow transverse body rings; Short reddish-brown legs tucked underneath; Defensive spiral coil on leaf litter. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "4abe9acd8afaa13e657609a992db7aa259566002a46dbcb6c47b22ab8eb90652",
+    "path": "/images/articles/generated/guide-black-millipede-identify-4abe9acd8afa.webp"
+  },
+  "draftSha256": "31ada7cf108b74d80213211fa590c62780b0a21f33259c88c0cd3c09777abb92"
+}

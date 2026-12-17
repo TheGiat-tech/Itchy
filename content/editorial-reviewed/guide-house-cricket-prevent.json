@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-cricket-prevent",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבחנו כניסת צרצרים דרך פתחים, השפעת תאורה חיצונית, מחסה בתוך מבנה וניטור בלי שימוש אקראי בתכשירים.",
+    "sources": [
+      [
+        "University of California Riverside – crickets",
+        "https://entomology.ucr.edu/we-ch-12"
+      ],
+      [
+        "University of Maryland – crickets",
+        "https://www.extension.umd.edu/resource/crickets"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Person checks door threshold with flashlight at dusk, modest wall fixture and entryway visible; no discernible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Person checks door threshold with flashlight at dusk, modest wall fixture and entryway visible; no discernible arthropod.",
+      "limitations": "Context-only preventive illustration; no animal visible, no species or anatomical identification claimed.",
+      "imageSha256": "f6bdd965d6dbd6ad714e69aaee2d966ef7d63eb51ea45957b150fe35c0015d49",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Person checks door threshold with flashlight at dusk, modest wall fixture and entryway visible; no discernible arthropod. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "f6bdd965d6dbd6ad714e69aaee2d966ef7d63eb51ea45957b150fe35c0015d49",
+    "path": "/images/articles/generated/guide-house-cricket-prevent-f6bdd965d6db.webp"
+  },
+  "draftSha256": "6fea2cb21710e4454699a78ced48be581d2e4d30789a0de77c27fe7837689683"
+}

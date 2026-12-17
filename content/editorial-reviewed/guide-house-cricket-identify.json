@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-cricket-identify",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "אומת שזכרים מפיקים צרצור בחיכוך הכנפיים; צבע חום בהיר, מחושים ארוכים, רגלי קפיצה וסימני ראש מתאימים לצרצר הבית.",
+    "sources": [
+      [
+        "University of California Riverside – crickets",
+        "https://entomology.ucr.edu/we-ch-12"
+      ],
+      [
+        "University of Maryland – crickets",
+        "https://www.extension.umd.edu/resource/crickets"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small tan cricket at baseboard with screw for scale; head stripes, long antennae, enlarged hind legs, female-like rear projection. Not depicted singing.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Acheta_domesticus.jpg"
+      ],
+      "findings": "Small tan cricket at baseboard with screw for scale; head stripes, long antennae, enlarged hind legs, female-like rear projection. Not depicted singing.",
+      "limitations": "Rear projection suggests female; not depicted singing. Far-side legs partly occluded; head bands and exact sex are not a taxonomic determination.",
+      "imageSha256": "2fd284746ae74148d7950dec7bdb631a797b5430c6f892ce0ec7a9d010148a2e",
+      "taxon": "Acheta domesticus (female-like adult)",
+      "scientificReferences": [
+        "https://entomology.ucr.edu/we-ch-12",
+        "https://www.extension.umd.edu/resource/crickets"
+      ],
+      "observedFeatures": [
+        "Light tan body with dark head bands",
+        "Two very long threadlike antennae",
+        "Enlarged spined hopping hind legs",
+        "Folded veined forewings over abdomen",
+        "Rear ovipositor-like projection and cerci"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Small tan cricket at baseboard with screw for scale; head stripes, long antennae, enlarged hind legs, female-like rear projection. Not depicted singing. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Light tan body with dark head bands; Two very long threadlike antennae; Enlarged spined hopping hind legs; Folded veined forewings over abdomen; Rear ovipositor-like projection and cerci. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "2fd284746ae74148d7950dec7bdb631a797b5430c6f892ce0ec7a9d010148a2e",
+    "path": "/images/articles/generated/guide-house-cricket-identify-2fd284746ae7.webp"
+  },
+  "draftSha256": "374a92a3d727e5746dba188ed64940dc11921e8dda5fd6ad6f9b7e81adbdbed6"
+}

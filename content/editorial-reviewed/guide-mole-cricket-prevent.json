@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-mole-cricket-prevent",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו הצורך להבחין בין נבילה מסיבות שונות, הקשר למחילות ומיני ערצבים שונים בישראל, והעדפת בירור לפני שימוש בחומרים.",
+    "sources": [
+      [
+        "מחקר מיון – ערצבים בישראל",
+        "https://doi.org/10.1046/j.1365-3113.1998.00048.x"
+      ],
+      [
+        "Orthoptera Species File – G. tali",
+        "https://orthoptera.speciesfile.org/otus/837565"
+      ],
+      [
+        "University of California Riverside – crickets",
+        "https://entomology.ucr.edu/we-ch-12"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Gardener examines damp soil near wilted seedling and healthy vegetables, flashlight and drip line visible; no discernible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Gardener examines damp soil near wilted seedling and healthy vegetables, flashlight and drip line visible; no discernible arthropod.",
+      "limitations": "Context-only preventive illustration; no animal visible, no species or anatomical identification claimed.",
+      "imageSha256": "d2e61e374ed98b1413b804f1f9a87fc7d14146bc5685c2f944985d726694fe51",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Gardener examines damp soil near wilted seedling and healthy vegetables, flashlight and drip line visible; no discernible arthropod. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "d2e61e374ed98b1413b804f1f9a87fc7d14146bc5685c2f944985d726694fe51",
+    "path": "/images/articles/generated/guide-mole-cricket-prevent-d2e61e374ed9.webp"
+  },
+  "draftSha256": "a55449f4d23ed564387158221d7a35f565fc7f366b139aa570b6b00dad74e905"
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-armadillidium-vulgare-pill-bug-prevent",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "אומתו הסתמכות טחביות על לחות, הפחתת חדירה באמצעות שיפור ניקוז ואטימה, והימנעות מהדברה נרחבת ללא צורך.",
+    "sources": [
+      [
+        "UC IPM – pillbugs and sowbugs",
+        "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/"
+      ],
+      [
+        "University of Maryland – pillbugs",
+        "https://extension.umd.edu/resource/pillbugs-and-sowbugs"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Close view of damp soil, drip irrigation, leaves and sliding door threshold; no discernible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Close view of damp soil, drip irrigation, leaves and sliding door threshold; no discernible arthropod.",
+      "limitations": "Context-only preventive illustration; no animal visible, no species or anatomical identification claimed.",
+      "imageSha256": "af62c8243ec7ffda9899e1473af006e407fc887e9b928663bcbf8b7a601c75d3",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Close view of damp soil, drip irrigation, leaves and sliding door threshold; no discernible arthropod. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "af62c8243ec7ffda9899e1473af006e407fc887e9b928663bcbf8b7a601c75d3",
+    "path": "/images/articles/generated/guide-armadillidium-vulgare-pill-bug-prevent-af62c8243ec7.webp"
+  },
+  "draftSha256": "315985ac8ccf6647ab7b5ba2e51789c55a0c6576da6cad73920945477107dd06"
+}
