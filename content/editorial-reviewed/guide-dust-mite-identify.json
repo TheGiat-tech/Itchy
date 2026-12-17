@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-dust-mite-identify",
+  "draftSha256": "5b9167a8618c6e034849c0cd84749439bc1b933aac381c1005251ee5f8b3f2f9",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Mayo Clinic supports dust-mite allergen sources, nasal and asthma symptoms, role of diagnostic evaluation and exposure reduction; not an external bite diagnosis.",
+    "sources": [
+      [
+        "שערי צדק – אלרגיה ואימונולוגיה, מניעת חשיפה לקרדית",
+        "https://www.szmc.org.il/departments/wilf-childrens-hospital/alergya-veimnologya-klinit/"
+      ],
+      [
+        "Mayo Clinic – אבחון וטיפול באלרגיה לקרדית",
+        "https://www.mayoclinic.org/diseases-conditions/dust-mites/diagnosis-treatment/drc-20352178"
+      ],
+      [
+        "Mayo Clinic – dust mite allergy symptoms and causes",
+        "https://www.mayoclinic.org/diseases-conditions/dust-mites/symptoms-causes/syc-20352173"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult uses tissue at edge of bed surrounded by pillows, bedding and morning light. No falsely visible microscopic mites, no implied diagnostic test.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Adult uses tissue at edge of bed surrounded by pillows, bedding and morning light. No falsely visible microscopic mites, no implied diagnostic test.",
+      "limitations": "Contextual illustration only; no visible specimen or species-identification claim.",
+      "imageSha256": "df525ac5e9eb7e3e7a89259796c1bfc64c5a3b6f7970a15f603fe815c6c2b52f"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Wide natural lifestyle editorial photograph of a normal Israeli bedroom in the morning. An adult sits at the edge of a neatly made bed holding a tissue, with pillows, fabric bedding and sunlight entering through a window. The scene conveys possible morning allergy symptoms without diagnosing the person. Dust mites are microscopic and must not be shown as visible insects in the room. No magnification inset, no medical products, no text, no excessive dust, realistic domestic atmosphere. No visible insects, mites, or magnification; prevention or symptom context only. No text in image.",
+    "sha256": "df525ac5e9eb7e3e7a89259796c1bfc64c5a3b6f7970a15f603fe815c6c2b52f",
+    "path": "/images/articles/generated/guide-dust-mite-identify-df525ac5e9eb.webp"
+  }
+}

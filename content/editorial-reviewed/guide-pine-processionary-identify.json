@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-pine-processionary-identify",
+  "draftSha256": "0aed31ee35901390ccc005e390e2142916e1a6d221c35594f300017061719ca1",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli Education Ministry KKL warning, Cuticula and health ministry support winter silk shelters, procession, urticating hairs, avoiding contact and medical advice; Cuticula veterinarian article corroborates danger to pets.",
+    "sources": [
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות ומגע בתהלוכן",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "קוטיקולה – תהלוכן האורן",
+        "https://www.cuticula.co.il/תהלוכן-האורן-טוואי-התהלוכה-processionary-pine-moth/"
+      ],
+      [
+        "משרד החינוך – אזהרת קק״ל למטיילים",
+        "https://hadshon.education.gov.il/articles/the-pine-procession/"
+      ],
+      [
+        "קוטיקולה – פרעושים, קרציות וחיות המחמד שלכם",
+        "https://www.cuticula.co.il/פרעושים-קרציות-וחיות-המחמד-שלכם-פינתה/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Compared enlarged procession to photographed T. wilkinsoni: dark segmented caterpillar bodies with orange dorsal patches and pale lateral hairs, dark head, similar relative size on pine needles, moving single file; actual underside and prolegs obscured.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Thaumetopoea wilkinsoni, late-instar-like larvae",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Thaumetopoea_wilkinsoni_caterpillars_in_Cyprus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Thaumetopoea_wilkinsoni_Procession_in_Türkiye.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cuticula.co.il/תהלוכן-האורן-טוואי-התהלוכה-processionary-pine-moth/",
+        "https://hadshon.education.gov.il/articles/the-pine-procession/"
+      ],
+      "observedFeatures": [
+        "Dark cylindrical segmented larval bodies",
+        "Rusty orange-brown dorsal patches along segments",
+        "Pale long hairs on lateral and dorsal surfaces",
+        "Dark anterior head region",
+        "Single-file head-to-tail procession on pine-needle litter"
+      ],
+      "findings": "Compared enlarged procession to photographed T. wilkinsoni: dark segmented caterpillar bodies with orange dorsal patches and pale lateral hairs, dark head, similar relative size on pine needles, moving single file; actual underside and prolegs obscured.",
+      "limitations": "Underside, true legs and prolegs are not resolvable in side view; no certainty of instar or species from the illustration alone.",
+      "imageSha256": "6b738ffbc36b4d3075348dcf55dbe7169cdf7fefc03b7780805029d5911b80c7"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Wide documentary-style editorial illustration of a pine woodland in Israel during the cool season. A small single-file procession of naturally sized hairy pine processionary caterpillars crosses the pine-needle-covered ground near the edge of a walking path. Show trunks, woodland floor and a distant white silk nest high in the branches for ecological context. No person or animal near the larvae, no touching, no giant insects, no text, no medical imagery, natural soft winter light. Specifically Thaumetopoea wilkinsoni late instar processionary larvae, not oak processionary or other generic caterpillar. Late larvae dark gray-black dorsal surface, reddish-brown dorsal patches and tufts of long off-white hairs along segmented body, black head caps; each 3–4cm, pine needles similarly long. True caterpillar body with three pairs small thoracic legs and short abdominal prolegs mostly below body, not centipede legs; 5–7 larvae in head-to-tail single line. Do not create exaggerated colors or giant bristles.",
+    "sha256": "6b738ffbc36b4d3075348dcf55dbe7169cdf7fefc03b7780805029d5911b80c7",
+    "path": "/images/articles/generated/guide-pine-processionary-identify-6b738ffbc36b.webp"
+  }
+}

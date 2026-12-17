@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-paper-wasp-prevent",
+  "draftSha256": "7003608cce895feffe67a3d6f6e641e78299ee870d51998ec229f48b44505fd7",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula, Insectour and UC IPM support exposed paper nests, sheltered structural spaces, avoiding disturbance, not treating indiscriminately and safely observing suspicious activity.",
+    "sources": [
+      [
+        "Insectour – בין דבורה לצרעה",
+        "https://www.insectour.com/בין-דבורה-לצרעה"
+      ],
+      [
+        "קוטיקולה – הצרעות המטרידות את האדם",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      [
+        "קוטיקולה – בקרה והדברה של צרעות",
+        "https://www.cuticula.co.il/בקרה-והדברה-של-צרעות/"
+      ],
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "UC IPM – צרעות חברתיות",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Folded umbrella, chairs and pergola with adult observing from a distance; no visible arthropods, no nest falsely suggested and no unsafe contact.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Folded umbrella, chairs and pergola with adult observing from a distance; no visible arthropods, no nest falsely suggested and no unsafe contact.",
+      "limitations": "Contextual illustration only; no visible specimen or species-identification claim.",
+      "imageSha256": "80dd7d46a8d8138d9c9952127e682ece7132421e56a5054cc16e2591201c2452"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Horizontal lifestyle editorial photograph of a modest Israeli garden in spring, with a folded patio umbrella, outdoor chairs and a wooden pergola. An adult standing at a comfortable distance looks over the unused garden equipment before setting up the seating area. Show plausible sheltered folds and beams without depicting a close approach to any nest. Green plants, soft spring sunlight, natural colors, no pesticide products, no ladder, no text, no exaggerated insects. No visible insects, mites, or magnification; prevention or symptom context only. No text in image.",
+    "sha256": "80dd7d46a8d8138d9c9952127e682ece7132421e56a5054cc16e2591201c2452",
+    "path": "/images/articles/generated/guide-paper-wasp-prevent-80dd7d46a8d8.webp"
+  }
+}

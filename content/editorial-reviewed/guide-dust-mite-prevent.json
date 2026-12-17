@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-dust-mite-prevent",
+  "draftSha256": "8c5c5718aad66c32d5260c90bbd820eb1463b295e99df3073add6b21e4554790",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Mayo Clinic recommendations include hot washing above 54.4 C, covers, damp dusting, relative humidity below 50%, and medical management; article qualifies washing for fabric care and avoids treatment promises.",
+    "sources": [
+      [
+        "שערי צדק – אלרגיה ואימונולוגיה, מניעת חשיפה לקרדית",
+        "https://www.szmc.org.il/departments/wilf-childrens-hospital/alergya-veimnologya-klinit/"
+      ],
+      [
+        "Mayo Clinic – אבחון וטיפול באלרגיה לקרדית",
+        "https://www.mayoclinic.org/diseases-conditions/dust-mites/diagnosis-treatment/drc-20352178"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult fits clean pillow cover onto pillow beside mattress with fitted covering. No visible mites, chemicals, branding or claims of guaranteed treatment.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Adult fits clean pillow cover onto pillow beside mattress with fitted covering. No visible mites, chemicals, branding or claims of guaranteed treatment.",
+      "limitations": "Contextual illustration only; no visible specimen or species-identification claim.",
+      "imageSha256": "d3fabb930e913169529ccaed87ca548d0425f3c0cff20c492aae85a2e4f3a3aa"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Wide realistic lifestyle editorial photograph in an ordinary Israeli bedroom during a bedding change. An adult places a clean washable pillow cover on a pillow beside a mattress with a fitted protective cover. Include a simple bedside shelf, a closed storage drawer and an open window only as ordinary room context. No microscopic mites depicted at false scale, no commercial branding, no sprays, no medical devices, no lettering, natural daylight and realistic hands. No visible insects, mites, or magnification; prevention or symptom context only. No text in image.",
+    "sha256": "d3fabb930e913169529ccaed87ca548d0425f3c0cff20c492aae85a2e4f3a3aa",
+    "path": "/images/articles/generated/guide-dust-mite-prevent-d3fabb930e91.webp"
+  }
+}
