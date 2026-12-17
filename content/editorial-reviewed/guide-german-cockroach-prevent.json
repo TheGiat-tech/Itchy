@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-german-cockroach-prevent",
+  "draftSha256": "2be60436abfaa2340e35d4c01f0a4f0447afd3052b64e67e235b347847b7ead5",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM supports sanitation, removal of water and harborages, sticky insect monitors and recording catches to target control. Israeli registry confirms appropriate label and user restrictions; Insectour confirms reproduction mechanism. No dosing recommendations, electrical disassembly or indiscriminate spray.",
+    "sources": [
+      [
+        "UC IPM – תיקנים בבית",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "Insectour – אסטרטגיות הטלה והדגרת ביצים בתיקנים",
+        "https://www.insectour.com/%D7%AA%D7%99%D7%A7%D7%A0%D7%99%D7%9D-%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%95%D7%AA-%D7%94%D7%98%D7%9C%D7%94-%D7%95%D7%94%D7%93%D7%92%D7%A8%D7%AA-%D7%91%D7%99%D7%A6%D7%99%D7%9D"
+      ],
+      [
+        "המשרד להגנת הסביבה – תכשירים מורשים בישראל",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows an adult using a flashlight at an accessible kitchen kickboard beside a dishwasher with a small cockroach at the seam. No dismantling, no exposed wiring, no text or overt chemical use.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Realistic editorial photograph in a small but tidy Israeli kitchen. An adult is visually inspecting the accessible kickboard beside a dishwasher and sink using a small flashlight, with closed food storage containers in the background. Show natural apartment details and plausible perspective, no appliance disassembly, no exposed wiring, no pesticide bottles. A tiny German cockroach may be visible near the cabinet seam, accurately scaled and striped. Horizontal magazine photograph, soft indoor light, no text. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "fc756b1c99160a88fb8d7ac1dfa051a1bccabf5912f5334940f081983b882434",
+    "path": "/images/articles/generated/guide-german-cockroach-prevent-fc756b1c9916.webp"
+  }
+}

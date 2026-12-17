@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-ants-prevent",
+  "draftSha256": "4291d3577c30767c2911f51d31eb57523313ccf0addb174eaa66dd076070dd5c",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms removing food and moisture, wiping pheromone trails with soapy water, sealing identified entry cracks and using baits where suitable. The Israeli authorized pesticide register confirms label restrictions and public/professional classification. No promise of eradication or chemical recipe.",
+    "sources": [
+      [
+        "UC IPM – נמלים בבית",
+        "https://ipm.ucanr.edu/QT/antscard.html"
+      ],
+      [
+        "UC IPM – ניהול מפגעי נמלים",
+        "https://ipm.ucanr.edu/home-and-landscape/ants/"
+      ],
+      [
+        "המשרד להגנת הסביבה – מאגר תכשירים מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows a domestic sink and counter, sealed food containers and a discreet small ant trail at the seam while a hand wipes the surface. Scale is plausible and no chemicals, writing or overlays appear.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Horizontal realistic editorial photograph in an ordinary Israeli home kitchen. A person's hand uses a damp cloth near the backsplash, with two clear closed food storage containers and a small believable trail of tiny ants near a distant corner seam, away from food. A sink and cabinet fronts establish the setting. Focus on everyday prevention and the entry location, not a giant insect or posed stock-photo smile. Natural daylight, restrained colors, no sprays, no chemical labels, no lettering or collage. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "f61cc9e649011997c4a2bb78c9d3247995daa1e6251e57655c511b53212e078d",
+    "path": "/images/articles/generated/guide-house-ants-prevent-f61cc9e64901.webp"
+  }
+}

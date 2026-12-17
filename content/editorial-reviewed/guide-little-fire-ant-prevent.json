@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-little-fire-ant-prevent",
+  "draftSha256": "8b5c2c805e378db201346aaf54729e909bc5d8f2159599e4dcc603dc16cff87e",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli ministry and nursery dataset advise inspecting new plants and interpreting negative monitoring cautiously; Ramat Hanadiv establishes nurseries, pots and soil as spread pathways. The pesticide registry supports label restrictions. Advice avoids improvised treatment or moving suspect material.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה – פעילות ניטור ומניעת הפצה",
+        "https://www.gov.il/he/pages/fire-ant"
+      ],
+      [
+        "מאגר ניטור נמלת האש במשתלות",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/fireant"
+      ],
+      [
+        "מאגר תכשירי הדברה מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ],
+      [
+        "Ramat Hanadiv – מחקר על נמלת האש הקטנה",
+        "https://www.ramat-hanadiv.org.il/en/mehkarim/dealing-with-the-little-fire-ant-at-ramat-hanadiv-mapping-treatment-and-monitoring/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows two potted plants on a tiled balcony, one on a saucer, and a person using a phone to visually inspect a pot rim. Natural proportions, no pesticide, no visible unsafe insect handling, no labels.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Landscape editorial photograph of two newly bought potted plants on a clean tiled Israeli balcony, one on a removable saucer. An adult crouches at a comfortable distance inspecting pot rims and the saucer visually; a phone is available for documentation. The scene illustrates inspection before arranging plants, not pesticide treatment. No exaggerated insect, no identifiable person, no chemical bottles, no labels or lettering. Natural daylight, realistic scale, understated practical magazine composition. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "c64debd5612a92196d02f31dd70635d15e167d39854177daa64433220c08a869",
+    "path": "/images/articles/generated/guide-little-fire-ant-prevent-c64debd5612a.webp"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-bed-bug-prevent",
+  "draftSha256": "cb4e3f770e83a69e905f1f716eb055e357633d5bfc2ac82b6a50964c9b98f4d7",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "EPA travel guidance confirms inspecting mattresses and luggage stands, leaving luggage off beds, inspecting on return, and that suitable dryer heat is more reliable than washing alone. CDC confirms hitchhiking and no cleanliness requirement; Cuticula provides local context. No improvised heat or chemical treatment.",
+    "sources": [
+      [
+        "CDC – מידע על פשפשי מיטה",
+        "https://www.cdc.gov/bed-bugs/about/"
+      ],
+      [
+        "EPA – זיהוי פשפש המיטה",
+        "https://www.epa.gov/bedbugs/how-find-bed-bugs"
+      ],
+      [
+        "קוטיקולה – פשפש המיטה בישראל בעבר ובהווה",
+        "https://www.cuticula.co.il/%D7%A4%D7%A9%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%98%D7%94-cimex-lectularius-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%A2%D7%91%D7%A8-%D7%95%D7%91%D7%94%D7%95%D7%95%D7%94/"
+      ],
+      [
+        "EPA – טיפים לנוסעים",
+        "https://www.epa.gov/bedbugs/tips-travel"
+      ],
+      [
+        "EPA – מניעה בבית",
+        "https://www.epa.gov/bedbugs/protecting-your-home-bed-bugs"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows a suitcase on a luggage rack in a home entrance, with a closed laundry bag and adult looking at the zip seam. Contextual prevention rather than a giant insect or unsafe treatment; no text.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. A photorealistic horizontal lifestyle editorial photograph in the entrance area of an ordinary Israeli apartment after travel. Show a carry-on suitcase open on a stable luggage stand rather than a bed, a closed laundry bag and folded clothes. An adult is looking at the suitcase seam, not spraying it. Warm daylight, realistic travel details, uncluttered composition, focus on preventive behavior. No giant bed bugs, no graphic overlays, no text or product branding. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "d26a068f324e5ad82d9ee75e4fc663e18b7d772b0b65ad2a92e4b0e70a7fe691",
+    "path": "/images/articles/generated/guide-bed-bug-prevent-d26a068f324e.webp"
+  }
+}

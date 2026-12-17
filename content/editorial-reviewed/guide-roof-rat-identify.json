@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-roof-rat-identify",
+  "draftSha256": "5d3cf49c1d59db92a104b08a489fe1cc42d9923802936e4f5770e47e8904ea3e",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms slender climbing roof rats, long tails and aboveground nesting including attics, contrasted with stockier Norway rats. CDC confirms entry inspection and no dry sweeping or vacuuming of contaminated material. No diagnosis solely from noise and no unsafe roof access.",
+    "sources": [
+      [
+        "UC IPM – חולדות בסביבת הבית",
+        "https://ipm.ucanr.edu/home-and-landscape/rats/"
+      ],
+      [
+        "CDC – מניעת חדירת מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html"
+      ],
+      [
+        "CDC – ניקוי לאחר מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows a slender rat with prominent ears and long tail moving along a wooden roof beam near a screened vent, surrounded by storage objects. Realistic roof context, no human climbing, poison or text; illustrative not diagnostic.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Wide editorial illustrative photograph inside a believable residential roof void, viewed from a safe access point. A slender dark grey-brown roof rat with prominent ears and a proportionately long thin tail moves along a wooden beam near a small ventilation opening. Show the roof structure and adjacent stored objects to convey the setting. Realistic size, no blood, no person climbing, no poison, no labels or watermark, softly directional natural light. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "7cb7e423e91b579fa3dbf1a557118d0fb10503efc1933e45bd2c1e73979671d8",
+    "path": "/images/articles/generated/guide-roof-rat-identify-7cb7e423e91b.webp"
+  }
+}

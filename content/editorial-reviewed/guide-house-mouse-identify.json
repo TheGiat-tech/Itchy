@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-mouse-identify",
+  "draftSha256": "e39499bef4426b6c3b7c34ce7179b06cc97022906b0ca8cc586786ec73fee405",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms signs such as droppings and gnaw marks, nocturnal activity and concealed locations. CDC corroborates avoiding dry sweeping and vacuuming of droppings, using gloves and disinfectant, and extra precautions for heavy contamination. The article does not identify a species based on noise alone.",
+    "sources": [
+      [
+        "UC IPM – עכבר הבית",
+        "https://ipm.ucanr.edu/home-and-landscape/house-mouse/"
+      ],
+      [
+        "CDC – ניקוי בטוח לאחר פעילות מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+      ],
+      [
+        "המשרד להגנת הסביבה – חלופות למלכודות דבק",
+        "https://www.gov.il/he/pages/glue_traps_for_mice"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows a small anatomically plausible gray-brown mouse with a narrow tail near a kitchen pantry and exposed pipe gap, surrounded by food containers. No poison, gore, labels or oversized rodent.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Horizontal editorial wildlife-in-home illustration in a modest Israeli apartment pantry at dusk. A single small grey-brown house mouse, with realistic round ears and thin tail, pauses at the base of a closed cabinet near an accessible pipe opening. Food containers and a tiled floor establish the setting. Keep the mouse true to scale and not anthropomorphic; no dramatic mess, no traps, no poison, no text, realistic shadows and warm household lighting. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "0e5badfa2e54cdd29c7fc2bc8d4742b03b148bfcf7c28d4b3042506b9ee4bd2c",
+    "path": "/images/articles/generated/guide-house-mouse-identify-0e5badfa2e54.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-little-fire-ant-identify",
+  "draftSha256": "0d7e23cc8c4f54b57c9e478c3cc106a599090e100c8efa12ff157afe4dba6765",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli environmental ministry guidance and nursery monitoring data confirm the invasive ant, painful stings, plant-mediated spread and limitations of a negative inspection. Ramat Hanadiv confirms tiny workers and dispersal via pots, soil and compost. No diagnosis from color or bites alone; avoids direct contact.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה – ניטור נמלת האש הקטנה",
+        "https://www.gov.il/he/pages/fire-ant"
+      ],
+      [
+        "המשרד להגנת הסביבה – ניטור במשתלות",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/fireant"
+      ],
+      [
+        "Ramat Hanadiv – מחקר על נמלת האש הקטנה",
+        "https://www.ramat-hanadiv.org.il/en/mehkarim/dealing-with-the-little-fire-ant-at-ramat-hanadiv-mapping-treatment-and-monitoring/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "The original draft image was rejected for oversized dark ants. Replacement directly inspected: terrace and planting pot with tiny pale amber ants on the rim at unobtrusive scale, no handling or text. Illustrative scene, not a taxonomic diagnostic photograph.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "A natural original wide 16:9 editorial photo of a bright Israeli balcony, a terracotta pot with soil and foliage in the foreground and balcony furniture visible further away. On the pot lip there is a barely discernible small cluster of TINY pale amber-yellow, almost translucent little fire ant workers (Wasmannia auropunctata), about 1.5 mm long in the real scene — much less than the diameter of a soil pebble, individually barely visible in this wide environmental composition. Avoid any large visible ant bodies. Not a macrophotograph or an identification chart; a quiet illustration of inspecting new planting pots. Soft natural daylight, subtle realistic detail, no person, labels or text.",
+    "sha256": "0d17add5db65048f4aff20e18030f4823d1c8f628ecfc7e9c80ede8cadca58e2",
+    "path": "/images/articles/generated/guide-little-fire-ant-identify-0d17add5db65.webp"
+  }
+}
