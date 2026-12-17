@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-ants-identify",
+  "draftSha256": "d16336e41c8e6731051c81906b545266614db2f66bfda8aec415d87963f246ed",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM supports food and moisture attraction, trail behavior, sealing entries, sanitation and limits of indoor spraying. Israeli government documentation supports the invasive little fire ant warning and painful stings; Cuticula corroborates foraging trails and indoor nuisance. The article avoids pesticide recipes, over-identification and definitive nest claims.",
+    "sources": [
+      [
+        "UC IPM – נמלים בסביבת הבית",
+        "https://ipm.ucanr.edu/home-and-landscape/ants/"
+      ],
+      [
+        "UC IPM – נמלים בבית",
+        "https://ipm.ucanr.edu/QT/antscard.html"
+      ],
+      [
+        "קוטיקולה – מזיקים בחורף",
+        "https://www.cuticula.co.il/%D7%94%D7%9E%D7%96%D7%99%D7%A7%D7%99%D7%9D-%D7%A9%D7%9C-%D7%94%D7%97%D7%95%D7%A8%D7%A3-%D7%95%D7%90%D7%99%D7%9A-%D7%9C%D7%94%D7%A8%D7%97%D7%99%D7%A7-%D7%90%D7%95%D7%AA%D7%9D-%D7%9E%D7%94%D7%91%D7%99/"
+      ],
+      [
+        "המשרד להגנת הסביבה – נמלת האש הקטנה",
+        "https://www.gov.il/he/pages/fire-ant"
+      ],
+      [
+        "קוטיקולה – לא עומדות בפיתוי",
+        "https://www.cuticula.co.il/%D7%9C%D7%90-%D7%A2%D7%95%D7%9E%D7%93%D7%95%D7%AA-%D7%91%D7%A4%D7%99%D7%AA%D7%95%D7%99/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Visually inspected the actual generated 1672×941 image. A realistic kitchen counter, sink, food container and narrow trail of small worker ants at the wall seam illustrate the article. No overlay, watermark or stock imagery. Individual details are plausible; the image is expressly not diagnostic photography.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset type: original horizontal editorial illustration for the Hebrew Itchy magazine article on why ants keep returning to a clean kitchen. Wide realistic everyday Israeli apartment kitchen with pale stone counter, closed glass food jar, tiny crumbs near the edge, and a subtle but visible trail of realistically small dark worker ants along the counter-to-backsplash joint toward a narrow gap. Sink and backsplash visible; natural scale, no exaggerated infestation, no giant insects, no lettering, logos, pesticides or watermark. Natural soft morning light and landscape 16:9 framing.",
+    "sha256": "5f9270bdd346ae06d5ec81cacce65515b02160f6fcc6af8e32468fee964f5d95",
+    "path": "/images/articles/generated/guide-house-ants-identify-5f9270bdd346.webp"
+  }
+}
