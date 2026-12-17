@@ -199,6 +199,7 @@ export function seedQueue(plan, done, authored, failures={}){
  return plan.filter(t=>!done.has(t.id)&&authored.has(t.id)).sort((a,b)=>(failures[a.id]?.attempts||0)-(failures[b.id]?.attempts||0));
 }
 async function main(){
+ if(fs.existsSync(path.join(root,"content/editorial-publication-policy.json"))){console.log("Progressive editorial publication uses the offline reviewed workflow only; no AI API calls.");return;}
  const mode=process.env.EDITORIAL_MODE||"weekly";
  if(!["seed","weekly"].includes(mode)) throw Error("Invalid editorial mode");
  const active=fs.existsSync(statePath);

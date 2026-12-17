@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "mode": "progressive-reviewed",
+  "approvedAt": "2026-12-17",
+  "legacyImageHashes": {
+    "guide-american-cockroach-identify": "42e6b83a3ee8802f0ee542017a37ca7d467114cdc575bd01f5f3a5c082710a91",
+    "guide-asian-tiger-mosquito-identify": "e9f7382e8904a1ad92eca7d426b05a17a88249309aa0bd8406dd05cb5f742c43",
+    "guide-bed-bug-identify": "4eb8d907e8c59db28508dfb9d4dc191cf3f2241196d8dcb599b51dd8091a5929",
+    "guide-cat-flea-identify": "8ef0346e8b07a0a7ab0f5ee67653355e242306798bee25e8a81ad641842a1c0f",
+    "guide-drain-fly-identify": "41e2e8d02dc410b2ce9a7cc170b7b5302b30c5e8d9e70ef63d6e0be9505242f4",
+    "guide-fruit-fly-identify": "d75322d5f6410fc54b5c651b05f9cab3ef8895d48591cd09feafc263b365bb1b",
+    "guide-german-cockroach-identify": "d0d4a0b1a43fd1e610106d3c3962579df6db5f3cd858624596a1b0f54b3188b6",
+    "guide-german-cockroach-prevent": "fc756b1c99160a88fb8d7ac1dfa051a1bccabf5912f5334940f081983b882434",
+    "guide-house-ants-identify": "5f9270bdd346ae06d5ec81cacce65515b02160f6fcc6af8e32468fee964f5d95",
+    "guide-house-ants-prevent": "f61cc9e649011997c4a2bb78c9d3247995daa1e6251e57655c511b53212e078d",
+    "guide-house-mouse-identify": "0e5badfa2e54cdd29c7fc2bc8d4742b03b148bfcf7c28d4b3042506b9ee4bd2c",
+    "guide-indian-meal-moth-identify": "aeaacd2a0f9fa50d50a68fe6a587f0b97398ccb75c8257047c22fc984903dff1",
+    "guide-little-fire-ant-identify": "0d17add5db65048f4aff20e18030f4823d1c8f628ecfc7e9c80ede8cadca58e2",
+    "guide-norway-rat-identify": "5231f719798ce08011fc5b3e892580ba4c41dc9ec7ec372e197dd4ad43d70d4f",
+    "guide-rice-weevil-identify": "96cf3323f83ed77cfa6c9d295d1e9d83b69f9ff4a2d80fe7d0d63e639aa70bfa",
+    "guide-roof-rat-identify": "7cb7e423e91b579fa3dbf1a557118d0fb10503efc1933e45bd2c1e73979671d8",
+    "guide-silverfish-identify": "52123c31630ad4effe475d53c143334f326b9741cdf5a8c8320917e040ef5efe",
+    "guide-termites-identify": "680388a2fbdced2e1ae7f372687d87db1c1a7539c0ea3074ea59985599234573"
+  },
+  "legacyScope": "Exactly the 18 previously text- and visually-reviewed images already present at the owner-authorized initial release. Not morphology-certified; no new exemption. Any replacement or new article requires the strict gate.",
+  "weeklyRequiresCompleteMorphology": true
+}
