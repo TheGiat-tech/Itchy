@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-fly-prevent",
+  "draftSha256": "8ac7ef77cdc6cb29e75c2532641d061f5f36d083a92b8641366e5d33d19ce2cf",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UMN and USU support exclusion/screens and sanitation of breeding sources. Israel Health Ministry food hygiene supports required refrigeration independent of covering. Practical prevention, no unsafe spraying over served food.",
+    "sources": [
+      [
+        "אוניברסיטת יוטה – זבוב הבית",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/house-fly"
+      ],
+      [
+        "אוניברסיטת מינסוטה – מניעת זבובים",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/flies"
+      ],
+      [
+        "משרד הבריאות – בטיחות והיגיינה במזון",
+        "https://www.gov.il/he/pages/food-hygiene?chapterIndex=2"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Family table with reusable food covers, screened window and an adult adjusting cover. No insects depicted; contextual prevention.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Family table with reusable food covers, screened window and an adult adjusting cover. No insects depicted; contextual prevention.",
+      "limitations": "No arthropod depicted; behavioral/contextual prevention illustration, not a species identification image.",
+      "imageSha256": "12ce3cae8cc1522dc55ee15a459b9327f0d1a4595809afa7e5353a7589dc2221"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original horizontal 16:9 editorial illustration for Hebrew public pest education. Horizontal natural lifestyle editorial photograph in an ordinary Israeli family apartment shortly before a Friday dinner. Show an inviting dining table with several dishes under simple reusable food covers, a screened open window and the adjacent kitchen. A family member adjusts a cover in a candid gesture. Warm late afternoon light, authentic domestic details, no staged advertising pose, no insecticide, no text or logos, no oversized insects, realistic hands.  ",
+    "sha256": "12ce3cae8cc1522dc55ee15a459b9327f0d1a4595809afa7e5353a7589dc2221",
+    "path": "/images/articles/generated/guide-house-fly-prevent-12ce3cae8cc1.webp"
+  }
+}

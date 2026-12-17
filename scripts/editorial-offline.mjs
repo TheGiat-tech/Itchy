@@ -17,12 +17,24 @@ export const manuscriptHash=d=>hash(JSON.stringify(d));
 const files=(p,re)=>fs.existsSync(p)?fs.readdirSync(p).filter(x=>re.test(x)).sort():[];
 const insist=(x,msg)=>{if(!x)throw Error(msg)};
 const goodSources=s=>Array.isArray(s)&&s.length>=2&&s.every(x=>Array.isArray(x)&&x.length===2&&typeof x[0]==="string"&&typeof x[1]==="string"&&/^https:\/\//.test(x[1]))&&new Set(s.map(x=>x[1])).size>=2;
+// Morphology approval binds explicit visual-reference evidence to the exact asset.
+export function morphologyReviewPassed(r){
+ const m=r?.visualReview?.morphology;
+ if(!m||m.version!==1||m.pass!==true||m.imageSha256!==r?.image?.sha256||typeof m.findings!=="string"||m.findings.length<40||typeof m.limitations!=="string"||m.limitations.length<20)return false;
+ if(m.mode==="context-only")return m.noVisibleArthropod===true&&Array.isArray(m.referenceImages)&&m.referenceImages.length===0;
+ if(m.mode!=="visible-subject"||typeof m.taxon!=="string"||m.taxon.length<4)return false;
+ return Array.isArray(m.referenceImages)&&m.referenceImages.length>=1&&m.referenceImages.every(x=>typeof x==="string"&&/^https:\/\/commons\.wikimedia\.org\/wiki\/File(?::|%3A)/i.test(x))&&Array.isArray(m.scientificReferences)&&m.scientificReferences.length>=1&&m.scientificReferences.every(x=>typeof x==="string"&&/^https:\/\//.test(x))&&Array.isArray(m.observedFeatures)&&m.observedFeatures.length>=4&&m.observedFeatures.every(x=>typeof x==="string"&&x.length>=8);
+}
+export function seedMorphologyReady(seed,target){
+ return seed.length===target&&seed.every(morphologyReviewPassed);
+}
 export function verifyRecord(r,d,bytes){
  insist(r.schema===1&&["seed","weekly"].includes(r.kind)&&/^(guide|season)-[a-z0-9-]+$/.test(r.id)&&d.id===r.id,"Invalid approved ID");
  insist(r.draftSha256===manuscriptHash(d),"Manuscript changed after review: "+r.id);
  validateDraft(d);
  insist(r.textReview?.pass===true&&r.visualReview?.pass===true&&r.textReview.method==="web-research"&&r.visualReview.method==="direct-visual-inspection"&&goodSources(r.textReview.sources),"Missing factual or visual review: "+r.id);
  insist(typeof r.textReview.findings==="string"&&r.textReview.findings.length>=40&&typeof r.visualReview.findings==="string"&&r.visualReview.findings.length>=30&&["context","naturalScale","plausibleAnatomy","noTextOrWatermark","originalGeneration"].every(k=>r.visualReview.criteria?.[k]===true),"Incomplete review evidence");
+ if(r.kind==="weekly"||r.visualReview.morphology!==undefined)insist(morphologyReviewPassed(r),"Missing or invalid morphology evidence: "+r.id);
  const img=r.image;
  insist(img&&["chatgpt-imagegen","flux2-klein-4b","flux1-schnell"].includes(img.provider)&&typeof img.prompt==="string"&&img.prompt.length>=150,"Image lacks generation provenance");
  if(img.provider.startsWith("flux"))insist(img.license==="Apache-2.0"&&Number.isInteger(img.seed)&&typeof img.model==="string","Missing FLUX provenance");
@@ -53,6 +65,8 @@ function main(apply){
  const previous=[...drafts.values()];
  for(const {d} of weekly){validateDraft(d,previous);previous.push(d)}
  console.log("Reviewed offline seed: "+seed.size+"/"+plan.length+"; verified unique original image hashes: "+hashes.size);
+ const morphologyReviewed=[...seed.values()].filter(({r})=>morphologyReviewPassed(r)).length;
+ console.log("Morphology-reviewed seed: "+morphologyReviewed+"/"+plan.length+"; earlier approvals require reference audit before replacement.");
  const active=fs.existsSync(statePath);
  if(weekly.length&&!active)throw Error("Weekly publishing cannot begin before seed activation");
  for(const {r} of weekly){
@@ -64,8 +78,8 @@ function main(apply){
   fs.mkdirSync(stage,{recursive:true});
   for(const [id,{r,d}] of seed)fs.writeFileSync(path.join(stage,id+".mdx"),compile(r,d,topics.get(id).name,r.reviewedAt));
   for(const name of files(stage,/\.mdx?$/))if(!seed.has(name.replace(/\.mdx?$/,"")))fs.unlinkSync(path.join(stage,name));
-  fs.writeFileSync(statusPath,JSON.stringify({authored:drafts.size,staged:seed.size,total:plan.length,mode:"offline-reviewed",updatedAt:localCalendar().date},null,2)+"\n");
-  if(seed.size===plan.length){
+  fs.writeFileSync(statusPath,JSON.stringify({authored:drafts.size,staged:seed.size,total:plan.length,morphologyReviewed,morphologyTarget:plan.length,mode:"offline-reviewed",updatedAt:localCalendar().date},null,2)+"\n");
+  if(seedMorphologyReady([...seed.values()].map(({r})=>r),plan.length)){
    const expected=new Set(plan.map(t=>t.id+".mdx")), staged=files(stage,/\.mdx?$/);
    insist(staged.length===expected.size&&staged.every(x=>expected.has(x)),"Incomplete staged replacement");
    const old=files(articles,/\.mdx?$/);
@@ -73,7 +87,7 @@ function main(apply){
    for(const f of staged)fs.renameSync(path.join(stage,f),path.join(articles,f));
    fs.writeFileSync(statePath,JSON.stringify({version:2,seedIds:plan.map(t=>t.id),retiredSlugs:old.map(x=>x.replace(/\.mdx?$/,"")),activatedAt:localCalendar().date,mode:"offline-reviewed"},null,2)+"\n");
    console.log("All reviewed articles installed; site build required before commit.");
-  }else console.log("Old published articles retained unchanged.");
+  }else console.log("Old published articles retained unchanged; both complete seed and morphology-reference review required.");
  }else{
   const current=files(articles,/^season-.*\.mdx$/);
   let last=current.map(f=>String(matter(fs.readFileSync(path.join(articles,f),"utf8")).data.date)).sort().at(-1);

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-dog-tick-prevent",
+  "draftSha256": "8737254a80af1df1ca17192de5dfa92c86c76096831ba4a97ad05e205ade651b",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms daily pet checks around ears, collar and toes, brown dog ticks can infest homes, veterinary-recommended prevention, cat sensitivity, prompt assessment of appetite/behavior change. CDC tick-bite guidance supports medical referral after symptoms. No unsafe medication dosing.",
+    "sources": [
+      [
+        "CDC – מניעת קרציות בחיות מחמד",
+        "https://www.cdc.gov/ticks/prevention/preventing-ticks-on-pets.html"
+      ],
+      [
+        "CDC – הסרת קרצית שנצמדה לאדם",
+        "https://www.cdc.gov/ticks/after-a-tick-bite/"
+      ],
+      [
+        "CDC – קרציות חומות ומורפולוגיה",
+        "https://www.cdc.gov/dpdx/ticks/index.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Home entrance after a dog walk; owner checks fur around neck of relaxed dog, leash and washable mat visible; no tick depiction.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Home entrance after a dog walk; owner checks fur around neck of relaxed dog, leash and washable mat visible; no tick depiction.",
+      "limitations": "No arthropod depicted; behavioral/contextual prevention illustration, not a species identification image.",
+      "imageSha256": "883eeb173fd9c1bfdbfa5b76516ccf434197a5b87b534ff9b52b1a183e4fa1d1"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original horizontal 16:9 editorial illustration for Hebrew public pest education. Wide natural editorial lifestyle photograph at the entrance to an ordinary Israeli apartment after an outdoor dog walk. A relaxed dog stands beside its leash while an adult gently checks the fur around the neck and shoulders. Include shoes, doorway and a washable pet mat to tell the story of returning home. Realistic animal behavior and anatomy, no tick close-up needed, no medication products or hazardous treatment, no text, natural late afternoon light.  Prioritize the real household prevention action over an insect close-up; do not invent an indistinct or anatomically implausible pest.",
+    "sha256": "883eeb173fd9c1bfdbfa5b76516ccf434197a5b87b534ff9b52b1a183e4fa1d1",
+    "path": "/images/articles/generated/guide-dog-tick-prevent-883eeb173fd9.webp"
+  }
+}

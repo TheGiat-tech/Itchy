@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-fly-identify",
+  "draftSha256": "2fbe319dc59106054f8b43baedf0c2249e73f21db3a1cac50302fd9cec8c44fb",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "USU, University of Minnesota and Wikipedia description corroborate gray striped Musca domestica and single wing pair, sponging mouthparts, contamination risk and sanitation/source inspection. Differentiates other flies and avoids assuming an infestation.",
+    "sources": [
+      [
+        "אוניברסיטת יוטה – זבוב הבית",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/house-fly"
+      ],
+      [
+        "אוניברסיטת מינסוטה – מניעת זבובים",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/flies"
+      ],
+      [
+        "זבוב הבית – ויקיפדיה (מורפולוגיה)",
+        "https://en.wikipedia.org/wiki/Housefly"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Earlier two versions rejected for unclear morphology or apparent overscale. Final crop compared with photographed adult housefly: gray striped thorax, red eyes, short antennae, transparent wing pair and dark legs. Natural environmental kitchen scene with rice grain as scale reference.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Musca domestica (adult-like illustrative morphology)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Common_Housefly_Musca_domestica_Male_8354.jpg"
+      ],
+      "scientificReferences": [
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/house-fly",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/flies"
+      ],
+      "observedFeatures": [
+        "Red compound eyes and short antennae",
+        "Gray longitudinally dark-striped thorax",
+        "Single visible pair of transparent wings",
+        "Dark jointed thoracic legs, plausible side perspective",
+        "Rice grain provides approximate scale"
+      ],
+      "findings": "Earlier two versions rejected for unclear morphology or apparent overscale. Final crop compared with photographed adult housefly: gray striped thorax, red eyes, short antennae, transparent wing pair and dark legs. Natural environmental kitchen scene with rice grain as scale reference.",
+      "limitations": "Side angle partly obscures opposite legs and fine wing venation; not all four stripes can be counted independently, so this is plausible adult housefly morphology, not a diagnostic taxonomic photograph.",
+      "imageSha256": "c4c8927d3cc85fb1bb47c7dae4bfeeb7ac516d0d091e8febb3ce059a36a7bac1"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Horizontal 16:9 natural photograph, editorial public pest article. Dining table in a normal Israeli kitchen, covered dish, screened window, natural light. In near foreground one SMALL house fly Musca domestica beside a SINGLE uncooked long-grain rice grain on table, fly's body length about same as rice grain 6–7mm; fly and rice at identical distance from camera. The rice grain is only for subtle scale, not prominent. Medium-close environmental framing; enough crisp resolution for fly's dorsal anatomy. Exact adult house fly, gray thorax with four fine dark longitudinal stripes (not three thick wide bands), dark red compound eyes, light gray-brown abdomen with subtle dark median stripe not checkerboard, short antennae, six thin jointed legs, one pair clear wings naturally at rest. Blunt sponging mouthparts. Authentic home scene, not macro larger than life, no text, watermark or chemicals.",
+    "sha256": "c4c8927d3cc85fb1bb47c7dae4bfeeb7ac516d0d091e8febb3ce059a36a7bac1",
+    "path": "/images/articles/generated/guide-house-fly-identify-c4c8927d3cc8.webp"
+  }
+}

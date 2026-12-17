@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-oriental-hornet-prevent",
+  "draftSha256": "a54d62b5f8e61c7a9be6cea62c417cc53bf559eaeff36d95877ed23992aa7584",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula, Insectour and UC IPM support food and water attractants, covering food and drinks, avoiding disturbance of a probable nest and professional intervention. Israel Health Ministry provides emergency guidance. No DIY nest treatment.",
+    "sources": [
+      [
+        "Insectour – בין דבורה לצרעה",
+        "https://www.insectour.com/בין-דבורה-לצרעה"
+      ],
+      [
+        "קוטיקולה – הצרעות המטרידות את האדם",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "UC IPM – צרעות חברתיות",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Family eating outside with covered dishes, closed bottles and covered fruit. First image rejected because a wasp appeared oversized. Replacement has no visible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Family eating outside with covered dishes, closed bottles and covered fruit. First image rejected because a wasp appeared oversized. Replacement has no visible arthropod.",
+      "limitations": "No arthropod depicted; behavioral/contextual prevention illustration, not a species identification image.",
+      "imageSha256": "15c0ca83a5addd3ac87cb425e6a359188012200521565145f8363144a1482661"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original natural 16:9 horizontal editorial photograph of an ordinary Israeli family terrace with shade and plants, during summer lunch. One adult placing a lid over a serving dish, covered sliced fruit in another transparent container, drinks with closed screw caps, family in relaxed background. Authentic candid documentary photography with realistic hands, covered food and garden. NO insects in this image, no nests, no trap, pesticide, branding, text or watermark. The subject is safe prevention, not insect identification.",
+    "sha256": "15c0ca83a5addd3ac87cb425e6a359188012200521565145f8363144a1482661",
+    "path": "/images/articles/generated/guide-oriental-hornet-prevent-15c0ca83a5ad.webp"
+  }
+}

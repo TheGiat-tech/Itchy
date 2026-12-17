@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-german-wasp-identify",
+  "draftSha256": "053fb48a254f048bbc048c46143608665c57132849268c7b49730a8fe8f39108",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula and Insectour confirm Vespula germanica in Israel, compact black/yellow pattern and black antennae; UC IPM confirms concealed nests, food attractants, avoidance and repeated stinging risk; Israeli Health Ministry supports emergency response to severe allergic reaction.",
+    "sources": [
+      [
+        "Insectour – בין דבורה לצרעה",
+        "https://www.insectour.com/בין-דבורה-לצרעה"
+      ],
+      [
+        "קוטיקולה – הצרעות המטרידות את האדם",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "UC IPM – צרעות חברתיות",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Two prior images rejected for uncertain species morphology or giant apparent scale. New cropped view checked against named worker specimens and facial photo: black antenna, black-yellow compact body, dotted yellow face; body below approximately half diameter of nearby cap; closed bin and garden supply context.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Vespula germanica, worker-like morphology",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Vespula_germanica_and_Vespula_pensylvanica_workers.jpg",
+        "https://commons.wikimedia.org/wiki/File:German_Wasp_-_Vespula_germanica....face_-_Flickr_-_gailhampshire.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ],
+      "observedFeatures": [
+        "Compact black and yellow body rather than elongate Polistes",
+        "Visible antenna black through base and tip",
+        "Yellow clypeus with small dark dots",
+        "Yellow and black abdominal bands and compact waist",
+        "Yellow jointed legs and translucent folded wings",
+        "Small body against standard bottle cap scale"
+      ],
+      "findings": "Two prior images rejected for uncertain species morphology or giant apparent scale. New cropped view checked against named worker specimens and facial photo: black antenna, black-yellow compact body, dotted yellow face; body below approximately half diameter of nearby cap; closed bin and garden supply context.",
+      "limitations": "Far-side legs and antenna partly hidden, and dotted facial marks are not independently sufficient for identification. Plausible worker illustration only; no guarantee of exact species from AI pixels.",
+      "imageSha256": "46e6107b430be1e269756fab56225166e45ba6f4fbfc38b664a57a4f0efa4b44"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal editorial scene in an Israeli residential garden, a NORMAL full size closed dark green waste bin beside path and bushes. In near foreground on rim of the bin rests ONE small German yellowjacket (Vespula germanica worker, true 12–13mm long) NEXT TO a small unbranded standard 28mm plastic beverage bottle cap; both on the same surface and at the same distance from camera. The entire body of the wasp, NOT including antennae, must be LESS THAN HALF the diameter of that cap. The bin and the whole garden setting remain recognizable through medium-close composition. A sharp three-quarter head-side view: compact robust black and yellow body, two clearly black antennae from base to tip, yellow clypeus with three tiny black spots, black thorax with yellow small marks, banded yellow-and-black abdomen, narrow waist, six yellow jointed legs with dark upper bases, folded paired translucent wings. No elongated paper wasp proportions, no orange antennae, no enlarged insect. Natural documentary daylight, no lettering on cap, no text, no logo, no watermark.",
+    "sha256": "46e6107b430be1e269756fab56225166e45ba6f4fbfc38b664a57a4f0efa4b44",
+    "path": "/images/articles/generated/guide-german-wasp-identify-46e6107b430b.webp"
+  }
+}
