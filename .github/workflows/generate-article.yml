@@ -1,34 +1,25 @@
-name: Itchy editorial publishing
+name: Itchy offline editorial publishing
 on:
   push:
     branches: [main]
     paths:
-      - '.github/editorial-seed-request.json'
-  schedule:
-    - cron: '0 8 * * 0'
-    - cron: '0 5 * * *'
-  workflow_dispatch:
-    inputs:
-      mode:
-        description: 'seed = build replacement library; weekly = publish one seasonal article'
-        type: choice
-        options: [seed, weekly]
-        default: seed
-      batch:
-        description: 'Seed articles per run (1–5)'
-        type: choice
-        options: ['1', '2', '3', '4', '5']
-        default: '2'
+      - 'content/editorial-reviewed/**'
+      - '.github/workflows/generate-article.yml'
   pull_request:
     paths:
-      - 'scripts/editorial-bot.mjs'
-      - 'scripts/editorial-bot.test.mjs'
+      - 'scripts/editorial-*.mjs'
+      - 'scripts/flux-editorial.py'
       - 'content/editorial-authored/**'
+      - 'content/editorial-reviewed/**'
+      - 'public/images/articles/generated/**'
       - 'content/pests/**'
       - '.github/workflows/generate-article.yml'
       - '.github/workflows/fix-article-images.yml'
       - 'app/page.tsx'
       - 'lib/mdx.ts'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * 0'
 concurrency:
   group: itchy-editorial-${{ github.event_name == 'pull_request' && github.ref || 'publication' }}
   cancel-in-progress: false
@@ -43,11 +34,14 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - run: node --check scripts/editorial-bot.mjs && node --test scripts/editorial-bot.test.mjs
+      - run: node --check scripts/editorial-bot.mjs && node --check scripts/editorial-offline.mjs
+      - run: node --test scripts/editorial-bot.test.mjs scripts/editorial-offline.test.mjs
+      - run: python -m py_compile scripts/flux-editorial.py
+      - run: node scripts/editorial-offline.mjs --check
       - run: npx tsc --noEmit
   publish:
     needs: validate
-    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && (github.event.schedule != '0 5 * * *' || vars.EDITORIAL_AUTO_SEED == 'true')
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -60,25 +54,13 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - name: Research, write, verify and generate original image
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          EDITORIAL_TEXT_MODEL: ${{ vars.EDITORIAL_TEXT_MODEL }}
-          EDITORIAL_REVIEW_MODEL: ${{ vars.EDITORIAL_REVIEW_MODEL }}
-          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
-          EDITORIAL_MODE: ${{ inputs.mode || ((github.event_name == 'push' || github.event.schedule == '0 5 * * *') && 'seed' || 'weekly') }}
-          EDITORIAL_BATCH: ${{ inputs.batch || '5' }}
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
-            EDITORIAL_BATCH="$(node -e 'const x=require("./.github/editorial-seed-request.json"); if (!Number.isInteger(x.batch)||x.batch<1||x.batch>5) process.exit(1); process.stdout.write(String(x.batch))')"
-            export EDITORIAL_BATCH
-          fi
-          node scripts/editorial-bot.mjs
-      - name: Verify generated site before committing
+      - name: Ingest reviewed articles and images without any AI API
+        run: node scripts/editorial-offline.mjs --apply
+      - name: Verify site before replacing articles
         run: npm run build
-      - name: Commit validated content and local image files
+      - name: Commit only validated content
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A -- content public/images/articles/
-          git diff --cached --quiet || (git commit -m "Itchy: validated editorial content" && git push origin HEAD)
+          git diff --cached --quiet || (git commit -m "Itchy: apply offline reviewed editorial content" && git push origin HEAD)
