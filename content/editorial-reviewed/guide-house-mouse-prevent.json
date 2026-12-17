@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked door-bottom light gap, shelving, sealed storage boxes, floor and doorway; no visible mouse or arthropod. Context illustrates entry-gap inspection without unsafe handling.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "fb6c80b763bd98e10c9cc062473f080ee3536824d7820184d31ae5302124f1ae"
     }
   },
   "image": {

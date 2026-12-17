@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked balcony pots, plant rim, saucers, soil and tiled floor; the person is inspecting the container with a phone. No visibly depicted arthropod; no claim about ant identity.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "c64debd5612a92196d02f31dd70635d15e167d39854177daa64433220c08a869"
     }
   },
   "image": {

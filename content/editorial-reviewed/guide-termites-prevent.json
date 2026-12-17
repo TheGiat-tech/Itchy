@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked wooden jamb, floor and adjacent renovation surfaces; no visible termite or other arthropod. Worn wood is merely inspection context, not evidence of confirmed termites.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "ba4a72ab5461ffb3dcc624587566d00b1dcca6d89e46f87fefe41ad6a71ef755"
     }
   },
   "image": {

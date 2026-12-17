@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked water, saucer, plants, floor drain and balcony; no visible mosquito or other arthropod. Emptying pooled water communicates source reduction rather than insect identification.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "51d7ae28f4298b2bf6de499c660aaaecf30ee508fc8c83010e5a46334f2484c2"
     }
   },
   "image": {

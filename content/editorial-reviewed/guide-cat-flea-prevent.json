@@ -41,6 +41,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked dog coat, rug, pet bed and vacuum area; no visible flea or other arthropod. The scene depicts household cleaning, not a treatment or an identified specimen.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "22433973c6da05ec78bb04151cd42248bb56938d40e24d6bb1304ead59ba464e"
     }
   },
   "image": {

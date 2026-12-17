@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked papers, moving boxes, bookshelf and floor; no visible silverfish or other arthropod. Contextual storage scene without a claim that visible marks are pest damage.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "4dc66f847cdbd315cb629212a370dadca0ca5328ea279bba87b450e6b2b80931"
     }
   },
   "image": {
