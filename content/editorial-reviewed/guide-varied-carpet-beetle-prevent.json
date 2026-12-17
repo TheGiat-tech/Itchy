@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-varied-carpet-beetle-prevent",
+  "draftSha256": "0e49c797c7a455d1d62f5660c2697ea49877849b6da18c2b0d1c7a382b9b9a03",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula and UC IPM support larval feeding on animal fibres, accumulated lint and dead insects, hidden dark sites and vacuuming and storage; Penn State confirms larval hair irritation, distinct from biting.",
+    "sources": [
+      [
+        "קוטיקולה – העוריות",
+        "https://www.cuticula.co.il/העוריות-חיפושיות-מזיקות-לרכוש/"
+      ],
+      [
+        "UC IPM – חיפושיות שטיחים",
+        "https://ipm.ucanr.edu/home-and-landscape/carpet-beetles/"
+      ],
+      [
+        "Penn State – גירוי משערות זחלי עוריות",
+        "https://extension.psu.edu/carpet-beetle-dermatitis"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "A realistic vacuum crevice nozzle cleaning the exposed woven rug edge and baseboard, with the sofa displaced just enough to reach the dust area. No visible arthropod, chemical, text or unsafe action.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "A realistic vacuum crevice nozzle cleaning the exposed woven rug edge and baseboard, with the sofa displaced just enough to reach the dust area. No visible arthropod, chemical, text or unsafe action.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "3f9d02106f4e7834960481670e4a49b4033ce4d45082fb6e61b1feebb4dc43c8"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original Itchy Israel article header, wide landscape 16:9 single authentic photographic scene. Photorealistic wide editorial scene of an ordinary Israeli living room with a sofa shifted safely forward and the edge of a woven wool rug exposed. A person uses a vacuum crevice nozzle along the rug edge and skirting board where lint accumulates. Bright natural light, believable dusty corner but not exaggerated grime, furniture and rug visibly contextual. No colored graphics, no chemicals, no staged insect macro. Context only: no visible insect, no human face. Show crevice vacuum at the rug and baseboard. No text, labels, logos, watermark, collage or artificial appearance. No reference photograph copied.",
+    "sha256": "3f9d02106f4e7834960481670e4a49b4033ce4d45082fb6e61b1feebb4dc43c8",
+    "path": "/images/articles/generated/guide-varied-carpet-beetle-prevent-3f9d02106f4e.webp"
+  }
+}

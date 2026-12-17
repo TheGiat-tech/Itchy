@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-messor-semirufus-prevent",
+  "draftSha256": "281ea6724dd1b5e1efff18ca4be2c1f2033358f5309ebb5927274db7faa5d63e",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "AntWeb confirms Messor semirufus specimens collected in Israel; Insectour confirms seed collecting and possible seed dispersal; Israeli Negev study distinguishes three other local species and the temperature/seed availability effects. Article intentionally frames gardening modifications as observation-based suggestions, not guaranteed control.",
+    "sources": [
+      [
+        "AntWeb – Messor semirufus בישראל",
+        "https://www.antweb.org/browse.do?countryName=Israel&genus=messor&global=true&rank=species&species=semirufus&subfamily=myrmicinae"
+      ],
+      [
+        "Insectour – מה אוכלות הנמלים?",
+        "https://www.insectour.com/מה-אוכלות-הנמלים"
+      ],
+      [
+        "Journal of Arid Environments – נמלי קציר בנגב",
+        "https://www.sciencedirect.com/science/article/pii/S0140196318305287"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Ordinary raised vegetable bed with seedlings, gardener at a distance, small soil opening and discarded seed husks along the margin. No visible ants or claimed identification from nest alone.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Ordinary raised vegetable bed with seedlings, gardener at a distance, small soil opening and discarded seed husks along the margin. No visible ants or claimed identification from nest alone.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "ccbe4a24d1d603285d023bac844a88e30e5ad69360bb89ce2d6442a1da4b39ca"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original Itchy Israel article header, wide landscape 16:9 single authentic photographic scene. Horizontal editorial landscape photograph of a small Israeli home vegetable garden, newly planted seedlings in a defined raised bed, a sandy margin with a modest natural ant trail outside the bed. A gardener's hands tending seedlings at a distance, realistic scale and unremarkable soil, soft morning sunlight. No chemical granules, flooding, barriers claiming guaranteed exclusion, no text or oversized ant. Context-only prevention: seeds and raised garden bed, tiny soil nest entrance and seed husks outside bed, NO visible ant or any insect, no pesticide. No text, labels, logos, watermark, collage or artificial appearance. No reference photograph copied.",
+    "sha256": "ccbe4a24d1d603285d023bac844a88e30e5ad69360bb89ce2d6442a1da4b39ca",
+    "path": "/images/articles/generated/guide-messor-semirufus-prevent-ccbe4a24d1d6.webp"
+  }
+}
