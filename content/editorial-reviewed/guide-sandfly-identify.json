@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-sandfly-identify",
+  "draftSha256": "0313fa93df3dee973b22374235dea35ac49af05eafa07fdb11ce5fe13564823b",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Reviewed Israeli reservoir-specific transmission, variation in cutaneous lesions and diagnostic referral against Ministry of Health, CDC and flight-height research; revised the draft to distinguish typical low flight from an absolute height limit.",
+    "sources": [
+      [
+        "משרד הבריאות – שושנת יריחו",
+        "https://www.gov.il/he/pages/disease-leishmaniasis"
+      ],
+      [
+        "קוטיקולה – זבוב חול",
+        "https://www.cuticula.co.il/זבוב-חול-sand-fly/"
+      ],
+      [
+        "CDC – סקירה קלינית של לישמניאזיס",
+        "https://www.cdc.gov/leishmaniasis/hcp/clinical-overview/index.html"
+      ],
+      [
+        "מחקר על גובה תעופתם של זבובי חול",
+        "https://pubmed.ncbi.nlm.nih.gov/21756865/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Rocky Mediterranean hillside with a compact, short-eared rock hyrax on a boulder and a woman examining a small, dry, localized skin papule. No visible arthropod or graphic wound; realistic setting and human scale.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "contextReferences": [
+        "https://commons.wikimedia.org/wiki/File:Rock_hyrax_israel.jpg"
+      ],
+      "findings": "Rocky Mediterranean hillside with a compact, short-eared rock hyrax on a boulder and a woman examining a small, dry, localized skin papule. No visible arthropod or graphic wound; realistic setting and human scale.",
+      "limitations": "AI illustration of a possible lesion, not clinical documentation or a diagnosis; hyrax is a habitat cue, not evidence of infection.",
+      "imageSha256": "df4ffa9c084fcd7f65055ad3a0c4126180e83ce71accf1a177260bada4516ca5"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create a wholly new photorealistic horizontal 16:9 sensitive educational editorial illustration for Itchy Israel about a persistent skin lesion and cutaneous leishmaniasis. A seated adult on a residential garden terrace bordering a rocky Mediterranean Israeli hillside at twilight is looking at one small localized approximately 10–15 mm reddish raised-border papule/nodule with a subtle dry central crust/depression on their own exposed forearm; clinically plausible morphology per WHO/CDC, non-graphic, no bleeding, no pus, no exaggerated ulcer, no diagnosis implied. The forearm is in near foreground, natural skin texture and daylight. In the middle distance of the same single realistic scene behind the railing, on the rocky hillside, one realistically sized rock hyrax (Procavia capensis) with compact rounded brown body, small rounded ears, short snout and no visible tail, reference for anatomy ONLY, not copy its photograph. Hyrax is distant and not touching the person or lesion; no inference of infection. No visible insect; do not visualize a bite occurring. Natural dusk, relevant environmental setting, no text, watermark, caption, diagram or montage.",
+    "sha256": "df4ffa9c084fcd7f65055ad3a0c4126180e83ce71accf1a177260bada4516ca5",
+    "path": "/images/articles/generated/guide-sandfly-identify-df4ffa9c084f.webp"
+  }
+}

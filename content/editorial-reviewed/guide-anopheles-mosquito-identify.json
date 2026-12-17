@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-anopheles-mosquito-identify",
+  "draftSha256": "61469a0e5a056c4f100edb4f0d2e85a1892d6d8889e93ac3a7b1d10cd5bc3c57",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Reviewed CDC Anopheles life cycle and WHO malaria elimination context; verified angled resting posture with the CDC morphology reference and avoided equating presence of a mosquito with local transmission.",
+    "sources": [
+      [
+        "ארגון הבריאות העולמי – מדינות ללא מלריה מקומית",
+        "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
+      ],
+      [
+        "CDC – מחזור החיים של יתושי אנופלס",
+        "https://www.cdc.gov/mosquitoes/about/life-cycle-of-anopheles-mosquitoes.html"
+      ],
+      [
+        "CDC – ביולוגיה של מלריה ויתושי אנופלס",
+        "https://www.cdc.gov/dpdx/malaria/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "One slim brown mosquito resting obliquely away from a vertical broad green reed next to freshwater; clear narrow paired wings, thin legs, fine antennae and long straight mouthpart.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Anopheles (female-like genus illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Female_anopheles_mosquito.jpg",
+        "https://commons.wikimedia.org/wiki/File:Anopheles_female_lateral.png"
+      ],
+      "scientificReferences": [
+        "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
+        "https://www.cdc.gov/mosquitoes/about/life-cycle-of-anopheles-mosquitoes.html",
+        "https://www.cdc.gov/dpdx/malaria/"
+      ],
+      "observedFeatures": [
+        "Head close to vertical reed with abdomen angled outward",
+        "Slim brown segmented abdomen",
+        "Pair of narrow translucent wings",
+        "Long slender jointed thoracic legs",
+        "Straight forward proboscis and fine antennae"
+      ],
+      "findings": "One slim brown mosquito resting obliquely away from a vertical broad green reed next to freshwater; clear narrow paired wings, thin legs, fine antennae and long straight mouthpart.",
+      "limitations": "Palps cannot be independently resolved at this angle; posture and appearance are illustrative, not proof of species or malaria vector competence.",
+      "imageSha256": "a8406e72bace9afc6db9f60435790363c90411531ea010280668f39a80090640"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create an original widescreen documentary macro photograph, single female Anopheles mosquito resting on the SIDE of a broad, VERTICAL smooth green reed at a real Israeli freshwater margin. Use the supplied natural photo and diagram for the exact body plan and posture, do not copy them. Body axis straight and diagonal outward about 40 degrees from the vertical reed, head closer to the reed, abdomen away. Six long, thin legs with anatomically normal joints anchored on the reed where they touch, all originating at the thorax; do not make hind legs curl back like antennae. Thin narrow transparent wings folded over abdomen, paired slim palps parallel to single long proboscis, small dark head and narrow abdomen. The entire mosquito is naturally only about 4–6 mm long against a broad reed. Show the animal with a crisp side-on camera view, a small foreground animal occupying only 20 percent of frame, with water and stems blurred but recognizable in background. Neutral natural color, no human skin, no labels, no text.",
+    "sha256": "a8406e72bace9afc6db9f60435790363c90411531ea010280668f39a80090640",
+    "path": "/images/articles/generated/guide-anopheles-mosquito-identify-a8406e72bace.webp"
+  }
+}

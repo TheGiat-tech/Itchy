@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-mosquito-general-identify",
+  "draftSha256": "f55b9db7385445683dd48140a89cb5c6635bc6af963ff611fe181affe3e8670a",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Reviewed CDC bite prevention and home mosquito control, including varied activity times, standing-water reduction and the distinction between bites and mosquito-borne disease.",
+    "sources": [
+      [
+        "CDC – מניעת עקיצות יתושים",
+        "https://www.cdc.gov/mosquitoes/prevention/"
+      ],
+      [
+        "CDC – הפחתת יתושים בבית",
+        "https://www.cdc.gov/mosquitoes/mosquito-control/mosquito-control-at-home.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "One small brown mosquito on the leaf near screened window, with thin body, narrow wings, long legs and a straight projecting mouthpart; balcony remains identifiable.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Culicidae (female mosquito, Culex-like generic illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Mosquito_August_2010-3a.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cdc.gov/mosquitoes/prevention/",
+        "https://www.cdc.gov/mosquitoes/mosquito-control/mosquito-control-at-home.html"
+      ],
+      "observedFeatures": [
+        "Slender brown segmented abdomen",
+        "Long fine jointed thoracic legs",
+        "Narrow transparent wings folded over abdomen",
+        "Straight slender probing mouthpart",
+        "Small rounded head and two fine antennae"
+      ],
+      "findings": "One small brown mosquito on the leaf near screened window, with thin body, narrow wings, long legs and a straight projecting mouthpart; balcony remains identifiable.",
+      "limitations": "Some legs and palps overlap in profile; image demonstrates family-level appearance, not a species diagnosis.",
+      "imageSha256": "d5d7a80fc6580541a9284b685bfbbcdf71a104795a0d530ad6d6bfc462261841"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create a new original photorealistic 16:9 photograph for Itchy Israel, a domestic Israeli balcony with potted green plant, screened window and one female Culex-like mosquito at true 4–7mm body length perched naturally on a single leaf. Use real attached female Culex photograph only for anatomy reference, not pose or source duplication. Slender fine tan/grey body, small head, a long straight delicate piercing proboscis, two fine antennae, one pair of narrow transparent wings folded along segmented abdomen, six long fine jointed legs attached to thorax, natural resting body relatively parallel to leaf. Fine natural scale relative to leaf edge and veins. The balcony and plants remain visible and recognizable, not a giant macro portrait. Afternoon light, no human bitten, no text, labels, graphics, chemicals or watermarks.",
+    "sha256": "d5d7a80fc6580541a9284b685bfbbcdf71a104795a0d530ad6d6bfc462261841",
+    "path": "/images/articles/generated/guide-mosquito-general-identify-d5d7a80fc658.webp"
+  }
+}

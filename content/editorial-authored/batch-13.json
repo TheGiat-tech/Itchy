@@ -215,8 +215,8 @@
     "id": "guide-nonbiting-midges-identify",
     "title": "ענן ברחשים ליד התאורה: האם כולם יתושים עוקצים?",
     "subtitle": "ימשושים ממשפחת Chironomidae דומים לפעמים ליתושים, אבל הבוגרים אינם עוקצים. נחילים גדולים עשויים להפריע גם בלי לגרום לעקיצות.",
-    "imageAlt": "נחיל קטן של ימשושים זעירים סביב פנס מרפסת סמוך למקווה מים בשעת ערב",
-    "imageBrief": "Landscape photorealistic twilight editorial photograph of an Israeli residential balcony facing a distant flat freshwater pond, warm outdoor light with a modest swarm of tiny slender chironomid midges visible as natural specks around the lamp, no giant insects. Camera captures blinds, balcony and watery landscape, not close-up only. No humans being bitten, no text, no false dramatic infestation.",
+    "imageAlt": "ימשוש זכר בעל מחושים מנוצים על זכוכית חלון ליד מקווה מים ותאורת ערב",
+    "imageBrief": "Create an original photoreal landscape editorial macro photograph. One tiny adult male nonbiting chironomid midge on smooth glass of a balcony window at dusk near a lake in Israel, camera close and the midge occupies about 15 percent of the image width, background softly blurred warm outdoor porch lighting and water. Match supplied real male Chironomidae anatomy only, do not copy composition: slender brown body, one pair narrow translucent wings BOTH folded backward over abdomen, TWO short unmistakable feathery plumose antennae rising from head, NO needle or projection from mouth, exactly six slender legs rooted in thorax, forelegs lifted naturally if appropriate, smooth tapered abdomen without invented spikes or tails. Small actual body length about 4 mm, no exaggerated size compared to nearby window frame. Avoid foreground screws, do not add any other sharp insect. Optional distant tiny blurred specks around lamp, no text, watermark, or diagrams.",
     "sources": [
       [
         "המשרד להגנת הסביבה – מידע והתמודדות עם מזיקים תברואיים",
@@ -271,8 +271,8 @@
     "id": "guide-anopheles-mosquito-identify",
     "title": "יתוש אנופלס בישראל: מה נשאר מסיפור המלריה?",
     "subtitle": "יתושי אנופלס עדיין קיימים במקומות שונים בעולם, ובהם ישראל, אך זיהוי יתוש מן הסוג אינו מעיד על הדבקה במלריה.",
-    "imageAlt": "יתוש אנופלס בגודל טבעי נח בזווית על צמח סמוך לשולי מקווה מים בישראל",
-    "imageBrief": "Photorealistic landscape natural history editorial photograph of a shallow vegetated freshwater margin in Israel at dusk, a single naturally sized anopheline mosquito, body elevated at an angle while resting on a foreground reed, with subtle realistic spotted wings if species appropriate. Natural millimeter proportions, water and reeds visible in context. No human skin, no disease graphics, no text, no oversized mosquito.",
+    "imageAlt": "יתוש אנופלס בתנוחת מנוחה אלכסונית ביחס לגבעול ירוק על שפת מקווה מים, בתצלום תקריב מדומה",
+    "imageBrief": "Create an original widescreen documentary macro photograph, single female Anopheles mosquito resting on the SIDE of a broad, VERTICAL smooth green reed at a real Israeli freshwater margin. Use the supplied natural photo and diagram for the exact body plan and posture, do not copy them. Body axis straight and diagonal outward about 40 degrees from the vertical reed, head closer to the reed, abdomen away. Six long, thin legs with anatomically normal joints anchored on the reed where they touch, all originating at the thorax; do not make hind legs curl back like antennae. Thin narrow transparent wings folded over abdomen, paired slim palps parallel to single long proboscis, small dark head and narrow abdomen. The entire mosquito is naturally only about 4–6 mm long against a broad reed. Show the animal with a crisp side-on camera view, a small foreground animal occupying only 20 percent of frame, with water and stems blurred but recognizable in background. Neutral natural color, no human skin, no labels, no text.",
     "sources": [
       [
         "משרד הבריאות – מלריה ומניעתה למטיילים",
@@ -319,6 +319,10 @@
       [
         "CDC – ביולוגיה של מלריה ויתושי אנופלס",
         "https://www.cdc.gov/dpdx/malaria/"
+      ],
+      [
+        "CDC – מניעת מלריה",
+        "https://www.cdc.gov/malaria/prevention/index.html"
       ]
     ],
     "body": "כשאדם מטייל במדינה שבה קיימת מלריה, הוא לא יכול לקבוע בזמן עקיצה אם מדובר באנופלס או אם היתושה נגועה בטפיל. גם באור טוב, ההבדלים בין מיני יתושים דורשים ניסיון. בלילה, על שביל טיול או בחדר מלון, זיהוי כזה כמעט אינו מעשי. לכן ההיערכות לנסיעה צריכה להתבסס על יעד הנסיעה וההנחיות הרפואיות, ולא על ניסיון לזהות כל יתוש בסביבה.\n\n## התכוננו לפי מסלול הנסיעה\n\nמלריה קיימת באזורים שונים בעולם, אבל רמת הסיכון משתנה ממדינה למדינה ואף בין חלקים של אותה מדינה. לפני הטיול כדאי לפנות למרפאת מטיילים עם תאריכי הנסיעה ויעדים מדויקים, לרבות מקומות לינה ופעילויות מתוכננות. ייעוץ כזה חשוב גם כאשר מדובר בביקור קצר.\n\nהרופא יוכל לשקול אם יש צורך בטיפול תרופתי מניעתי ומה מתאים למטייל בהתאם למסלול ולנתוניו. אין לבחור טיפול על פי המלצה של מטייל אחר או לקחת שאריות תרופות מהנסיעה הקודמת.\n\n## בחרו מקום לינה שמאפשר הגנה\n\nרשתות תקינות, סגירת חלונות ודלתות במידת הצורך ולינה בתנאים שמצמצמים חדירת יתושים הם חלק מעשי מההגנה. אם במקום הלינה יש כילה מתאימה, השתמשו בה בהתאם להנחיות. במינים רבים של אנופלס הפעילות קשורה בעיקר לשעות הערב והלילה, ולכן כדאי להביא זאת בחשבון גם כשמתכננים ישיבה בחוץ.\n\nלבוש המכסה עור ושימוש בתכשיר דוחה חרקים המתאים לאדם ולסביבה, לפי הוראות התווית, יכולים לסייע. כאשר נוסעים עם ילדים, בהיריון או עם מצב רפואי קיים, בקשו המלצה מותאמת מאיש מקצוע. אין להסתמך על גאדג'ט או ריח של צמח כתחליף לאמצעים שהומלצו.\n\n## אל תסתמכו על מספר העקיצות\n\nייתכן שמטייל לא הבחין כלל ברגע שבו נעקץ. טיפול מניעתי והפחתת עקיצות משלימים זה את זה; אף אחד מהצעדים אינו הוכחה שלא יכולה להתרחש הדבקה. אם מופיע חום במהלך השהייה או לאחר חזרה מאזור שבו קיימת מלריה, פנו בהקדם לקבלת הערכה רפואית ודווחו על המסלול שעברתם.\n\n## ומה לגבי הבית בישראל?\n\nהסיכון של טיול במדינה שבה המלריה מועברת אינו זהה למטרד היתושים בשכונה בישראל. בבית כדאי לצמצם מים עומדים, לשמור על רשתות ולדווח על מפגעים משמעותיים לרשות. בפעולות אלה יש יתרון גם בהתמודדות עם יתושים מסוגים אחרים. אם אתם מתכננים נסיעה, בדקו את ההמלצות העדכניות של משרד הבריאות לקראת מועד היציאה – זוהי דרך טובה יותר לקבל החלטות מאשר להסתמך על ההיסטוריה המקומית של המחלה.\n\nשמרו את פרטי המסלול ופרטי הייעוץ הרפואי בהישג יד, כדי שיהיה קל למסור אותם לצוות רפואי לפי הצורך."

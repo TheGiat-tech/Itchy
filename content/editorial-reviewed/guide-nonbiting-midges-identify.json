@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-nonbiting-midges-identify",
+  "draftSha256": "8fe743f72d71e4b6ff7484fb81414a446f0536ea442961e1b52b19def1fa1a01",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli research links Chironomidae with aquatic habitats and nuisance swarms; family description and environmental-health guidance support non-biting adults and the distinction from biting mosquitoes.",
+    "sources": [
+      [
+        "מחקר ישראלי – ימשושים ומפגעים בסביבת מאגרי שפכים",
+        "https://pubmed.ncbi.nlm.nih.gov/12831126/"
+      ],
+      [
+        "הרשות לבריאות סביבתית בהונג קונג – ימשושים שאינם עוקצים",
+        "https://www.fehd.gov.hk/english/pestcontrol/pest-blood.html"
+      ],
+      [
+        "אוניברסיטת מישיגן – Chironomidae ובתי גידולם",
+        "https://animaldiversity.org/accounts/Chironomidae/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Male-like slender tan chironomid close-up on window glass at dusk; paired feather-like antennae, narrow wings trailing along abdomen, fine jointed legs and no clearly projecting piercing proboscis.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Chironomidae (male, family-level illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Male_Chironomid_midge.jpg"
+      ],
+      "scientificReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/12831126/",
+        "https://www.fehd.gov.hk/english/pestcontrol/pest-blood.html",
+        "https://animaldiversity.org/accounts/Chironomidae/"
+      ],
+      "observedFeatures": [
+        "Two feather-like plumose antennae",
+        "Slender segmented tan abdomen",
+        "Narrow transparent wings angled backwards",
+        "Long fine thoracic legs",
+        "No long piercing mouthpart"
+      ],
+      "findings": "Male-like slender tan chironomid close-up on window glass at dusk; paired feather-like antennae, narrow wings trailing along abdomen, fine jointed legs and no clearly projecting piercing proboscis.",
+      "limitations": "Some legs overlap the glass or body; macro view is not a species-level identification and no precise body length can be measured.",
+      "imageSha256": "08da5f483b7caa5783f72a059ca9aeb45004ea837fc5d9e50e6c09712e01d1fc"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create an original photoreal landscape editorial macro photograph. One tiny adult male nonbiting chironomid midge on smooth glass of a balcony window at dusk near a lake in Israel, camera close and the midge occupies about 15 percent of the image width, background softly blurred warm outdoor porch lighting and water. Match supplied real male Chironomidae anatomy only, do not copy composition: slender brown body, one pair narrow translucent wings BOTH folded backward over abdomen, TWO short unmistakable feathery plumose antennae rising from head, NO needle or projection from mouth, exactly six slender legs rooted in thorax, forelegs lifted naturally if appropriate, smooth tapered abdomen without invented spikes or tails. Small actual body length about 4 mm, no exaggerated size compared to nearby window frame. Avoid foreground screws, do not add any other sharp insect. Optional distant tiny blurred specks around lamp, no text, watermark, or diagrams.",
+    "sha256": "08da5f483b7caa5783f72a059ca9aeb45004ea837fc5d9e50e6c09712e01d1fc",
+    "path": "/images/articles/generated/guide-nonbiting-midges-identify-08da5f483b7c.webp"
+  }
+}

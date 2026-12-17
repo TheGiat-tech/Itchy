@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-oriental-cockroach-identify",
+  "draftSha256": "0e86cbf113401b038d741d0d60f2cc0737ec67f4fe9a31cf7c13075e62e469d5",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Penn State and UC IPM describe dark Oriental cockroaches, wing reduction in females, damp ground-level harborages and identification versus other cockroaches.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – תיקנים: זיהוי ומניעה",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "אוניברסיטת פנסילבניה – תיקן מזרחי",
+        "https://extension.psu.edu/oriental-cockroaches"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Glossy broad dark oval female-like cockroach beside a floor drain; long paired antennae, flattened abdomen, spiny legs and rudimentary wings rather than long full wings.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Blatta orientalis (adult female-like illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Cockroach_May_2007-1.jpg"
+      ],
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/",
+        "https://extension.psu.edu/oriental-cockroaches"
+      ],
+      "observedFeatures": [
+        "Broad flattened dark oval body",
+        "Two long threadlike antennae",
+        "Spiny thoracic walking legs",
+        "Reduced wing pads not full wings",
+        "Dark segmented abdomen with short posterior appendages"
+      ],
+      "findings": "Glossy broad dark oval female-like cockroach beside a floor drain; long paired antennae, flattened abdomen, spiny legs and rudimentary wings rather than long full wings.",
+      "limitations": "Some far-side leg attachments are occluded; visual illustration only, not specimen certification.",
+      "imageSha256": "99d7bba978f8b5db497ffeb331d8a2c8d9775d4c70314980b27fc2a9253c404b"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create a NEW original photorealistic landscape 16:9 educational editorial image for Itchy Israel. In ordinary ground-floor Israeli utility storage room with an intact floor drain grate and mildly damp corner, one adult FEMALE Blatta orientalis at actual 2–3 cm body length walks across pale tile near drain. Match actual supplied adult female reference only for morphology: broad flattened dark black-brown glossy oval body, segmented exposed abdomen, short vestigial side wing pads (no full-length wings), broad shield pronotum concealing head from above, two long fine filiform antennae and six spiny jointed running legs all attached to thorax, two tiny rear cerci. True physical scale relative to ordinary 10–12 cm drain (body ~quarter diameter), no giant insect. Wider environment pipes and floor visible but sharp foreground, subtle natural side daylight. No giant mandibles, no exaggerated filth, no chemicals, branding, text, captions or watermarks.",
+    "sha256": "99d7bba978f8b5db497ffeb331d8a2c8d9775d4c70314980b27fc2a9253c404b",
+    "path": "/images/articles/generated/guide-oriental-cockroach-identify-99d7bba978f8.webp"
+  }
+}

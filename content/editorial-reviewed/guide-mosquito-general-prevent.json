@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-mosquito-general-prevent",
+  "draftSha256": "0a6a266f23f61e895f230de9a7a7aa2230dde7c302b374fa32687f54b2b237cf",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC home mosquito guidance supports weekly emptying of containers and removing accessible standing water; reviewed practical prevention without implying all sites grow the same species.",
+    "sources": [
+      [
+        "CDC – מניעת עקיצות יתושים",
+        "https://www.cdc.gov/mosquitoes/prevention/"
+      ],
+      [
+        "CDC – הפחתת יתושים בבית",
+        "https://www.cdc.gov/mosquitoes/mosquito-control/mosquito-control-at-home.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Woman tipping plant saucer water into a floor drain, with a tipped bucket and balcony pots. The scene illustrates the weekly water removal practice at believable scale, without insects or products.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Woman tipping plant saucer water into a floor drain, with a tipped bucket and balcony pots. The scene illustrates the weekly water removal practice at believable scale, without insects or products.",
+      "limitations": "Prevention context only; no specimen is visible or identified.",
+      "imageSha256": "58bf80175564c8a462662bf7c6d5e3493b1e245b04cae3714c4734eed9fae023"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one original photorealistic landscape 16:9 editorial image for Itchy Israel. An adult in practical casual closed-toe shoes safely standing or crouching on an apartment balcony, emptying a shallow terracotta plant saucer with a small amount of water into a suitable dry drainage area, overturned empty bucket and organized planters nearby. Show actual hand and coherent gravity of water, daylight, protective railing, ordinary domestic environment. No insects visible, no chemicals, logos or text; no leaning over the balcony, no unnecessary equipment.",
+    "sha256": "58bf80175564c8a462662bf7c6d5e3493b1e245b04cae3714c4734eed9fae023",
+    "path": "/images/articles/generated/guide-mosquito-general-prevent-58bf80175564.webp"
+  }
+}
