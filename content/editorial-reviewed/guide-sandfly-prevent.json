@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-sandfly-prevent",
+  "draftSha256": "cbc65d50749aa25029bef4eac66340c2704916851e6620ede33f21eba6fda5c9",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Health ministry describes locally transmitted leishmaniasis and sand fly exposure. Cuticula supports small sand flies, dusk activity and differences from mosquitoes; reviewed protective clothing, appropriately sized screens, and referral for persistent sores.",
+    "sources": [
+      [
+        "משרד הבריאות – שושנת יריחו",
+        "https://www.gov.il/he/pages/disease-leishmaniasis"
+      ],
+      [
+        "קוטיקולה – זבוב חול",
+        "https://www.cuticula.co.il/זבוב-חול-sand-fly/"
+      ],
+      [
+        "קוטיקולה – זבוב החול והשושנה מיריחו",
+        "https://www.cuticula.co.il/זבוב-החול-והשושנה-מיריחו/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Family outdoors at dusk in long clothing beside a screen and rocky landscape. No arthropods, lesions, product claims or exaggerated insects visible.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Family outdoors at dusk in long clothing beside a screen and rocky landscape. No arthropods, lesions, product claims or exaggerated insects visible.",
+      "limitations": "Contextual illustration only; no visible specimen or species-identification claim.",
+      "imageSha256": "ab139fdbf1e3e5afb1c1d692c658bdb7f720af394b20e2b842678f3f15165ecc"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Horizontal lifestyle editorial photograph of an Israeli home patio bordering open rocky terrain at dusk. Two adults and a child sit comfortably outdoors wearing light long-sleeved clothing, with a screened sliding door and soft terrace lighting visible. Emphasize practical protective habits in a realistic family setting, not a disease scare. No identifiable faces required, no pesticide bottles, no giant insects, no text, no graphic elements, natural Mediterranean landscape and believable body proportions. No visible insects, mites, or magnification; prevention or symptom context only. No text in image.",
+    "sha256": "ab139fdbf1e3e5afb1c1d692c658bdb7f720af394b20e2b842678f3f15165ecc",
+    "path": "/images/articles/generated/guide-sandfly-prevent-ab139fdbf1e3.webp"
+  }
+}

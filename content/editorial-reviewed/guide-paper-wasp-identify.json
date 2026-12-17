@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-paper-wasp-identify",
+  "draftSha256": "b7acacdda4a5244e1ff06ce5ddf2fffc7d72de60c80530fb43111296104c7364",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour, Cuticula and UC IPM corroborate exposed open comb, long-legged paper wasps, beneficial predation and defensive stinging around the nest. Israeli health ministry corroborates emergency advice.",
+    "sources": [
+      [
+        "Insectour – בין דבורה לצרעה",
+        "https://www.insectour.com/בין-דבורה-לצרעה"
+      ],
+      [
+        "קוטיקולה – הצרעות המטרידות את האדם",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      [
+        "קוטיקולה – בקרה והדברה של צרעות",
+        "https://www.cuticula.co.il/בקרה-והדברה-של-צרעות/"
+      ],
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "UC IPM – צרעות חברתיות",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Compared enlarged view with Polistes dominula reference. Two black/yellow wasps have orange antennae, elongated waist and legs, brownish folded wings and open single-layer paper comb on a stalk; small nest in pergola setting. Far-side appendages obscured.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Polistes sp., dominula-like illustration",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Polistes_dominula_nest_-_paper_wasps.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.insectour.com/בין-דבורה-לצרעה",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ],
+      "observedFeatures": [
+        "Orange-yellow antennae unlike predominantly black Vespula antennae",
+        "Elongated narrow waist and slender banded abdomen",
+        "Long thin yellow jointed legs",
+        "Translucent brownish wings folded beside abdomen",
+        "Open exposed single layer of papery cells on a stalk"
+      ],
+      "findings": "Compared enlarged view with Polistes dominula reference. Two black/yellow wasps have orange antennae, elongated waist and legs, brownish folded wings and open single-layer paper comb on a stalk; small nest in pergola setting. Far-side appendages obscured.",
+      "limitations": "Far-side legs and mouthparts are partly occluded; not a species-level diagnosis. Cell geometry is illustrative, not a precise nest specimen.",
+      "imageSha256": "cb0db410e33b246c2d3a12c1aa80fb3638c44de11ae84c1a016d825121e49a0b"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Wide realistic environmental editorial illustration of a shaded wooden pergola in an ordinary Israeli garden. Beneath a beam away from seating, show a small open umbrella-shaped paper wasp comb with exposed hexagonal cells and two slender black-and-yellow Polistes wasps with long legs, accurately scaled to only a few centimeters. Keep garden furniture and beam structure in context, viewed safely from a distance. No people approaching the nest, no removal, no chemicals, no labels or text. Depict Polistes dominula-like adult paper wasps correctly, elongated slim waist, yellow-black abdominal pattern, conspicuously orange/yellow antenna shafts and tips, long yellow dangling legs (six, attached to thorax), two pairs folded translucent wings, distinct narrow waist and elongated body, NOT compact Vespula worker with black antennae. Natural size about 12-16mm; comb open hexagonal papery cells each only a few mm, small stalk attaching exposed comb to beam. A small group, sharp enough for visual checking, environment clearly visible; no magnified giant wasps.",
+    "sha256": "cb0db410e33b246c2d3a12c1aa80fb3638c44de11ae84c1a016d825121e49a0b",
+    "path": "/images/articles/generated/guide-paper-wasp-identify-cb0db410e33b.webp"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-german-wasp-prevent",
+  "draftSha256": "b9fcc043f5fceef22fa6c3e334074c4b9cf412097f0b0d7802e61c93395c3111",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula, Insectour and UC IPM support concealed social wasp nests, repeated traffic, leaving active entrances unsealed and avoiding disturbance. Israeli health advice checked for severe sting risk.",
+    "sources": [
+      [
+        "Insectour – בין דבורה לצרעה",
+        "https://www.insectour.com/בין-דבורה-לצרעה"
+      ],
+      [
+        "קוטיקולה – הצרעות המטרידות את האדם",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      [
+        "קוטיקולה – בקרה והדברה של צרעות",
+        "https://www.cuticula.co.il/בקרה-והדברה-של-צרעות/"
+      ],
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "UC IPM – צרעות חברתיות",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Resident observes shutter from another safe balcony position; exterior seam visible. No wasps are visible, so no misleading identification or unsafe approach is illustrated.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Resident observes shutter from another safe balcony position; exterior seam visible. No wasps are visible, so no misleading identification or unsafe approach is illustrated.",
+      "limitations": "Contextual illustration only; no visible specimen or species-identification claim.",
+      "imageSha256": "1bee196a50efc8f309d871b3132e9ea551b76bf0c58c811742b2a9f646053ad4"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original 16:9 editorial visual for an Israeli public pest education article. Horizontal realistic editorial photograph of the exterior facade of an Israeli residential building with a roller shutter housing above a window. From a safely distant viewpoint a resident observes the window area, while two tiny black-and-yellow German yellowjackets near a visible seam suggest repeated traffic without presenting a definitive diagnosis. Show surrounding architecture and ordinary balcony context. No person touching the shutter or nest, no ladder, no chemicals, no text or graphic arrows, natural daylight. No visible insects: show only a resident viewing the exterior roller shutter area from a safe location; do not illustrate an invented nest or seal a seam.",
+    "sha256": "1bee196a50efc8f309d871b3132e9ea551b76bf0c58c811742b2a9f646053ad4",
+    "path": "/images/articles/generated/guide-german-wasp-prevent-1bee196a50ef.webp"
+  }
+}
