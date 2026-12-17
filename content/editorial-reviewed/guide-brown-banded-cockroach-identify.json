@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-brown-banded-cockroach-identify",
+  "draftSha256": "76fdc01f2a712013ac57500cfd7b48d73b61d8b809c00abab9ae257907cc8ab4",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Utah and UC IPM distinguish brownbanded cockroaches by pale transverse markings and warmer, drier sites. Reviewed draft treatment of immature stages and identification uncertainty; chose a nymph for visibly distinct bands.",
+    "sources": [
+      [
+        "אוניברסיטת יוטה – תיקן פסים חום",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/brown-banded-cockroach"
+      ],
+      [
+        "אוניברסיטת קליפורניה – תיקנים: זיהוי ומניעה",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Single wingless nymph on wood beside a screw; two distinct broad light transverse bands and dark shield, six visible spiny legs, paired long antennae and short posterior cerci.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Supella longipalpa (nymph illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Supella_longipalpa_cdc.jpg"
+      ],
+      "scientificReferences": [
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/brown-banded-cockroach",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      "observedFeatures": [
+        "Dark shield-like pronotum",
+        "Two pale transverse body bands",
+        "Flattened oval segmented abdomen without fully developed wings",
+        "Six slender spiny jointed legs",
+        "Two long filamentous antennae",
+        "Short paired rear cerci"
+      ],
+      "findings": "Single wingless nymph on wood beside a screw; two distinct broad light transverse bands and dark shield, six visible spiny legs, paired long antennae and short posterior cerci.",
+      "limitations": "Editorial recreation based on CDC nymph; not a taxonomic specimen or a measurement of exact body dimensions.",
+      "imageSha256": "9b5838bcf021ce47f26dd18e85a72c340ebdb891d63c20c215df5369a2c31463"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original natural editorial macro photograph, landscape 16:9, Israeli dry bedroom with a wood shelf edge, framed picture softly out of focus. Show a SINGLE small brown-banded cockroach NYMPH Supella longipalpa, not adult; use supplied CDC photo strictly as a species morphology reference, not as a composition to reproduce. Body only about 6–8 mm long, compact flattened oval segmented abdomen, dark brown pronotal shield, two distinct irregular pale transverse bands across midbody/abdomen as on CDC specimen, no fully developed wings, exactly six normal jointed spiny legs originating from thorax, two very long thin antennae originating at head, two very short rear cerci, no extra appendages. A tiny visible 3–4 mm shelf hardware screw or wood join next to it for scale, insect in close focus and bedroom context behind. Warm neutral indoor lighting, not giant insect, no labels, text, chemicals, or watermark.",
+    "sha256": "9b5838bcf021ce47f26dd18e85a72c340ebdb891d63c20c215df5369a2c31463",
+    "path": "/images/articles/generated/guide-brown-banded-cockroach-identify-9b5838bcf021.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cockroach-general-prevent",
+  "draftSha256": "186d7c04c0d4b5295c7e4f8a868148bbcbc83d55ffc8e03c3310c88ba8cea0b0",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM supports sanitation, exclusion, leak repair and monitoring rather than pesticides alone; medical practice parameter supports exposure reduction and avoiding assumptions about clinical symptoms.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – תיקנים: זיהוי ומניעה",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "סקירת אלרגנים של תיקנים – AAAAI",
+        "https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Cockroach-Allergy-2013.pdf"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult looking at intact under-sink plumbing and dry shelves in a clean kitchen with sealed food jars. No visible insects, unsafe dismantling, or pesticide containers.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Adult looking at intact under-sink plumbing and dry shelves in a clean kitchen with sealed food jars. No visible insects, unsafe dismantling, or pesticide containers.",
+      "limitations": "Context only; household inspection does not establish absence of cockroaches.",
+      "imageSha256": "6b87125d6465a9d82c8e2f89cec926a2e10ced93e6aae246cff96271afa0bb62"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for an Israeli public pest control guide. Wide realistic editorial photograph of a lived-in Israeli kitchen with an open under-sink cabinet showing intact plumbing and dry clean surfaces, adult visually checking for a leak, sealed dry-food containers on the countertop. Ordinary daylight, no chemical products, no electrical appliances being disassembled, no staged giant cockroach or text. Context clearly explains habitat modification, not a generic cleaning image. IMPORTANT: no visible insect or arthropod anywhere, show relevant prevention behavior and environment only. If describing ants in the brief, show their likely route being inspected, not actual ants. No insect silhouettes, no labels, no logo, no watermark. Realistic human anatomy, neutral documentary photography, not stock-photo posing.",
+    "sha256": "6b87125d6465a9d82c8e2f89cec926a2e10ced93e6aae246cff96271afa0bb62",
+    "path": "/images/articles/generated/guide-cockroach-general-prevent-6b87125d6465.webp"
+  }
+}

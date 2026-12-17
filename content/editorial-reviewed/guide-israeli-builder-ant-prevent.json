@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-israeli-builder-ant-prevent",
+  "draftSha256": "a732abcfa7335e1f2f1aead014adb6a2ceec8f57d25c188e621620ec69cc45b4",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "AntWeb establishes the locally documented taxon while UC IPM ant guidance supports tracing entry routes, sanitation, sealing appropriate cracks and avoiding unnecessary outdoor colony disturbance.",
+    "sources": [
+      [
+        "AntWeb – תיעוד Tapinoma israele בישראל",
+        "https://www.antweb.org/description.do?countryName=Israel&genus=tapinoma&rank=species&species=israele&subfamily=dolichoderinae"
+      ],
+      [
+        "אוניברסיטת קליפורניה – ניהול משולב של נמלים בבית",
+        "https://ipm.ucanr.edu/home-and-landscape/ants/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Woman inspecting the patio door threshold with a flashlight beside potted plants and a crumb; garden and home interior establish entry-route context. No visible ants or pesticide.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Woman inspecting the patio door threshold with a flashlight beside potted plants and a crumb; garden and home interior establish entry-route context. No visible ants or pesticide.",
+      "limitations": "Context illustration; no confirmation that any particular ant colony uses the entry.",
+      "imageSha256": "fea47ca37e3e0054c41534f18503569f649eaa371abff603b438835a87e22f70"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for an Israeli public pest control guide. Photorealistic horizontal editorial image of an ordinary Israeli ground-floor balcony with several small dark worker ants following the edge of a tiled threshold from nearby plant pots toward a small crumb outside the sliding patio door. Include the door seal, surrounding floor and outdoor garden, showing the practical entry route without asserting definitive species identity. Natural warm afternoon light, realistic ant scale, no oversized insects, no bait chemicals or text. IMPORTANT: no visible insect or arthropod anywhere, show relevant prevention behavior and environment only. If describing ants in the brief, show their likely route being inspected, not actual ants. No insect silhouettes, no labels, no logo, no watermark. Realistic human anatomy, neutral documentary photography, not stock-photo posing.",
+    "sha256": "fea47ca37e3e0054c41534f18503569f649eaa371abff603b438835a87e22f70",
+    "path": "/images/articles/generated/guide-israeli-builder-ant-prevent-fea47ca37e3e.webp"
+  }
+}

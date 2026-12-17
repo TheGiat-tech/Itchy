@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cockroach-general-identify",
+  "draftSha256": "cef99890c6f236d46f346fb2ca8e689211059d7577743dfb80b2b6c48cd53d80",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM distinguishes outdoor invaders and indoor breeders, while the allergy practice parameter supports potential allergen exposure and medical evaluation rather than diagnosis from an insect sighting.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – תיקנים: זיהוי ומניעה",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "סקירת אלרגנים של תיקנים – AAAAI",
+        "https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Cockroach-Allergy-2013.pdf"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Single reddish-brown American cockroach-like adult near door track, with pale rim around pronotum, elongated flattened body, overlapping long wings, prominent spiny legs and two filamentous antennae.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Periplaneta americana-like adult cockroach",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:American_cockroach.jpg"
+      ],
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/",
+        "https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Cockroach-Allergy-2013.pdf"
+      ],
+      "observedFeatures": [
+        "Chestnut reddish-brown flattened adult body",
+        "Pale rim around dark pronotal shield",
+        "Overlapping long brown tegmina",
+        "Jointed spiny walking legs",
+        "Two elongated filamentous antennae"
+      ],
+      "findings": "Single reddish-brown American cockroach-like adult near door track, with pale rim around pronotum, elongated flattened body, overlapping long wings, prominent spiny legs and two filamentous antennae.",
+      "limitations": "Far-side leg attachments and cerci partly occluded; generic cockroach article illustration, rather than a definitive species diagnosis.",
+      "imageSha256": "39b2867bdf0577057abd76ea8bdec871642804226401b5a2f900976c8d909ff7"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original landscape 16:9 realistic documentary photograph of an Israeli kitchen side doorway at dusk. Camera near tile floor, one single American cockroach-like adult just inside the exterior door threshold at realistic 30–35 mm body length, beside a metal door track, kitchen cabinet in the soft-focus background. Use reference for body plan only. Flattened oval chestnut reddish-brown body, pale yellowish rim around shield-like pronotum behind head, overlapping full length brown tegmina, exactly six spiny legs emerging from thorax, paired very long tapering filamentous antennae, short posterior cerci. Whole insect visible oblique dorsal view with realistic perspective and natural scale; prominent but not gigantic. No text, products, extra insects or artificial lighting effects.",
+    "sha256": "39b2867bdf0577057abd76ea8bdec871642804226401b5a2f900976c8d909ff7",
+    "path": "/images/articles/generated/guide-cockroach-general-identify-39b2867bdf05.webp"
+  }
+}

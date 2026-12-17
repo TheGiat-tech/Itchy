@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-pharaoh-ant-prevent",
+  "draftSha256": "9b007995a1ee4040e1f196d6e8232b5c547fc73976a0342222d98862fa69cd1f",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and Utah Extension support documenting multiple indoor sites, food sanitation and species-specific management; avoid repeated liquid or dust insecticides that can cause spread.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – נמלת פרעה, מאפיינים",
+        "https://ipm.ucanr.edu/TOOLS/ANTKEY/pharaoh.html"
+      ],
+      [
+        "אוניברסיטת יוטה – נמלת פרעה",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/pharaoh-ant"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Resident using smartphone camera to document the cabinet-wall seam at a kitchen counter, with stored foods and no visible ant or products. Display is not readable.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Resident using smartphone camera to document the cabinet-wall seam at a kitchen counter, with stored foods and no visible ant or products. Display is not readable.",
+      "limitations": "Prevention context; no specimen or colony is visible and no specific infestation is claimed.",
+      "imageSha256": "40c7f197d03f6b991caea50c41f8814046feb3e25e6a8670efb943c70f5bc3c9"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for an Israeli public pest control guide. Realistic horizontal editorial photograph in a compact Israeli apartment kitchen, adult using a smartphone to photograph a few extremely small pale Monomorium pharaonis ants near a cabinet-wall junction. Include cupboards, countertop, and wall seam as context; phone screen not legible, ants accurately millimeter sized, no spray, no exposed bait or chemicals, natural light, no text or exaggerated infestation. IMPORTANT: no visible insect or arthropod anywhere, show relevant prevention behavior and environment only. If describing ants in the brief, show their likely route being inspected, not actual ants. No insect silhouettes, no labels, no logo, no watermark. Realistic human anatomy, neutral documentary photography, not stock-photo posing.",
+    "sha256": "40c7f197d03f6b991caea50c41f8814046feb3e25e6a8670efb943c70f5bc3c9",
+    "path": "/images/articles/generated/guide-pharaoh-ant-prevent-40c7f197d03f.webp"
+  }
+}

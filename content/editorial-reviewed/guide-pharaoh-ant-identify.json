@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-pharaoh-ant-identify",
+  "draftSha256": "e0dd41e1436239c8cbda0929d214cdc28bc6f375f97afe14cfcc58cffbe5e9ca",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and Utah Extension describe pale 1.5–2 mm workers, two waist nodes, clubbed antennae and multi-queen indoor colonies; revised the draft to make distinguishing morphology explicit.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – נמלת פרעה, מאפיינים",
+        "https://ipm.ucanr.edu/TOOLS/ANTKEY/pharaoh.html"
+      ],
+      [
+        "אוניברסיטת יוטה – נמלת פרעה",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/pharaoh-ant"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Golden-yellow small worker with darker brown gaster by coarse sugar grains, paired clubbed elbowed antennae, two distinct waist nodes, fine jointed thoracic legs, and no wings; second worker blurred in background.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Monomorium pharaonis (worker illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Monomorium_pharaonis_worker_with_sugar_crystal.jpg",
+        "https://commons.wikimedia.org/wiki/File:Monomorium_pharaonis_(10.3897-zookeys.979.55342)_Figure_4.jpg"
+      ],
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/TOOLS/ANTKEY/pharaoh.html",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/pharaoh-ant"
+      ],
+      "observedFeatures": [
+        "Golden yellow head and thorax",
+        "Darker oval posterior gaster",
+        "Two separate small rounded waist nodes",
+        "Paired elbowed clubbed antennae",
+        "Fine jointed thoracic walking legs",
+        "Small compound eyes and no wings"
+      ],
+      "findings": "Golden-yellow small worker with darker brown gaster by coarse sugar grains, paired clubbed elbowed antennae, two distinct waist nodes, fine jointed thoracic legs, and no wings; second worker blurred in background.",
+      "limitations": "Antennal segment count and far-side legs are not fully resolvable in the oblique view; scale is suggested by sugar grains, not measured.",
+      "imageSha256": "7129a6139d4058185f2d27ce934d8d4b41e1611808812c1585365ad40b8ed03b"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create original photoreal editorial wide 16:9 macro image for an Israeli pest guide. One clearly visible tiny wingless Pharaoh ant worker (Monomorium pharaonis) on the pale laminate edge of kitchen cabinet beside two small crystals of sugar and the narrow wall seam. In background slightly out of focus another similar tiny worker, no more than two. Use supplied live photograph and scientific specimen illustration ONLY as anatomy references, do not replicate the photos or diagrams. Correct 1.5–2 mm scale near individual sugar grains, golden honey-yellow head and thorax, darker posterior gaster, precisely TWO tiny separate waist nodes, six fine legs attached to thorax, paired bent antennae with small 3-segment club, compact oval head and small black eyes, no stinger shown. Camera low-oblique, visible kitchen edge and tiles in blurred background, sharp insect in foreground occupies 12–20% of image width. Authentic natural light, no watermarks, labels, giant ants or extra limbs.",
+    "sha256": "7129a6139d4058185f2d27ce934d8d4b41e1611808812c1585365ad40b8ed03b",
+    "path": "/images/articles/generated/guide-pharaoh-ant-identify-7129a6139d40.webp"
+  }
+}
