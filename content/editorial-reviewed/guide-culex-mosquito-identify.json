@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-culex-mosquito-identify",
+  "draftSha256": "b673eff9e73ebaf51cfe1c1c9a851b71b3247ab41745fa4741d88614811ca243",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms Culex water life stages and egg rafts; Israel Ministry of Health and WHO corroborate bird-mosquito transmission of West Nile virus, most infections asymptomatic, neurological complications and protective measures. No outbreak claim or species inference from time of bite.",
+    "sources": [
+      [
+        "CDC – יתושי כולכית",
+        "https://www.cdc.gov/mosquitoes/about/culex-mosquitoes.html"
+      ],
+      [
+        "משרד הבריאות – קדחת מערב הנילוס",
+        "https://www.gov.il/he/pages/disease-west-nile-fever"
+      ],
+      [
+        "משרד הבריאות – מניעת קדחת מערב הנילוס",
+        "https://www.gov.il/he/pages/24062024-01"
+      ],
+      [
+        "WHO – West Nile virus",
+        "https://www.who.int/news-room/fact-sheets/detail/west-nile-virus"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Initial distant silhouette rejected for unreadable details; second image compared with CDC female Culex reference, shows long mouthpart, brown thorax, abdominal bands, slender legs and wing outline. Bedroom and mesh remain context; mesh relative scale plausible.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Culex spp., female Culex pipiens-like morphology",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:CPipFm.jpg",
+        "https://commons.wikimedia.org/wiki/File:Culex_pipiens%2C_female.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cdc.gov/mosquitoes/about/culex-mosquitoes.html",
+        "https://www.who.int/news-room/fact-sheets/detail/west-nile-virus"
+      ],
+      "observedFeatures": [
+        "Long straight proboscis, slender non-feathery antennae",
+        "Brown thorax and banded elongated abdomen",
+        "Narrow translucent wings held posteriorly",
+        "Long slender jointed legs, no conspicuous black-white striping",
+        "Body spans about several mesh apertures"
+      ],
+      "findings": "Initial distant silhouette rejected for unreadable details; second image compared with CDC female Culex reference, shows long mouthpart, brown thorax, abdominal bands, slender legs and wing outline. Bedroom and mesh remain context; mesh relative scale plausible.",
+      "limitations": "Perspective occludes some far-side appendages and cannot resolve venation or diagnostic scales; represents genus-level Culex-like female only, not definite species identification.",
+      "imageSha256": "ed558361d99a254fc68f43b1bd150247e5d4d516c8325ffbcf77904a21347e92"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal 16:9 editorial photo: close environmental view of a Culex pipiens-type adult female mosquito resting on bedroom window mosquito mesh; room, evening sky and bedside lamp visible behind. Correct natural scale approximately 5 mm body length; mesh aperture roughly 1–1.5 mm, body approximately four apertures long. Side-three-quarter angle, mosquito crisp in foreground; six long thin dark brown jointed legs rooted in thorax, slender brown abdomen with pale basal segment bands, plain brown thorax, ONE pair narrow translucent wings folded above abdomen, pair of slender nonfeathery female antennae and a distinct straight long thin forward proboscis, with shorter palps. No contrasting white striped legs or white thorax stripe as in Aedes. No extra legs, no malformed mouthparts, no blood, no text or logos. Actual bedroom is clearly recognizable, not a specimen-on-white macro.",
+    "sha256": "ed558361d99a254fc68f43b1bd150247e5d4d516c8325ffbcf77904a21347e92",
+    "path": "/images/articles/generated/guide-culex-mosquito-identify-ed558361d99a.webp"
+  }
+}

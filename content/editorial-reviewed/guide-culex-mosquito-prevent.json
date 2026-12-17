@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-culex-mosquito-prevent",
+  "draftSha256": "530ebd49e816b6f1d85a3c8e55f5c6971580372ba04869a642612bbffebc02f2",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms weekly emptying/scrubbing or covering water holders and mosquito exclusion; Israeli government guidance supports reporting public standing water to the municipality. No invasive inspection or DIY chemicals in natural bodies of water.",
+    "sources": [
+      [
+        "CDC – יתושי כולכית",
+        "https://www.cdc.gov/mosquitoes/about/culex-mosquitoes.html"
+      ],
+      [
+        "משרד הבריאות – קדחת מערב הנילוס",
+        "https://www.gov.il/he/pages/disease-west-nile-fever"
+      ],
+      [
+        "משרד הבריאות – דיווח על מפגעי יתושים ומים עומדים",
+        "https://www.gov.il/he/pages/30102025-03"
+      ],
+      [
+        "CDC – מניעת יתושים בבית",
+        "https://www.cdc.gov/mosquitoes/mosquito-control/mosquito-control-at-home.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Resident documenting water pooled below downspout from dry paved shared courtyard; no visible insect, no exposed drain or unsafe activity.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Resident documenting water pooled below downspout from dry paved shared courtyard; no visible insect, no exposed drain or unsafe activity.",
+      "limitations": "No arthropod depicted; behavioral/contextual prevention illustration, not a species identification image.",
+      "imageSha256": "8e9d308ab37ae9a8cb97878050412ce9f135a04d8880a0a4ce5e5d920144f400"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original horizontal 16:9 editorial illustration for Hebrew public pest education. Wide horizontal documentary-style editorial photograph of a shared courtyard of an Israeli residential building shortly after rain. Show a modest persistent pool of water at the base of a downspout beside a paved path, surrounding plants and building entrance. A resident observes the water from a safe dry position, possibly holding a phone to document it. No open manholes, no chemical treatment, no oversized mosquitoes, realistic weather and architecture, no text or signage.  ",
+    "sha256": "8e9d308ab37ae9a8cb97878050412ce9f135a04d8880a0a4ce5e5d920144f400",
+    "path": "/images/articles/generated/guide-culex-mosquito-prevent-8e9d308ab37a.webp"
+  }
+}

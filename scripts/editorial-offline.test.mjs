@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import {authoredDrafts} from "./editorial-bot.mjs";
-import {verifyRecord, manuscriptHash} from "./editorial-offline.mjs";
+import {verifyRecord, manuscriptHash, morphologyReviewPassed, seedMorphologyReady} from "./editorial-offline.mjs";
 const p="content/editorial-reviewed/guide-house-ants-identify.json";
 const r=JSON.parse(fs.readFileSync(p,"utf8"));
 const d=authoredDrafts().get(r.id);
@@ -19,4 +19,20 @@ test("reject changed article, corrupt image, stock provider, missing visual appr
  assert.throws(()=>verifyRecord({...r,image:{...r.image,provider:"stock"}},d,b));
  assert.throws(()=>verifyRecord({...r,visualReview:{...r.visualReview,pass:false}},d,b));
  assert.throws(()=>verifyRecord({...r,image:{...r.image,path:"/images/../bad.webp"}},d,b));
+});
+
+test("legacy approval is staged but cannot activate without morphology review",()=>{
+ const legacy={...r,visualReview:{...r.visualReview}};delete legacy.visualReview.morphology;
+ assert.equal(morphologyReviewPassed(legacy),false);
+ assert.equal(seedMorphologyReady([legacy],1),false);
+ const m={version:1,pass:true,mode:"visible-subject",imageSha256:r.image.sha256,taxon:"Formicidae",referenceImages:["https://commons.wikimedia.org/wiki/File:Example.jpg"],scientificReferences:["https://example.org/entomology"],observedFeatures:["Six legs in three pairs","Jointed antennae","Body segments visible","Plausible relative scale"],findings:"Synthetic test fixture for evidence schema only.",limitations:"Fixture does not authenticate a species photo."};
+ const upgraded={...r,visualReview:{...r.visualReview,morphology:m}};
+ assert.equal(morphologyReviewPassed(upgraded),true);
+ assert.equal(seedMorphologyReady([upgraded],1),true);
+ assert.equal(seedMorphologyReady([upgraded,legacy],2),false);
+ assert.equal(morphologyReviewPassed({...upgraded,image:{...r.image,sha256:"bad"}}),false);
+ assert.throws(()=>verifyRecord({...upgraded,visualReview:{...upgraded.visualReview,morphology:{...m,referenceImages:[]}}},d,b));
+ assert.throws(()=>verifyRecord({...legacy,kind:"weekly"},d,b));
+ const action={...r,visualReview:{...r.visualReview,morphology:{version:1,pass:true,mode:"context-only",imageSha256:r.image.sha256,noVisibleArthropod:true,referenceImages:[],findings:"Synthetic fixture for a prevention scene without animals.",limitations:"No species is depicted in this synthetic test."}}};
+ assert.equal(morphologyReviewPassed(action),true);
 });

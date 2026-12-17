@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-fruit-fly-prevent",
+  "draftSha256": "a41a6652e236865e6517d3d3c74123090d33deba675d8b6a63067e792bd53e99",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Wisconsin and Kentucky confirm fermenting fruit, drink residues, bins, wet cleaning tools, drain residues and inaccessible spills as potential breeding sources; source removal rather than traps alone. Israeli cleaning advice supports no mixing products.",
+    "sources": [
+      [
+        "אוניברסיטת ויסקונסין – זבובי תסיסה בבית",
+        "https://hort.extension.wisc.edu/articles/fruit-flies-home/"
+      ],
+      [
+        "אוניברסיטת קנטקי – זבובי פירות",
+        "https://entomology.mgcafe.uky.edu/ef621"
+      ],
+      [
+        "משרד הכלכלה – שימוש בטוח בחומרי ניקוי",
+        "https://www.gov.il/he/pages/cleaning-products-recommendations"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Woman rinsing an empty bottle at kitchen sink; recycling container, closed waste bin, fruit bowl visible; natural hands, no visible pest.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Woman rinsing an empty bottle at kitchen sink; recycling container, closed waste bin, fruit bowl visible; natural hands, no visible pest.",
+      "limitations": "No arthropod depicted; behavioral/contextual prevention illustration, not a species identification image.",
+      "imageSha256": "d0081dc88da9b677ea202a79532cd4c1012b2eb41e7593781f3195f9932c839a"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original horizontal 16:9 editorial illustration for Hebrew public pest education. Wide photorealistic editorial lifestyle photograph in a normal Israeli apartment kitchen. An adult rinses an empty drink bottle beside the sink before placing it in a recycling container. A fruit bowl and closed waste bin are visible elsewhere in the same scene, tying the practical activity to potential fruit fly sources. Realistic hand anatomy and household scale, natural morning light, no logos, no lettering, no chemicals, no oversized insect or collage.  ",
+    "sha256": "d0081dc88da9b677ea202a79532cd4c1012b2eb41e7593781f3195f9932c839a",
+    "path": "/images/articles/generated/guide-fruit-fly-prevent-d0081dc88da9.webp"
+  }
+}

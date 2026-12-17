@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-oriental-hornet-identify",
+  "draftSha256": "fa4df78de94de88eeafc18f232f66bb55b06c03aa4cb0a4f4e36ca86d55d8147",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour and Cuticula support distinction of local social wasps, reddish-brown oriental hornet and yellow regions, foraging and nest risk. Health Ministry confirms first aid and 101 for serious allergic reactions; UC IPM supports safe avoidance and source management.",
+    "sources": [
+      [
+        "Insectour – בין דבורה לצרעה",
+        "https://www.insectour.com/בין-דבורה-לצרעה"
+      ],
+      [
+        "קוטיקולה – הצרעות המטרידות את האדם",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "UC IPM – צרעות חברתיות",
+        "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "First image rejected for alternating dark/yellow stripes inconsistent with Oriental hornet. Replacement crop matched against actual identified hornet photo: chestnut body, broad yellow band, yellow face, amber wings and reddish legs. Close in-frame balcony composition and ripe fruit.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Vespa orientalis, adult-like morphology",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Vespa_orientalis.jpg"
+      ],
+      "scientificReferences": [
+        "https://idtools.org/hornet_screening/index.cfm?entityID=2796&packageID=1099",
+        "https://www.cuticula.co.il/הצרעות-המטרידות-את-האדם/"
+      ],
+      "observedFeatures": [
+        "Chestnut reddish-brown head, thorax and legs",
+        "Broad continuous yellow abdominal belt; reddish brown terminal segments",
+        "Yellow facial areas and dark compound eye",
+        "Robust hornet morphology with waist and amber folded wings",
+        "Reddish jointed antennae and thoracic legs",
+        "Plausible aspect of body size relative to peach half"
+      ],
+      "findings": "First image rejected for alternating dark/yellow stripes inconsistent with Oriental hornet. Replacement crop matched against actual identified hornet photo: chestnut body, broad yellow band, yellow face, amber wings and reddish legs. Close in-frame balcony composition and ripe fruit.",
+      "limitations": "Close-perspective image is illustrative; opposite-side leg count and tiny mouthpart segmentation cannot be fully resolved. The visible key color distinction is correct; not a specimen identification guarantee.",
+      "imageSha256": "ba4fe87167fa47cf80d8393f1ac11fc74efc50bd937588c80e0b58f2b13b1a35"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original natural documentary editorial photograph, horizontal 16:9, Israeli balcony with chairs, planter, a bowl of fruit and a glass table in late-summer light. Near camera, a single clearly recognizable adult Oriental hornet (Vespa orientalis), perched by a large cut peach half, authentic real size about 22–28 mm measured along body so roughly one-third the width of a peach half. Exact species color: entire head, thorax, legs, antennae, and most abdominal segments rich reddish chestnut brown; a distinct yellow facial clypeus/forehead patch and ONE wide continuous yellow belt on middle of abdomen made by two adjoining yellow tergites, no alternating black-and-yellow striping; terminal abdomen returns chestnut brown. Six robust reddish-brown jointed legs emerging from thorax, two brown antennae, two pairs amber transparent wings folded naturally on back. Golden-yellow mandible region, brown and yellow head, dark compound eyes. Show in crisp three-quarter side view, broad robust hornet body, not slender paper wasp. No words, graphics or extra insects.",
+    "sha256": "ba4fe87167fa47cf80d8393f1ac11fc74efc50bd937588c80e0b58f2b13b1a35",
+    "path": "/images/articles/generated/guide-oriental-hornet-identify-ba4fe87167fa.webp"
+  }
+}
