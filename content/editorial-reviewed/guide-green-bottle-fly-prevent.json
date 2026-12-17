@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-green-bottle-fly-prevent",
+  "draftSha256": "48da6a1e0958d5d5613d0ee9a85c60570ae58cb63260237289a1fee55f8a1ab0",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "הדגש על ניקוי סביבת הפח ולא רק סגירת מכסה תואם מקורות על התרבות בוהקניים בחומרים אורגניים; חשד לריממת מחייב גורם רפואי או וטרינרי.",
+    "sources": [
+      [
+        "קוטיקולה – מקרי ריממת באדם ובחיות בית בישראל",
+        "https://www.cuticula.co.il/מקרי-ריממת-באדם-ובחיות-בית-בישראל-2/"
+      ],
+      [
+        "אוניברסיטת יוטה – בוהקניים",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/blow-flies"
+      ],
+      [
+        "אוניברסיטת פלורידה – Lucilia sericata, הבוהקן הירוק",
+        "https://ask.ifas.ufl.edu/publication/in903"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "אדם בכפפות עבודה ליד פחים סגורים, בודק סימן קטן על רצפת מתחם הפסולת; אין זבוב ניכר בתמונה.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "אדם בכפפות עבודה ליד פחים סגורים, בודק סימן קטן על רצפת מתחם הפסולת; אין זבוב ניכר בתמונה. המוקד הוא פעולה למניעה בסביבה אמיתית, ולא תיאור אנטומי של מזיק.",
+      "limitations": "איור מקורי של סביבת מניעה ללא חרק נראה; אינו משמש לתיאור מורפולוגי או לזיהוי מין.",
+      "imageSha256": "251b4858b1f95b216779364769f660f1f40ca511428768af87ee469c9ab4bf82"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: scientific-educational editorial photography. Original article header for Itchy Israel, landscape 16:9, a single visually credible photo, not collage or diagram. Realistic wide editorial photograph of an Israeli apartment building's refuse enclosure with closed bins, a clean accessible surrounding floor and a person in ordinary work gloves inspecting a small drip mark beside a bin. A tiny green bottle fly may be present on exterior wall at true scale. Soft daylight, no graphic waste, no pesticide spraying, no text or branding; focus on sanitation beyond merely closing the bin lid. Context-only prevention scene: absolutely no visible insects, flies, ants, larvae or any other arthropods anywhere, even if original brief suggests optional insect. Focus on the practical action. Realistic scale and textures, natural light, no text, watermarks, branding or pesticide use. Do not copy any reference photo.",
+    "sha256": "251b4858b1f95b216779364769f660f1f40ca511428768af87ee469c9ab4bf82",
+    "path": "/images/articles/generated/guide-green-bottle-fly-prevent-251b4858b1f9.webp"
+  }
+}

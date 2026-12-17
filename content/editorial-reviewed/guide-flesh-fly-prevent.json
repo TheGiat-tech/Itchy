@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-flesh-fly-prevent",
+  "draftSha256": "80b437508adc841ec4f527f5b6b2e0b9dcf2fd462af9ed33af9d83f5841d0a91",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "המקורות תומכים בסילוק שאריות אורגניות, ניקוי השולחן וסגירת הפח; מדריך המניעה אינו מתיימר לזהות מקור התרבות בוודאות.",
+    "sources": [
+      [
+        "קוטיקולה – מקרי ריממת באדם ובחיות בית בישראל",
+        "https://www.cuticula.co.il/מקרי-ריממת-באדם-ובחיות-בית-בישראל-2/"
+      ],
+      [
+        "אוניברסיטת קליפורניה בריברסייד – זבובאים ליד מזון, שחמטניים",
+        "https://entomology.ucr.edu/ebelingchapter6"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מניעת מפגעי זבובים",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "אישה מנקה שולחן בחצר; קופסאות סגורות ופח מכוסה נמצאים בסביבה. לא נראה חרק.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "אישה מנקה שולחן בחצר; קופסאות סגורות ופח מכוסה נמצאים בסביבה. לא נראה חרק. המוקד הוא פעולה למניעה בסביבה אמיתית, ולא תיאור אנטומי של מזיק.",
+      "limitations": "איור מקורי של סביבת מניעה ללא חרק נראה; אינו משמש לתיאור מורפולוגי או לזיהוי מין.",
+      "imageSha256": "9518e9418986e6a40d0e4fcac3b1a68506560a8a71604f18080a24b78b16c3f0"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: scientific-educational editorial photography. Original article header for Itchy Israel, landscape 16:9, a single visually credible photo, not collage or diagram. Realistic horizontal editorial photograph of an Israeli residential backyard after an outdoor meal, table cleared, leftovers already placed in closed containers, a closed lidded refuse bin and a person wiping the table. At most one small realistic gray flesh fly on an outdoor railing, not on the food. Soft daylight, lived-in surroundings, no pesticide, no exaggerated mess, no text or branding. Context-only prevention scene: absolutely no visible insects, flies, ants, larvae or any other arthropods anywhere, even if original brief suggests optional insect. Focus on the practical action. Realistic scale and textures, natural light, no text, watermarks, branding or pesticide use. Do not copy any reference photo.",
+    "sha256": "9518e9418986e6a40d0e4fcac3b1a68506560a8a71604f18080a24b78b16c3f0",
+    "path": "/images/articles/generated/guide-flesh-fly-prevent-9518e9418986.webp"
+  }
+}

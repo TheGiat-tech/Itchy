@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-flesh-fly-identify",
+  "draftSha256": "534a97064d1025cc7fd0a5e046f0f308900b796f210ed5cda94b8d64adcec6a7",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "המאפיינים המתוארים של שחמטניים, הפסים ודוגמת הבטן, תואמים תצלום ייחוס ומקורות אנטומולוגיים; הזיהוי מוגבל למשפחה לפי המראה.",
+    "sources": [
+      [
+        "קוטיקולה – מקרי ריממת באדם ובחיות בית בישראל",
+        "https://www.cuticula.co.il/מקרי-ריממת-באדם-ובחיות-בית-בישראל-2/"
+      ],
+      [
+        "אוניברסיטת קליפורניה בריברסייד – זבובאים ליד מזון, שחמטניים",
+        "https://entomology.ucr.edu/ebelingchapter6"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מניעת מפגעי זבובים",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "זבוב אפור בעל פסים כהים ודוגמת כתמים על הבטן על גדר בחצר מול פח סגור; קנה המידה מול דסקית מתכת הגיוני.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Sarcophagidae (Sarcophaga-like)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Flesh_fly_(Sarcophaga_sp.).jpg"
+      ],
+      "scientificReferences": [
+        "https://entomology.ucr.edu/ebelingchapter6",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ],
+      "observedFeatures": [
+        "גוון גוף אפור עם פסים כהים אורכיים בחזה",
+        "דוגמת כתמים אפורים ושחורים בבטן",
+        "עין בולטת בגוון אדמדם־חום",
+        "זוג כנפיים שקופות בעלות עורקים נראים",
+        "מבנה זבוב ורגליים מפרקיות ללא תוספות מובהקות"
+      ],
+      "findings": "הדגם הושווה לצילום הייחוס: גוף אפור, פסים בחזה, כתמים בבטן, עין אדמדמה וזוג כנפיים נראים. יחס אורך הגוף לדסקית הגיוני בקנה מידה משוער.",
+      "limitations": "מבט צדדי מסתיר חלק מהרגליים ומפרקי הכנפיים; לא ניתן לאמת מניין מלא של רגליים או סימני מין מיקרוסקופיים. איור זיהוי משפחתי בלבד.",
+      "imageSha256": "6ac1c3652b8fdc7644cb018b5a58850c5ee31e437d06bc6207e362000a0436da"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural scientific educational Itchy article header. Single original landscape 16:9 close-focus documentary photograph in Israel. A gray Sarcophaga flesh fly (one adult, gray thorax with 3 dark longitudinal stripes, subtle checkered gray-black abdomen, reddish compound eyes, two short aristate antennae, one pair of transparent veined wings, six slender bristly legs attached to thorax), resting on a narrow pale fence rail in foreground, closed green outdoor waste bin softly visible behind, courtyard wall and vegetation. The fly body MUST measure about 10–12 mm, visibly shorter than the diameter of a nearby 20 mm round flat metal washer on the exact same plane; total fly body length about HALF the washer diameter. Do not make a giant fly. Wider context and natural perspective; small fly still sharply resolved. No text or branding, no montage, no food or graphic waste. No copying a source photo.",
+    "sha256": "6ac1c3652b8fdc7644cb018b5a58850c5ee31e437d06bc6207e362000a0436da",
+    "path": "/images/articles/generated/guide-flesh-fly-identify-6ac1c3652b8f.webp"
+  }
+}
