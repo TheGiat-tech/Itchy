@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-american-cockroach-prevent",
+  "draftSha256": "908a38547dc6051e88201e4873297ac79c60a4a161563fe2983e23053553ed37",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms exclusion, moisture management, repair of drains, screens and entry gaps and prevention before pesticide use. Israeli pesticide register confirms label and user restrictions; municipal guidance supports referral for public infrastructure. No sewer opening, chemical mixing or blocking functional drains.",
+    "sources": [
+      [
+        "UC IPM – תיקנים בסביבת המגורים",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "המשרד להגנת הסביבה – מזיקים תברואיים והתגוננות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5"
+      ],
+      [
+        "עיריית תל אביב – מניעת מפגעי מזיקים",
+        "https://www.tel-aviv.gov.il/Residents/Environment/Pages/Pesticide.aspx"
+      ],
+      [
+        "המשרד להגנת הסביבה – מאגר תכשירים מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: adult visually checks accessible pipe and floor of cabinet beneath a sink using a flashlight. Plumbing, closed bottles and domestic context are visible without dismantling; no labels or spray.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. A realistic wide magazine photograph of an Israeli apartment utility cabinet under a sink. An adult uses a small flashlight to visually inspect the accessible pipe penetration and cabinet floor without dismantling anything. The plumbing and surrounding cabinet are clearly visible, with closed cleaning products stored separately. No sprays in use, no exposed electrical wires, no oversized insects, authentic domestic setting, natural light and credible hands, no text. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "6ff34371bde30829e2178546994eb17fa2c239db17d952d4b838fef1421bfa62",
+    "path": "/images/articles/generated/guide-american-cockroach-prevent-6ff34371bde3.webp"
+  }
+}

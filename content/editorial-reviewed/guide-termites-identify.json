@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-termites-identify",
+  "draftSha256": "adac3aa57f7e2a597cbc4cc3992d5f12ad01123c85e28cd5a2007fb1a811cec0",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour confirms wing pairs of reproductive termites similar in length, ant waist narrower and forewings longer, discarded wings and earthen shelter tubes as possible clues. UC IPM distinguishes subterranean mud tubes and drywood signs and supports professional inspection. No diagnosis from damage alone or invasive self-inspection.",
+    "sources": [
+      [
+        "Insectour – בין נמלה לטרמיט",
+        "https://www.insectour.com/בין-נמלה-לטרמיט"
+      ],
+      [
+        "UC IPM – טרמיטי קרקע",
+        "https://ipm.ucanr.edu/home-and-landscape/subterranean-and-other-termites/"
+      ],
+      [
+        "UC IPM – טרמיטי עץ יבש",
+        "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "First version rejected for overly large wings. Replacement inspected: subtle scattered translucent shed wings on a broad windowsill adjacent to wooden jamb, with a narrow earthen-looking track at floor level. Contextual and suggestive rather than a diagnostic record, no text or watermark.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal 16:9 environmental editorial illustration of a modest Israeli apartment window and adjacent wooden door frame with minor signs of possible subterranean termite activity. On the windowsill, show only a very small scattered group of delicate translucent shed insect wings, each roughly 6–9 mm long in real-world scale and no larger than a grain of rice. The sill looks 15–20 cm deep. The wings should be subtle, not dominant, not leaves or giant insect wings; similar length and sparse fine veins. Along the lower edge of the nearby door jamb, show a discreet pencil-thin earthen shelter tube about 3–5 mm wide, following a natural crevice from floor to wood. Keep damage modest and plausible. The room and window are the primary context; no large bugs, no structural collapse, no words, overlays or branding. Soft daylight, natural documentary composition.",
+    "sha256": "680388a2fbdced2e1ae7f372687d87db1c1a7539c0ea3074ea59985599234573",
+    "path": "/images/articles/generated/guide-termites-identify-680388a2fbdc.webp"
+  }
+}

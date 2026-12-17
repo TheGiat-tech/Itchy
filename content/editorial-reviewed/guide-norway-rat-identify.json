@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-norway-rat-identify",
+  "draftSha256": "e804b1b2fff6a6c844c961e9d76114241edbb67003b82e3840ce9c44f790784b",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms Norway rat stockier body, comparatively shorter tail, smaller ears and burrows near structures and waste. Israeli municipal guidance confirms food, water and shelter. CDC confirms no dry sweeping of contaminated material and medical evaluation of rodent-related illness. No species diagnosis based on one burrow or unsafe handling.",
+    "sources": [
+      [
+        "UC IPM – חולדות בסביבת המגורים",
+        "https://ipm.ucanr.edu/home-and-landscape/rats/"
+      ],
+      [
+        "המשרד להגנת הסביבה – מזיקים תברואיים והתגוננות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5"
+      ],
+      [
+        "עיריית תל אביב – מניעת מפגעי מזיקים",
+        "https://www.tel-aviv.gov.il/Residents/Environment/Pages/Pesticide.aspx"
+      ],
+      [
+        "CDC – ניקוי לאחר פעילות מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+      ],
+      [
+        "CDC – מחלות בעקבות מגע עם מכרסמים",
+        "https://www.cdc.gov/rat-bite-fever/about/index.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: stocky brown rat with small rounded ears and plausible tail near shrub roots and a soil opening, adjacent to residential waste bins and building. Natural scale, no poison, gore or text.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. Horizontal environmental editorial illustration beside the waste area of a typical Israeli residential building. A realistic stocky brown Norway rat with relatively small ears and a tail shorter than its head and body is visible near the edge of low shrubs and a small soil opening. Closed waste bins and a building wall establish context. True animal scale, calm dusk lighting, no frightening pose, no poison, no text or exaggerated dirt. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "5231f719798ce08011fc5b3e892580ba4c41dc9ec7ec372e197dd4ad43d70d4f",
+    "path": "/images/articles/generated/guide-norway-rat-identify-5231f719798c.webp"
+  }
+}

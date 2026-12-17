@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-american-cockroach-identify",
+  "draftSha256": "7505b0bd9dbf53fb954e8aae1a709e5213cc904802261c1a573e1a8f1765ea71",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms large reddish-brown American cockroach with pale pronotal edges, warm damp outdoor/sewer habitats, and entry via damaged pipes or faulty drain traps. City guidance and Israeli environmental ministry establish responsibility for residential and public pests. Proximity to a drain alone does not establish the entry route.",
+    "sources": [
+      [
+        "UC IPM – תיקנים בסביבת המגורים",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "המשרד להגנת הסביבה – מזיקים תברואיים והתגוננות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5"
+      ],
+      [
+        "עיריית תל אביב – מניעת מפגעי מזיקים",
+        "https://www.tel-aviv.gov.il/Residents/Environment/Pages/Pesticide.aspx"
+      ],
+      [
+        "המשרד להגנת הסביבה – מאגר תכשירים מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: reddish-brown large cockroach with pale pronotal edge and long antennae on bathroom tile, beside shower and floor drain. Natural scale relative to tiles and visible bathroom context; not diagnostic photography.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. Horizontal realistic editorial illustration of a modest Israeli tiled bathroom at night, with the edge of a shower, a floor drain and the bottom of a bathroom cabinet in view. A single realistically sized reddish brown adult American cockroach is visible near the edge of a tile, with long antennae and pale markings behind the head. The room is clean and ordinary, natural warm lighting, no swarming insects, no labels, text or pesticide containers. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "42e6b83a3ee8802f0ee542017a37ca7d467114cdc575bd01f5f3a5c082710a91",
+    "path": "/images/articles/generated/guide-american-cockroach-identify-42e6b83a3ee8.webp"
+  }
+}
