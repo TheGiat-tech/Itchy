@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-asian-tiger-mosquito-prevent",
+  "draftSha256": "94e13dbdf52692090c55182f788908b9df313b60620285b71fd493c5e03cbfc9",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC Aedes lifecycle confirms eggs adhere to container walls and survive drying. CDC home guidance confirms weekly emptying, scrubbing, covering and turning containers; Hof HaSharon supports local mosquito monitoring and source reduction. Preserves animal drinking water and avoids household chemicals or unsafe lifting.",
+    "sources": [
+      [
+        "איכילוב – עקיצות יתושים",
+        "https://www.tasmc.org.il/health/dermatology/mosquito-bites/"
+      ],
+      [
+        "המועצה האזורית חוף השרון – ניטור יתושים",
+        "https://hof-hasharon.co.il/229/"
+      ],
+      [
+        "CDC – מחזור החיים של יתושי אדס",
+        "https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html/"
+      ],
+      [
+        "CDC – מניעת התפתחות יתושים בבית",
+        "https://www.cdc.gov/mosquitoes/mosquito-control/mosquito-control-at-home.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: adult crouches and tips water from a plant saucer into a floor drain on a planted balcony. Natural posture, plausible water and scale, no chemical treatment or text.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. Wide horizontal realistic editorial photograph on a lived-in Israeli balcony with several potted plants. An adult is carefully emptying a small plant saucer over an appropriate drain area, while the plant, watering can and nearby outdoor seating remain visible. Show prevention through routine gardening, not pesticide use; believable amount of water, natural light, no logos, no text, no giant mosquito, clean composition and realistic hand anatomy. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "51d7ae28f4298b2bf6de499c660aaaecf30ee508fc8c83010e5a46334f2484c2",
+    "path": "/images/articles/generated/guide-asian-tiger-mosquito-prevent-51d7ae28f429.webp"
+  }
+}

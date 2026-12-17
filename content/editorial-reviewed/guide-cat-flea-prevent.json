@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cat-flea-prevent",
+  "draftSha256": "71447d3e9c7dd23ea6a6a4275f3e2f908b7b4e78342fa03e1e51b879e4c1c32d",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms coordinated environmental and pet treatment, vacuuming and laundering resting areas, shaded outdoor focus and continued monitoring. UC IPM confirms eggs fall from pets and immature life stages can persist in surroundings. No dosing instructions or unapproved veterinary use.",
+    "sources": [
+      [
+        "UC IPM – פרעושים",
+        "https://ipm.ucanr.edu/home-and-landscape/fleas/"
+      ],
+      [
+        "CDC – התמודדות עם פרעושים",
+        "https://www.cdc.gov/fleas/getting-rid/index.html"
+      ],
+      [
+        "CDC – מניעת פרעושים",
+        "https://www.cdc.gov/fleas/prevention/index.html"
+      ],
+      [
+        "המשרד להגנת הסביבה – מזיקים תברואיים והתגוננות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5"
+      ],
+      [
+        "המשרד להגנת הסביבה – מאגר תכשירים מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: an adult vacuums a living-room rug next to a dog bed and laundry basket while a dog rests at a safe distance. Realistic hands and equipment, no chemicals or exaggerated infestation; no text.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. Horizontal lifestyle editorial photograph of a normal Israeli living room with a vacuum cleaner being used beside a pet sleeping area and a washable dog bed cover folded for laundry. A relaxed dog watches from a comfortable distance. The rug and fabric surfaces are visibly central to the story. Natural daylight, realistic objects, no insecticide products or direct pet treatment, no text, no exaggerated dirt or giant insects. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "22433973c6da05ec78bb04151cd42248bb56938d40e24d6bb1304ead59ba464e",
+    "path": "/images/articles/generated/guide-cat-flea-prevent-22433973c6da.webp"
+  }
+}

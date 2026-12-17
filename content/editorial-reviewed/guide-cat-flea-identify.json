@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cat-flea-identify",
+  "draftSha256": "29715fc763b4a2ab91fac338feee24c715e57a2387a136b552dd7b9cb00d3e9f",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms cat flea commonly uses cats and dogs, adults small and jumping, eggs and larvae develop in pet environments; CDC confirms lower-leg bites, flea combing and vet-guided prevention. No diagnosis from bites alone and no transfer of pet or household pesticide products.",
+    "sources": [
+      [
+        "UC IPM – פרעושים",
+        "https://ipm.ucanr.edu/home-and-landscape/fleas/"
+      ],
+      [
+        "CDC – התמודדות עם פרעושים",
+        "https://www.cdc.gov/fleas/getting-rid/index.html"
+      ],
+      [
+        "CDC – מניעת פרעושים",
+        "https://www.cdc.gov/fleas/prevention/index.html"
+      ],
+      [
+        "המשרד להגנת הסביבה – מזיקים תברואיים והתגוננות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5"
+      ],
+      [
+        "המשרד להגנת הסביבה – מאגר תכשירים מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: relaxed realistic cat on a fabric pet bed near rug, with a fine flea comb clearly visible on a table. Pet resting habitat is illustrated without giant fleas, injury, medication or watermark.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. A natural horizontal lifestyle editorial illustration of a relaxed domestic cat resting on its washable fabric bed beside a living room rug in an Israeli apartment. A fine-toothed flea comb sits nearby on a small table. Show the pet's sleeping environment as the main subject, no giant flea or falsely visible eggs, no wounds, no distressed animal, no medication packaging, warm daylight, realistic fur and home textures, no lettering. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "8ef0346e8b07a0a7ab0f5ee67653355e242306798bee25e8a81ad641842a1c0f",
+    "path": "/images/articles/generated/guide-cat-flea-identify-8ef0346e8b07.webp"
+  }
+}

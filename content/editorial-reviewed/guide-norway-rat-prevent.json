@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-norway-rat-prevent",
+  "draftSha256": "fded1835be240116320d3e0ca090b7b99b2a51ccf69d6703a635e8ba3fd3636c",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms ongoing sanitation and tight-fitting waste receptacles, structural exclusion and management. Tel Aviv municipal guidance confirms reducing water, food and shelter; Israeli ministry guidance distinguishes private property responsibility and licensed pesticide use. The article discourages independent poison and emphasizes shared maintenance.",
+    "sources": [
+      [
+        "UC IPM – חולדות בסביבת המגורים",
+        "https://ipm.ucanr.edu/home-and-landscape/rats/"
+      ],
+      [
+        "המשרד להגנת הסביבה – מזיקים תברואיים והתגוננות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterindex=5"
+      ],
+      [
+        "עיריית תל אביב – מניעת מפגעי מזיקים",
+        "https://www.tel-aviv.gov.il/Residents/Environment/Pages/Pesticide.aspx"
+      ],
+      [
+        "CDC – איטום פתחים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html"
+      ],
+      [
+        "המשרד להגנת הסביבה – מאגר תכשירים מורשים",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: resident checks a bin lid in a realistic shared residential waste enclosure, with several other bins and shrubs. Human scale and practical maintenance context, no poisons or identifiable signage.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. Wide realistic editorial photograph of a shared waste enclosure in an Israeli apartment building, with several closed wheeled bins, a clean hard floor, a wall and nearby landscaped strip. A resident in casual clothing visually checks whether a bin lid closes properly. Show ordinary maintenance and neighborhood context rather than a rat close-up. Soft daylight, no hazardous treatment, no poison, no lettering or identifiable signage. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "b21b71272df63082b14505faffe3061e0826c5c5b96b9fb185479d086683d00d",
+    "path": "/images/articles/generated/guide-norway-rat-prevent-b21b71272df6.webp"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-asian-tiger-mosquito-identify",
+  "draftSha256": "083f644cacf1c5f8f183f9a54c9df4feb1b50eaafff2ec1d738e9bed5313ac39",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "ECDC confirms small black-and-white Aedes albopictus morphology and vector capability; Hof HaSharon municipal guidance confirms daytime activity in Israel. CDC confirms female blood feeding and small water-container development; Ichilov discusses bites. No assumption of local outbreak, no diagnosis from bite timing, and no unapproved treatment.",
+    "sources": [
+      [
+        "איכילוב – עקיצות יתושים",
+        "https://www.tasmc.org.il/health/dermatology/mosquito-bites/"
+      ],
+      [
+        "המועצה האזורית חוף השרון – ניטור יתושים",
+        "https://hof-hasharon.co.il/229/"
+      ],
+      [
+        "CDC – מחזור החיים של יתושי אדס",
+        "https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html/"
+      ],
+      [
+        "ECDC – יתוש הנמר האסייתי",
+        "https://www.ecdc.europa.eu/en/disease-vectors/facts/mosquito-factsheets/aedes-albopictus"
+      ],
+      [
+        "CDC – מניעת עקיצות יתושים",
+        "https://www.cdc.gov/mosquitoes/prevention/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Two earlier versions rejected for exaggerated size or fly-like insects. Final direct inspection shows a dark small white-marked mosquito on a sunlit balcony table with coffee cup, hand for scale, and potted plants. Contextual illustration, not taxonomic identification; no wound, text or watermark.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one photorealistic original 16:9 editorial magazine photograph in an Israeli sunny apartment balcony during daylight, conveying a daytime Asian tiger mosquito encounter. Medium-close environmental framing: a person's relaxed forearm and hand rests on a wooden outdoor table near a coffee cup, with green potted plants, balcony railing and apartment setting recognizable in the softly focused background. One small anatomically plausible Aedes albopictus mosquito perches on the table next to the hand, NOT biting skin. Show the insect at realistic 4–6 mm body length, around one quarter the width of a nearby fingertip, the total leg spread about a fingertip width. The insect has a slender dark body, thin white stripe down its thorax, six long thin legs with pale bands, two delicate translucent narrow wings and a fine proboscis. Show it in believable focus without exaggerating it, no other insects, no wounds, no text or logos. Natural lifestyle documentary photo, calm composition.",
+    "sha256": "e9f7382e8904a1ad92eca7d426b05a17a88249309aa0bd8406dd05cb5f742c43",
+    "path": "/images/articles/generated/guide-asian-tiger-mosquito-identify-e9f7382e8904.webp"
+  }
+}

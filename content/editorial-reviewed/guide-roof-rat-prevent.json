@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-roof-rat-prevent",
+  "draftSha256": "5cd2d6783b2624a0646e5c844211e07f770db8007141858b70d3ea6e8eefcdff",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms roof rats climb trees and overhead routes, favor elevated shelter, and benefit from vegetation management and exclusion. CDC confirms inspection of structural gaps, food and waste storage. Tel Aviv municipal guidance confirms reducing food, water and shelter; advice avoids dangerous roof work or arbitrary pruning distances.",
+    "sources": [
+      [
+        "UC IPM – חולדות בסביבת הבית",
+        "https://ipm.ucanr.edu/home-and-landscape/rats/"
+      ],
+      [
+        "עיריית תל אביב – התמודדות עם מזיקים",
+        "https://www.tel-aviv.gov.il/Residents/Environment/Pages/Pesticide.aspx"
+      ],
+      [
+        "CDC – מניעת חדירת מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html"
+      ],
+      [
+        "CDC – ניקוי לאחר מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection: leafy branches reach close to a tiled roof and gutter in a believable Israeli garden, with waste bin and patio. The ground-level view conveys access routes without a person climbing; no lettering or watermark.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate one ORIGINAL photorealistic landscape editorial photograph specifically for the Hebrew public-facing Itchy pest prevention article. Horizontal architectural lifestyle editorial photograph of a detached Israeli home with tiled roof and leafy tree branches approaching the eaves. The viewpoint is safely from the garden, showing roof edge, gutter and branch proximity clearly. Include a small patio and neatly covered waste container to establish an ordinary home. No person on a ladder, no rat required, no cutaway graphics, no words, natural Mediterranean sunlight and credible architectural details. Compose a natural 16:9 website hero image with the pictured environment and relationship to the article clearly recognizable. Use plausible anatomy, accurate scale, real everyday Israeli residential setting and natural journalistic texture. No letters, captions, watermarks, branding, exaggerated pest size or stock-photo montage. For insects, favor correct realistic small scale over a closeup.",
+    "sha256": "bc40b99e131f380c2d15779f8254585b65f885cd36e23adbe9984ef595823c25",
+    "path": "/images/articles/generated/guide-roof-rat-prevent-bc40b99e131f.webp"
+  }
+}
