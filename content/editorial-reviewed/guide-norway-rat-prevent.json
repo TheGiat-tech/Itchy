@@ -41,6 +41,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked rubbish-bin lids, wheels, waste enclosure and path; no visibly depicted rat or arthropod. Scene communicates checking waste storage.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "b21b71272df63082b14505faffe3061e0826c5c5b96b9fb185479d086683d00d"
     }
   },
   "image": {

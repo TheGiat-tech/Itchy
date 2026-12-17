@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked tree limbs, gutter, roof tiles, wall and bin; no visible rat or arthropod. Branch-to-roof proximity is the contextual access risk, not proof of infestation.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "bc40b99e131f380c2d15779f8254585b65f885cd36e23adbe9984ef595823c25"
     }
   },
   "image": {

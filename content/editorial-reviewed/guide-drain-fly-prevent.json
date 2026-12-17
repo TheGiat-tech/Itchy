@@ -33,6 +33,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked removable drain cover, brush, shower enclosure, tiles and bucket; no visible fly, larva or other arthropod. Mechanical cleaning is the depicted action.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "792072d2df0518fa9134e523267389d2df164c67cc97249e4d94da26a909c505"
     }
   },
   "image": {

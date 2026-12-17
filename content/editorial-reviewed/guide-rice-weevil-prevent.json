@@ -33,6 +33,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked rice in the hand, bowl, empty jar and pantry; no visible weevil or other arthropod. The scene depicts food inspection and storage, not a diagnostic specimen.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "31dd9360077d27937b4c14a03d03c34d74877cf90f61f63b2e78c59f7db4e3cd"
     }
   },
   "image": {

@@ -41,6 +41,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "At original resolution the open suitcase, luggage-rack, zipped seam and clothes are the focus; no bed bug or other visible arthropod appears in the lining, luggage or entrance.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "d26a068f324e5ad82d9ee75e4fc663e18b7d772b0b65ad2a92e4b0e70a7fe691"
     }
   },
   "image": {

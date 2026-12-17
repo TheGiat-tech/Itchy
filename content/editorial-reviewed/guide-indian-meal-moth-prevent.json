@@ -29,6 +29,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked dry-food packet, pantry jars, shelves and counter; no visible moth, larva or other arthropod. Food storage and package inspection are the subject.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "d0752ce2cd0f4751c4e413daf71b35e09fcefa24cded6485e334cc3d0d2d4c06"
     }
   },
   "image": {

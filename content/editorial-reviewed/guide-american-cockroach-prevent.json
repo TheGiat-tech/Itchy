@@ -37,6 +37,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Checked under-sink cabinet at original size, including pipe joints, floor, hinges and dark wall-floor seams; visible dirt/gaps are not a depicted cockroach or other resolved arthropod.",
+      "limitations": "Contextual prevention image directly re-inspected at original resolution; no depicted diagnostic specimen. Existing original file and manuscript hash retained.",
+      "imageSha256": "6ff34371bde30829e2178546994eb17fa2c239db17d952d4b838fef1421bfa62"
     }
   },
   "image": {
