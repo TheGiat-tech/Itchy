@@ -12,6 +12,8 @@ const stage=path.join(root,"content/editorial-staging");
 const articles=path.join(root,"content/articles");
 const statePath=path.join(root,"content/editorial-state.json");
 const statusPath=path.join(root,"content/editorial-seed-status.json");
+const policyPath=path.join(root,"content/editorial-publication-policy.json");
+const progressPath=path.join(root,"content/editorial-progressive-state.json");
 const hash=x=>crypto.createHash("sha256").update(x).digest("hex");
 export const manuscriptHash=d=>hash(JSON.stringify(d));
 const files=(p,re)=>fs.existsSync(p)?fs.readdirSync(p).filter(x=>re.test(x)).sort():[];
@@ -27,6 +29,17 @@ export function morphologyReviewPassed(r){
 }
 export function seedMorphologyReady(seed,target){
  return seed.length===target&&seed.every(morphologyReviewPassed);
+}
+// The owner requested progressive publication of the existing reviewed catalog.
+export function seedPublicationAllowed(r,legacyImageHashes={}){
+ return r?.kind==="seed"&&(morphologyReviewPassed(r)||(r?.visualReview?.morphology===undefined&&Object.hasOwn(legacyImageHashes,r.id)&&legacyImageHashes[r.id]===r?.image?.sha256));
+}
+function readPublicationPolicy(topics){
+ if(!fs.existsSync(policyPath))return null;
+ const p=JSON.parse(fs.readFileSync(policyPath,"utf8"));
+ insist(p.schema===1&&p.mode==="progressive-reviewed"&&p.weeklyRequiresCompleteMorphology===true&&p.legacyImageHashes&&typeof p.legacyImageHashes==="object"&&!Array.isArray(p.legacyImageHashes),"Invalid progressive publication policy");
+ insist(Object.entries(p.legacyImageHashes).every(([id,h])=>topics.has(id)&&/^[a-f0-9]{64}$/.test(h)),"Invalid legacy release allowlist");
+ return p;
 }
 export function verifyRecord(r,d,bytes){
  insist(r.schema===1&&["seed","weekly"].includes(r.kind)&&/^(guide|season)-[a-z0-9-]+$/.test(r.id)&&d.id===r.id,"Invalid approved ID");
@@ -67,14 +80,46 @@ function main(apply){
  console.log("Reviewed offline seed: "+seed.size+"/"+plan.length+"; verified unique original image hashes: "+hashes.size);
  const morphologyReviewed=[...seed.values()].filter(({r})=>morphologyReviewPassed(r)).length;
  console.log("Morphology-reviewed seed: "+morphologyReviewed+"/"+plan.length+"; earlier approvals require reference audit before replacement.");
- const active=fs.existsSync(statePath);
- if(weekly.length&&!active)throw Error("Weekly publishing cannot begin before seed activation");
+ const active=fs.existsSync(statePath), policy=readPublicationPolicy(topics);
+ const complete=seedMorphologyReady([...seed.values()].map(({r})=>r),plan.length);
+ const progress=fs.existsSync(progressPath)?JSON.parse(fs.readFileSync(progressPath,"utf8")):null;
+ if(policy){
+  insist(seed.size>0&&[...seed.values()].every(({r})=>seedPublicationAllowed(r,policy.legacyImageHashes)),"Progressive seed requires strict morphology or an exact pre-release legacy hash");
+  if(progress)insist(progress.version===3&&Array.isArray(progress.seedIds)&&progress.seedIds.every(id=>seed.has(id))&&Array.isArray(progress.retiredSlugs),"Progressive publication cannot silently lose a previously published guide");
+ }
+ if(weekly.length&&(!active||!complete))throw Error("Weekly publishing cannot begin before all 150 seed guides pass morphology review");
  for(const {r} of weekly){
   const candidates=new Set();for(let i=0;i<5;i++){const t=weeklyTopic(new Date(r.reviewedAt+"T12:00:00Z"),candidates);if(t)candidates.add(t.id)}
   insist(candidates.has(r.id),"Weekly topic/date does not match seasonal calendar: "+r.id);
  }
  if(!apply)return;
- if(!active){
+ if(policy){
+  fs.mkdirSync(stage,{recursive:true});
+  fs.mkdirSync(articles,{recursive:true});
+  const old=progress?progress.retiredSlugs:active?JSON.parse(fs.readFileSync(statePath,"utf8")).retiredSlugs:files(articles,/\.mdx?$/).map(f=>f.replace(/\.mdx?$/,""));
+  const activatedAt=progress?.activatedAt??(active?JSON.parse(fs.readFileSync(statePath,"utf8")).activatedAt:localCalendar().date);
+  // First switch removes the retired catalogue from the live route; Git history retains it.
+  if(!progress&&!active)for(const f of files(articles,/\.mdx?$/))fs.unlinkSync(path.join(articles,f));
+  for(const [id,{r,d}] of seed){
+   const content=compile(r,d,topics.get(id).name,r.reviewedAt);
+   fs.writeFileSync(path.join(stage,id+".mdx"),content);
+   fs.writeFileSync(path.join(articles,id+".mdx"),content);
+  }
+  for(const f of files(stage,/\.mdx?$/))if(!seed.has(f.replace(/\.mdx?$/,"")))fs.unlinkSync(path.join(stage,f));
+  const published=files(articles,/^guide-.*\.mdx$/);
+  insist(published.length===seed.size&&published.every(f=>seed.has(f.replace(/\.mdx$/,""))),"Published guide inventory differs from the verified seed");
+  const current=files(articles,/\.mdx?$/);
+  insist(current.every(f=>seed.has(f.replace(/\.mdx?$/,""))||f.startsWith("season-")),"A retired article remains published");
+  for(const f of published){
+   const id=f.replace(/\.mdx$/,""), {r}=seed.get(id);
+   const front=matter(fs.readFileSync(path.join(articles,f),"utf8")).data;
+   insist(front.editorialVersion===2&&front.image===r.image.path&&front.imageSha256===r.image.sha256,"Published image mismatch: "+id);
+  }
+  fs.writeFileSync(progressPath,JSON.stringify({version:3,mode:"progressive-reviewed",seedIds:published.map(f=>f.replace(/\.mdx$/,"")),retiredSlugs:old,activatedAt,seedComplete:complete},null,2)+"\n");
+  fs.writeFileSync(statusPath,JSON.stringify({authored:drafts.size,staged:seed.size,published:published.length,total:plan.length,morphologyReviewed,morphologyTarget:plan.length,legacyReviewPending:seed.size-morphologyReviewed,mode:"offline-reviewed",publication:"progressive",updatedAt:localCalendar().date},null,2)+"\n");
+  if(complete&&!active)fs.writeFileSync(statePath,JSON.stringify({version:2,seedIds:plan.map(t=>t.id),retiredSlugs:old,activatedAt,mode:"offline-reviewed"},null,2)+"\n");
+  console.log("Progressive live guides: "+published.length+"/"+plan.length+"; "+old.length+" retired slugs; "+(seed.size-morphologyReviewed)+" original-review images pending morphology audit.");
+ }else if(!active){
   fs.mkdirSync(stage,{recursive:true});
   for(const [id,{r,d}] of seed)fs.writeFileSync(path.join(stage,id+".mdx"),compile(r,d,topics.get(id).name,r.reviewedAt));
   for(const name of files(stage,/\.mdx?$/))if(!seed.has(name.replace(/\.mdx?$/,"")))fs.unlinkSync(path.join(stage,name));
@@ -88,7 +133,8 @@ function main(apply){
    fs.writeFileSync(statePath,JSON.stringify({version:2,seedIds:plan.map(t=>t.id),retiredSlugs:old.map(x=>x.replace(/\.mdx?$/,"")),activatedAt:localCalendar().date,mode:"offline-reviewed"},null,2)+"\n");
    console.log("All reviewed articles installed; site build required before commit.");
   }else console.log("Old published articles retained unchanged; both complete seed and morphology-reference review required.");
- }else{
+ }
+ if(active&&complete||policy&&complete){
   const current=files(articles,/^season-.*\.mdx$/);
   let last=current.map(f=>String(matter(fs.readFileSync(path.join(articles,f),"utf8")).data.date)).sort().at(-1);
   for(const {r,d} of weekly.sort((a,b)=>a.r.reviewedAt.localeCompare(b.r.reviewedAt))){

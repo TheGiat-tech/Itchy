@@ -4,12 +4,16 @@ on:
     branches: [main]
     paths:
       - 'content/editorial-reviewed/**'
+      - 'content/editorial-publication-policy.json'
+      - 'scripts/editorial-*.mjs'
       - '.github/workflows/generate-article.yml'
   pull_request:
     paths:
       - 'scripts/editorial-*.mjs'
       - 'scripts/flux-editorial.py'
       - 'content/editorial-authored/**'
+      - 'content/editorial-publication-policy.json'
+      - 'content/articles/**'
       - 'content/editorial-reviewed/**'
       - 'public/images/articles/generated/**'
       - 'content/pests/**'
@@ -39,6 +43,11 @@ jobs:
       - run: python -m py_compile scripts/flux-editorial.py
       - run: node scripts/editorial-offline.mjs --check
       - run: npx tsc --noEmit
+      - name: Simulate and build actual incremental publication before merging
+        if: github.event_name == 'pull_request'
+        run: |
+          node scripts/editorial-offline.mjs --apply
+          npm run build
   publish:
     needs: validate
     if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch

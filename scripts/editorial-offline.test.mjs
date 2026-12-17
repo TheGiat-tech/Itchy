@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import {authoredDrafts} from "./editorial-bot.mjs";
-import {verifyRecord, manuscriptHash, morphologyReviewPassed, seedMorphologyReady} from "./editorial-offline.mjs";
+import {verifyRecord, manuscriptHash, morphologyReviewPassed, seedMorphologyReady, seedPublicationAllowed} from "./editorial-offline.mjs";
 const p="content/editorial-reviewed/guide-house-ants-identify.json";
 const r=JSON.parse(fs.readFileSync(p,"utf8"));
 const d=authoredDrafts().get(r.id);
@@ -21,7 +21,7 @@ test("reject changed article, corrupt image, stock provider, missing visual appr
  assert.throws(()=>verifyRecord({...r,image:{...r.image,path:"/images/../bad.webp"}},d,b));
 });
 
-test("legacy approval is staged but cannot activate without morphology review",()=>{
+test("strict seed completion still rejects legacy approval without morphology evidence",()=>{
  const legacy={...r,visualReview:{...r.visualReview}};delete legacy.visualReview.morphology;
  assert.equal(morphologyReviewPassed(legacy),false);
  assert.equal(seedMorphologyReady([legacy],1),false);
@@ -35,4 +35,17 @@ test("legacy approval is staged but cannot activate without morphology review",(
  assert.throws(()=>verifyRecord({...legacy,kind:"weekly"},d,b));
  const action={...r,visualReview:{...r.visualReview,morphology:{version:1,pass:true,mode:"context-only",imageSha256:r.image.sha256,noVisibleArthropod:true,referenceImages:[],findings:"Synthetic fixture for a prevention scene without animals.",limitations:"No species is depicted in this synthetic test."}}};
  assert.equal(morphologyReviewPassed(action),true);
+});
+
+test("progressive release permits only the exact previously approved legacy image or strict morphology",()=>{
+ const legacy={...r,visualReview:{...r.visualReview}};delete legacy.visualReview.morphology;
+ const allowlist={[legacy.id]:legacy.image.sha256};
+ assert.equal(seedPublicationAllowed(legacy,allowlist),true);
+ assert.equal(seedPublicationAllowed(legacy,{}),false);
+ assert.equal(seedPublicationAllowed({...legacy,id:"guide-new-unreviewed"},allowlist),false);
+ assert.equal(seedPublicationAllowed({...legacy,image:{...legacy.image,sha256:"0".repeat(64)}},allowlist),false);
+ assert.equal(seedPublicationAllowed({...legacy,kind:"weekly"},allowlist),false);
+ assert.equal(seedMorphologyReady([legacy],1),false);
+ const context={...r,visualReview:{...r.visualReview,morphology:{version:1,pass:true,mode:"context-only",imageSha256:r.image.sha256,noVisibleArthropod:true,referenceImages:[],findings:"Synthetic fixture for a prevention scene without animals.",limitations:"No species is depicted in this synthetic test."}}};
+ assert.equal(seedPublicationAllowed(context,{}),true);
 });
