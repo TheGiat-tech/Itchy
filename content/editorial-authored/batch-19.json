@@ -3,8 +3,8 @@
     "id": "guide-earwig-identify",
     "title": "חרק עם מספריים בקצה הגוף: מה עושה הצבתן ליד האמבטיה?",
     "subtitle": "הצבתות הן סימן זיהוי של צבתנים, שאינם נוהגים לחפש את אוזני האדם. רוב המפגשים בבית הם מקריים.",
-    "imageAlt": "צבתן קטן על אריח ליד עציץ בכניסה לחדר רחצה",
-    "imageBrief": "Natural horizontal editorial image of a modest home utility bathroom next to a garden entrance, showing one naturally sized brown earwig walking along a pale ceramic floor tile near a plant pot and damp baseboard. Focus on the paired rear pincers and elongated six-legged body at realistic scale; surrounding fixtures and door threshold establish domestic context. Soft daylight, no oversized insect, no person touching it, no text or chemicals.",
+    "imageAlt": "המחשת צבתן קטן עם צבתות בקצה הבטן ליד עציץ וסף חדר רחצה",
+    "imageBrief": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Small earwig on tile near bathroom doorway and plant pot, two terminal curved pincers and short wing covers; screw gives qualitative scale. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Two slender segmented antennae; Short forewing covers behind pronotum; Elongated dark segmented abdomen; Paired terminal curved forceps; Slender amber thoracic legs. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
     "sources": [
       [
         "אוניברסיטת קליפורניה – צבתנים בבית ובגינה",
@@ -25,8 +25,8 @@
     "id": "guide-earwig-prevent",
     "title": "צבתנים נכנסים מהגינה? צעדים קטנים שעושים הבדל",
     "subtitle": "טיפול ממוקד במחסה, בלחות ובפתחי חדירה יכול לסייע להרחיק צבתנים מהדירה תוך שמירה על הגינה.",
-    "imageAlt": "ערמת עלים לחים ליד סף דלת גינה וצבתן קטן על אבן סמוכה",
-    "imageBrief": "Landscape photorealistic domestic editorial photograph of an Israeli ground-floor patio entrance. A narrow band of damp fallen leaves and a pot beside the outside stone threshold, one small brown earwig with paired pincers visible on the edge of a leaf, clean dry interior flooring beyond. Emphasize the potential shelter and entrance route, with credible natural scale and evening light. No staged insect swarm, no text, no chemical treatment.",
+    "imageAlt": "אישה מפנה עלים ליד עציץ וסף דלת המרפסת",
+    "imageBrief": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Person clearing wet leaves beside a terracotta planter outside sliding door; no discernible arthropod or pesticide. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
     "sources": [
       [
         "אוניברסיטת קליפורניה – צבתנים בבית ובגינה",
@@ -91,8 +91,8 @@
     "id": "guide-mole-cricket-identify",
     "title": "חרק שחופר באדמה כמו חפרפרת: הכירו את ערצב הגינה",
     "subtitle": "ערצבים הם חרקים תת־קרקעיים בעלי רגלי חפירה. בישראל מתועדים כמה מינים, ובהם ערצב מהמין Gryllotalpa tali.",
-    "imageAlt": "ערצב חום בעל רגלי חפירה רחבות על אדמה ליד שתילי ירקות",
-    "imageBrief": "Natural horizontal editorial documentary photograph in an Israeli vegetable garden, showing a realistic small mole cricket of the Gryllotalpa group at the edge of a shallow soil tunnel near young leafy seedlings. Show its broad spade-like forelegs, long brown velvety body, six legs and antennae in anatomical detail while retaining moist soil texture, garden row and nearby plant context. Soft daylight, correct natural scale, no text or pesticide products.",
+    "imageAlt": "המחשת ערצב מהסוג Gryllotalpa עם רגלי חפירה באדמה ליד שתילים",
+    "imageBrief": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Brown mole cricket beside small soil opening and young vegetable plants; broad digging forelegs rather than pincers, large pronotum and two rear cerci. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Broad reinforced shovel-like forelegs with dark teeth; Brown broad rounded pronotum; Elongated segmented abdomen and two rear cerci; Folded veined wings along the back; Brown slightly velvety body in moist soil. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
     "sources": [
       [
         "משרד החקלאות – המלצות לגינה קהילתית וערצבים",
@@ -109,6 +109,10 @@
       [
         "Orthoptera Species File – Gryllotalpa tali",
         "https://orthoptera.speciesfile.org/otus/837565"
+      ],
+      [
+        "University of California Riverside – crickets",
+        "https://entomology.ucr.edu/we-ch-12"
       ]
     ],
     "body": "במהלך שתילה בגינת הירק נתקלתם בחרק חום ומוארך שהרגליים הקדמיות שלו נראות כמו כפות חפירה. הוא מנסה להסתתר מיד בתוך האדמה, ותוך זמן קצר קשה לראות אותו. זהו מראה אופייני לערצב, חרק הנמנה עם סדרת החגבאים וקשור לצרצרים.\n\n## למה רגליו נראות שונות כל כך?\n\nהרגליים הקדמיות של הערצב הן איברי חפירה המותאמים לתנועה בתוך הקרקע. הן רחבות, מחוזקות ובנויות כך שהחרק יכול להזיז אדמה וליצור מחילות. הרגליים האחוריות אינן נראות כמו רגלי הניתור הבולטות של חגב המוכר מהשדות. לגוף גוון חום, והוא יכול להיראות מעט קטיפתי.\n\nבישראל מוכר המין Gryllotalpa tali, שאובחן במחקרי מיון של הערצבים המקומיים. בעבר מינים דומים הוזכרו תחת השם Gryllotalpa gryllotalpa. מחקר זואולוגי מצביע על קיומם של מינים נבדלים, ולכן ביטוי כמו ערצב הגינה אינו ערובה לכך שהצלחנו לזהות את המין מתמונה כללית.\n\n## איפה הוא חי?\n\nערצבים מותאמים לחיים בקרקע. חלקם נמצאים במקום שבו תנאי הקרקע והלחות מאפשרים חפירה ומספקים מקורות מזון מתאימים. בגינות ירק ובשטחים חקלאיים אפשר לפעמים לראות מחילות רדודות או תפיחה קטנה של האדמה. אבל ממצאים דומים עשויים להיגרם גם מפעילות של יצורים אחרים בקרקע.\n\nיש ערצבים שאוכלים חומרים מהצומח ומהחי, ופעילותם או חפירתם עשויות לפגוע בחלקים תת־קרקעיים של צמחים. בגידולים צעירים, נזק לשורש יכול להתבטא בנבילה או בהיחלשות. קיומו של ערצב אחד בגינה עדיין אינו אומר שזו הסיבה לכל שתיל שנבל.\n\n## האם הערצב מסכן את בני הבית?\n\nהערצב אינו נמנה עם החרקים המוצצים דם, ומפגש מקרי איתו ליד דלת החצר אינו בדרך כלל בעיה תברואית. כשהוא מנסה לברוח, עדיף לא לאחוז בו ביד ולא להפריע לו. אפשר להתרחק או להעביר פרט שנכנס למקום לא מתאים באמצעות כלי קטן.\n\nשימו לב שהטיפול בגינת ירק, אם נגרם לה נזק, שונה מהתגובה לחרק בודד שנכנס למרפסת. במינים נדירים או במקומות בעלי ערך טבעי, חשוב במיוחד לא להסיק שהימצאותם מחייבת טיפול.\n\n## כיצד בודקים את החשד לערצב בגינה?\n\nצלמו את הרגליים הקדמיות ואת צורת הגוף, וציינו באיזה סוג קרקע נמצא. אם יש צמחים שנחלשו, צלמו גם את מצבם ואת סימני האדמה סביבם. במקום לפזר תכשיר על כל הערוגה, בדקו אם אפשר לקשור את התצפיות למוקד ממשי של פגיעה. אבחון כזה יכול למנוע הוצאה מיותרת ופגיעה ביצורי קרקע אחרים.\n\nתאריך התצפית והאם בוצעה השקיה לפני כן הם פרטים שימושיים נוספים לתיעוד."
@@ -117,8 +121,8 @@
     "id": "guide-mole-cricket-prevent",
     "title": "שתילים נובלים ומחילות באדמה: איך בודקים חשד לערצב בגינה",
     "subtitle": "במקרה של פגיעה בשתילים חשוב להבדיל בין בעיית שורשים, השקיה ופעילות של ערצב לפני בחירת מענה.",
-    "imageAlt": "ערוגת ירקות עם שתיל נבול, מחילה קטנה וערצב חום על פני הקרקע",
-    "imageBrief": "Horizontal realistic editorial photograph of a home vegetable plot in Israel, showing one slightly wilted young seedling among healthier plants, a small visible soil disturbance nearby and a naturally sized brown Gryllotalpa mole cricket on the surface. Compose the entire planting row and root-zone context with gentle early morning daylight. The image should illustrate a suspicion requiring inspection, not exaggerated destruction or certain diagnosis. No pesticides, tools in action, text or labels.",
+    "imageAlt": "אדם בודק את הקרקע ליד שתיל נבול בערוגה מושקית",
+    "imageBrief": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Gardener examines damp soil near wilted seedling and healthy vegetables, flashlight and drip line visible; no discernible arthropod. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
     "sources": [
       [
         "משרד החקלאות – המלצות לגינה קהילתית וערצבים",
@@ -135,9 +139,13 @@
       [
         "Orthoptera Species File – Gryllotalpa tali",
         "https://orthoptera.speciesfile.org/otus/837565"
+      ],
+      [
+        "University of California Riverside – crickets",
+        "https://entomology.ucr.edu/we-ch-12"
       ]
     ],
-    "body": "כאשר שתיל ירק שהיה ירוק אתמול נראה היום שמוט, אפשר לחשוד בבעיה בקרקע. לפעמים נראים בסביבה סימני תנועה של האדמה או מחילות קטנות, ויש מי שחושד מיד בערצב. אבל לפני שמטפלים במזיק, חשוב לוודא שהתופעות אכן קשורות לפעילות שלו ולא לבעיה אחרת בגינה.\n\n## בודקים איך נראה הנזק\n\nהשוו בין שתילים באותה ערוגה. האם כל הצד המזרחי נחלש, או רק כמה שתילים קרובים זה לזה? בדקו אם הקרקע יבשה מאוד, רוויה במים או שונה במרקמה באותה פינה. מצבים שונים של השקיה, פגיעה בשורשים ומחלות צמחים עלולים להוביל לתמונה דומה של נבילה.\n\nאם כבר נעקרה שתילה שנפגעה ולא ניתן להצילה, אפשר לבקש מאיש מקצוע לבדוק את מצב השורשים שלה. אין צורך לעקור צמחים בריאים כדי לחפש מחילות מתחתיהם. תצפית על פני הקרקע יכולה לספק רמזים בלי לפגוע בערוגה כולה.\n\n## מתעדים את מחילות הקרקע\n\nערצבים חיים בחלק גדול מזמנם מתחת לפני הקרקע. לפעמים אפשר לראות רכס נמוך של אדמה שהתרוממה או פתח קטן. התיעוד הזה אינו מספיק לקביעת זהות המזיק, מכיוון שגם בעלי חיים וחרקים אחרים משנים את פני הקרקע, וכך גם תהליכי רטיבות וייבוש טבעיים.\n\nאם הבחנתם בערצב בזמן עבודת הגינון, צלמו אותו במקום שבו נמצא. המראה של הרגליים הקדמיות הוא רמז מועיל לזיהוי הקבוצה, וההקשר של הקרקע מאפשר למומחה להתייחס לתנאים המקומיים.\n\n## מה אפשר לשנות בלי להזיק לצמחים?\n\nכאשר מתגלה עודף מים שלא נחוץ לגידול, למשל בשל תקלה במערכת השקיה, כדאי לתקן אותו. אין לייבש ערוגה שלמה בניסיון להרחיק כל חרק שחי בקרקע. השקו בהתאם לצרכים של סוג הצמח ולמצב הקרקע, ולא מתוך מחשבה שאדמה לחה היא תמיד בעיה.\n\nהרחיקו פסולת צמחית שנערמה במקום לא מתוכנן, אבל אין צורך להסיר באקראי קומפוסט תקין או כיסוי קרקע שמשמש לניהול גינה בריאה. גם אם ערצב נמצא במקום, צריך לקבוע אם הוא גורם לנזק משמעותי.\n\n## מתי כדאי להתייעץ?\n\nאם שתילות נוספות נובלות או שהנזק ממשיך להתפשט, כדאי לקבל הערכה מאיש מקצוע בתחום הגנת הצומח. בגינת מאכל יש חשיבות מיוחדת לבחירת אמצעים שמתאימים לגידול ולשימוש המותר, ואין לפזר פיתיונות או חומרים מאולתרים.\n\nבישראל קיימים מיני ערצבים נבדלים, ולפחות אחד מהם תואר כבעל תפוצה רגישה באזור ים המלח. לכן גם טיפול בשטח פתוח אינו צריך להתבסס על זיהוי שטחי. המטרה היא לשמור על הצמחים בגינה שבה נמצא נזק ממשי, ולא לסלק כל ערצב בכל סביבת טבע."
+    "body": "כאשר שתיל ירק שהיה ירוק אתמול נראה היום שמוט, אפשר לחשוד בבעיה בקרקע. לפעמים נראים בסביבה סימני תנועה של האדמה או מחילות קטנות, ויש מי שחושד מיד בערצב. אבל לפני שמטפלים במזיק, חשוב לוודא שהתופעות אכן קשורות לפעילות שלו ולא לבעיה אחרת בגינה.\n\n## בודקים איך נראה הנזק\n\nהשוו בין שתילים באותה ערוגה. האם כל הצד המזרחי נחלש, או רק כמה שתילים קרובים זה לזה? בדקו אם הקרקע יבשה מאוד, רוויה במים או שונה במרקמה באותה פינה. מצבים שונים של השקיה, פגיעה בשורשים ומחלות צמחים עלולים להוביל לתמונה דומה של נבילה.\n\nאם כבר נעקרה שתיל שנפגע ולא ניתן להצילה, אפשר לבקש מאיש מקצוע לבדוק את מצב השורשים שלה. אין צורך לעקור צמחים בריאים כדי לחפש מחילות מתחתיהם. תצפית על פני הקרקע יכולה לספק רמזים בלי לפגוע בערוגה כולה.\n\n## מתעדים את מחילות הקרקע\n\nערצבים חיים בחלק גדול מזמנם מתחת לפני הקרקע. לפעמים אפשר לראות רכס נמוך של אדמה שהתרוממה או פתח קטן. התיעוד הזה אינו מספיק לקביעת זהות המזיק, מכיוון שגם בעלי חיים וחרקים אחרים משנים את פני הקרקע, וכך גם תהליכי רטיבות וייבוש טבעיים.\n\nאם הבחנתם בערצב בזמן עבודת הגינון, צלמו אותו במקום שבו נמצא. המראה של הרגליים הקדמיות הוא רמז מועיל לזיהוי הקבוצה, וההקשר של הקרקע מאפשר למומחה להתייחס לתנאים המקומיים.\n\n## מה אפשר לשנות בלי להזיק לצמחים?\n\nכאשר מתגלה עודף מים שלא נחוץ לגידול, למשל בשל תקלה במערכת השקיה, כדאי לתקן אותו. אין לייבש ערוגה שלמה בניסיון להרחיק כל חרק שחי בקרקע. השקו בהתאם לצרכים של סוג הצמח ולמצב הקרקע, ולא מתוך מחשבה שאדמה לחה היא תמיד בעיה.\n\nהרחיקו פסולת צמחית שנערמה במקום לא מתוכנן, אבל אין צורך להסיר באקראי קומפוסט תקין או כיסוי קרקע שמשמש לניהול גינה בריאה. גם אם ערצב נמצא במקום, צריך לקבוע אם הוא גורם לנזק משמעותי.\n\n## מתי כדאי להתייעץ?\n\nאם שתילים נוספים נובלים או שהנזק ממשיך להתפשט, כדאי לקבל הערכה מאיש מקצוע בתחום הגנת הצומח. בגינת מאכל יש חשיבות מיוחדת לבחירת אמצעים שמתאימים לגידול ולשימוש המותר, ואין לפזר פיתיונות או חומרים מאולתרים.\n\nבישראל קיימים מיני ערצבים נבדלים, ולפחות אחד מהם תואר כבעל תפוצה רגישה באזור ים המלח. לכן גם טיפול בשטח פתוח אינו צריך להתבסס על זיהוי שטחי. המטרה היא לשמור על הצמחים בגינה שבה נמצא נזק ממשי, ולא לסלק כל ערצב בכל סביבת טבע."
   },
   {
     "id": "guide-stable-fly-identify",

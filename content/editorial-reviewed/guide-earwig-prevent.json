@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-earwig-prevent",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו המחסה הלח, השפעת תנאי תאורה ופתחים, והחשיבות של אבחון נזק לצמחים לפני טיפול.",
+    "sources": [
+      [
+        "UC IPM – earwigs",
+        "https://ipm.ucanr.edu/home-and-landscape/earwigs/"
+      ],
+      [
+        "UC IPM – European earwig",
+        "https://ipm.ucanr.edu/agriculture/cucurbits/european-earwig/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Person clearing wet leaves beside a terracotta planter outside sliding door; no discernible arthropod or pesticide.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Person clearing wet leaves beside a terracotta planter outside sliding door; no discernible arthropod or pesticide.",
+      "limitations": "Context-only preventive illustration; no animal visible, no species or anatomical identification claimed.",
+      "imageSha256": "b24954c9f2442d1e4f5c24dc09c2c3ef9ebcaa72f4516d4ea6caa247a003e2b6",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Person clearing wet leaves beside a terracotta planter outside sliding door; no discernible arthropod or pesticide. Show practical inspection or environmental prevention without any discernible arthropod or pesticide. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "b24954c9f2442d1e4f5c24dc09c2c3ef9ebcaa72f4516d4ea6caa247a003e2b6",
+    "path": "/images/articles/generated/guide-earwig-prevent-b24954c9f244.webp"
+  },
+  "draftSha256": "7f987ec778f8ed0c345361c57bdb222de189727b6db30c09731d5d9654d60f81"
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-earwig-identify",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "אומתו הצבתות בקצה הבטן, הבדלים בין הזוויגים, מחסה לח והתפקיד הכפול בגינה כמועיל או מזיק לצומח.",
+    "sources": [
+      [
+        "UC IPM – earwigs",
+        "https://ipm.ucanr.edu/home-and-landscape/earwigs/"
+      ],
+      [
+        "UC IPM – European earwig",
+        "https://ipm.ucanr.edu/agriculture/cucurbits/european-earwig/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small earwig on tile near bathroom doorway and plant pot, two terminal curved pincers and short wing covers; screw gives qualitative scale.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Earwig_(Forficula_auricularia)_female.jpg",
+        "https://commons.wikimedia.org/wiki/File:Earwig_(Forficula_auricularia)_male.jpg"
+      ],
+      "findings": "Small earwig on tile near bathroom doorway and plant pot, two terminal curved pincers and short wing covers; screw gives qualitative scale.",
+      "limitations": "Far-side legs occluded and fine forceps characters not measurable; group-level identification rather than a verified Israeli species.",
+      "imageSha256": "efb21dad0cbfeab6898f869e600f5f38945cfadf758212a2a1b2e27e8cb8dd7e",
+      "taxon": "Dermaptera / Forficula-like adult",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+        "https://ipm.ucanr.edu/agriculture/cucurbits/european-earwig/"
+      ],
+      "observedFeatures": [
+        "Two slender segmented antennae",
+        "Short forewing covers behind pronotum",
+        "Elongated dark segmented abdomen",
+        "Paired terminal curved forceps",
+        "Slender amber thoracic legs"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Small earwig on tile near bathroom doorway and plant pot, two terminal curved pincers and short wing covers; screw gives qualitative scale. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Two slender segmented antennae; Short forewing covers behind pronotum; Elongated dark segmented abdomen; Paired terminal curved forceps; Slender amber thoracic legs. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "efb21dad0cbfeab6898f869e600f5f38945cfadf758212a2a1b2e27e8cb8dd7e",
+    "path": "/images/articles/generated/guide-earwig-identify-efb21dad0cbf.webp"
+  },
+  "draftSha256": "542a4b7ca2e435f0c4ac4693de058755b4869ce461eb2d22f693a606ffccfa9e"
+}

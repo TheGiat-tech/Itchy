@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-armadillidium-vulgare-pill-bug-identify",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו ההשתייכות לסרטנים יבשתיים, שבעה זוגות רגלי הליכה בבוגרים וההבחנה מטחביות שאינן מתכדרות לגמרי.",
+    "sources": [
+      [
+        "UC IPM – pillbugs and sowbugs",
+        "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/"
+      ],
+      [
+        "University of Maryland – pillbugs",
+        "https://extension.umd.edu/resource/pillbugs-and-sowbugs"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Two small terrestrial isopod forms near terracotta pot: walking and rolled; slate-gray overlapping plates and short antennae resemble inspected references.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:ArmadillidiumVulgare.jpg",
+        "https://commons.wikimedia.org/wiki/File:ArmadillidiumVulgare2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Armadillidium_vulgare_209826912.jpg"
+      ],
+      "findings": "Two small terrestrial isopod forms near terracotta pot: walking and rolled; slate-gray overlapping plates and short antennae resemble inspected references.",
+      "limitations": "Walking legs overlap and seven pairs are not separately countable; image shows typical isopod form, not diagnostic specimen evidence.",
+      "imageSha256": "05ce927113808fba98a729dfec0ee5b4579e9a4125a407039e01423c8f17ef69",
+      "taxon": "Armadillidium vulgare (illustrative)",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+        "https://extension.umd.edu/resource/pillbugs-and-sowbugs"
+      ],
+      "observedFeatures": [
+        "Rounded dark gray articulated dorsal armor",
+        "Short segmented front antennae",
+        "Numerous short ventral walking legs",
+        "Small pale mottling on dark plates",
+        "Complete defensive ball with curved interlocking plates"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Reconstructed generation brief after interrupted session; original prompt is unavailable verbatim. Original photorealistic horizontal editorial illustration for this specific Hebrew pest guide, generated using ChatGPT ImageGen. Two small terrestrial isopod forms near terracotta pot: walking and rolled; slate-gray overlapping plates and short antennae resemble inspected references. Use the attached real specimen photographs as anatomical references, not as visual material to copy. Distinguishing traits: Rounded dark gray articulated dorsal armor; Short segmented front antennae; Numerous short ventral walking legs; Small pale mottling on dark plates; Complete defensive ball with curved interlocking plates. Preserve natural proportions and realistic scale. Mediterranean Israeli home or garden setting, realistic materials and lighting, sharp enough to inspect relevant features; no lettering, watermark, collage, invented anatomical structures, or exaggerated pest scale.",
+    "promptProvenance": "reconstructed after interrupted session, not verbatim",
+    "sha256": "05ce927113808fba98a729dfec0ee5b4579e9a4125a407039e01423c8f17ef69",
+    "path": "/images/articles/generated/guide-armadillidium-vulgare-pill-bug-identify-05ce92711380.webp"
+  },
+  "draftSha256": "79ade4016d50921c2364c8a670d6ae89d17a5649ab75c19c0a77a2b98d03f77e"
+}
