@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-bed-bug-identify",
+  "draftSha256": "84c1d7fcfd6a89969e9e7785409a6dd779d7db88686154630d1f9a1d033e8dd0",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms lack of known disease transmission and possible sleep and skin effects; EPA confirms bites alone are unreliable, and mattress seams and dark spotting are useful inspection targets. Cuticula provides Israeli historical and biological background. No diagnosis by bites or encouragement of pesticide use on the body.",
+    "sources": [
+      [
+        "CDC – מידע על פשפשי מיטה",
+        "https://www.cdc.gov/bed-bugs/about/"
+      ],
+      [
+        "EPA – זיהוי פשפש המיטה",
+        "https://www.epa.gov/bedbugs/how-find-bed-bugs"
+      ],
+      [
+        "קוטיקולה – פשפש המיטה בישראל בעבר ובהווה",
+        "https://www.cuticula.co.il/%D7%A4%D7%A9%D7%A4%D7%A9-%D7%94%D7%9E%D7%99%D7%98%D7%94-cimex-lectularius-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%A2%D7%91%D7%A8-%D7%95%D7%91%D7%94%D7%95%D7%95%D7%94/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows a bedroom mattress seam gently uncovered and checked with a flashlight, with tiny plausible reddish-brown specks near the seam. No skin lesions, chemicals or watermarks; the illustration cannot establish infestation.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Horizontal editorial photograph of a normal Israeli bedroom with light bedding, the mattress corner and upholstered headboard visible. An adult holds a small flashlight directed toward the mattress seam, which contains a few discreet dark specks and a single plausible tiny flat reddish-brown bed bug. The image should demonstrate environmental inspection, not diagnose stains or show an exaggerated infestation. Realistic five-millimeter insect scale, calm natural morning light, no skin close-up, no text, no chemical containers. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "4eb8d907e8c59db28508dfb9d4dc191cf3f2241196d8dcb599b51dd8091a5929",
+    "path": "/images/articles/generated/guide-bed-bug-identify-4eb8d907e8c5.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-german-cockroach-identify",
+  "draftSha256": "ca0bb570c942dcbe1c6c1c044a7fe68bf4fc54da8e526b61b88259d526b0bfbe",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms approximately 12.7 mm light brown adult, two pronotal stripes, warm humid food preparation sites and indoor allergens. Insectour confirms the female carries the ootheca until near hatching. No diagnosis from a single sighting or unsafe appliance access.",
+    "sources": [
+      [
+        "UC IPM – תיקנים בבית",
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      [
+        "Insectour – אסטרטגיות הטלה והדגרת ביצים בתיקנים",
+        "https://www.insectour.com/%D7%AA%D7%99%D7%A7%D7%A0%D7%99%D7%9D-%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%95%D7%AA-%D7%94%D7%98%D7%9C%D7%94-%D7%95%D7%94%D7%93%D7%92%D7%A8%D7%AA-%D7%91%D7%99%D7%A6%D7%99%D7%9D"
+      ],
+      [
+        "המשרד להגנת הסביבה – תכשירים מורשים בישראל",
+        "https://data.gov.il/he/datasets/ministry_of_the_environment/domestic_pesticides"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "First generation rejected for incorrect dark marks. Replacement directly inspected: small tan cockroach with short paired pronotal markings and pale wings next to a coffee machine, with kitchen context. Plausible illustrative proportions; not diagnostic photography.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "An original 16:9 photojournalistic environmental image at a typical Israeli kitchen counter, showing an espresso machine and tile backsplash. One SMALL, light golden-tan German cockroach (Blattella germanica) adult on the counter near the narrow appliance gap, with body length approximately 12 mm. Accurate morphology: small oval flattened body with six spiny legs, two fine long antennae, and two SEPARATE short dark parallel longitudinal stripes restricted to the pronotum immediately behind the head, divided by a pale midline. Wings covering abdomen are uniformly pale brown-tan, NO long black stripes on wings, NO dark black shield or bright colored rings. Keep insect a quiet small component of the kitchen scene. Natural daylight, no letters, overlays, spray or branding.",
+    "sha256": "d0d4a0b1a43fd1e610106d3c3962579df6db5f3cd858624596a1b0f54b3188b6",
+    "path": "/images/articles/generated/guide-german-cockroach-identify-d0d4a0b1a43f.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-house-mouse-prevent",
+  "draftSha256": "0706a71d65b68aacdbefe9d07edfcf3a94495b7c8135b0550150a34050af8fad",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms small entry openings, inspection of door and utility gaps, protected food and garbage storage. UC IPM confirms exclusion and sanitation. Israeli ministry explicitly recommends box traps rather than glue traps for rodents. Preserves ventilation and avoids unrestricted poison or risky wildlife handling.",
+    "sources": [
+      [
+        "UC IPM – עכבר הבית",
+        "https://ipm.ucanr.edu/home-and-landscape/house-mouse/"
+      ],
+      [
+        "CDC – ניקוי בטוח לאחר פעילות מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+      ],
+      [
+        "המשרד להגנת הסביבה – חלופות למלכודות דבק",
+        "https://www.gov.il/he/pages/glue_traps_for_mice"
+      ],
+      [
+        "CDC – איטום פתחים נגד מכרסמים",
+        "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Direct inspection shows a person looking at the bottom-door gap in a storage room with lidded storage boxes and rainy window. Realistic scale and practical preventive context, no traps or chemicals, no text.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Landscape editorial photograph of an ordinary Israeli apartment storage room on a rainy afternoon, viewed from the doorway. An adult crouches to examine the gap under the door without touching wildlife. Shelves hold closed sturdy storage boxes, with rain visible beyond a nearby window. Focus on practical prevention and realistic architecture, not a rodent portrait. Natural lighting, clean but lived-in setting, no chemicals, no lettering, no oversized holes. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
+    "sha256": "fb6c80b763bd98e10c9cc062473f080ee3536824d7820184d31ae5302124f1ae",
+    "path": "/images/articles/generated/guide-house-mouse-prevent-fb6c80b763bd.webp"
+  }
+}
