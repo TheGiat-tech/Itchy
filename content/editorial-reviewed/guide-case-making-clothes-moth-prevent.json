@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-case-making-clothes-moth-prevent",
+  "draftSha256": "39bd87e894f0addee9ea1bb541cffb3549b7306ddb00cbe8e87e952c8f243da7",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula, Rutgers and Maryland Extension corroborate cleaning affected fabrics by label, inspecting textiles, vacuuming and sealed storage only after garments are dry and free of infestation. Cautions against casual mothball use.",
+    "sources": [
+      [
+        "קוטיקולה – עש הבגדים",
+        "https://www.cuticula.co.il/הורסי-הבגדים-איך-נפטרים-מעש-הבגדים/"
+      ],
+      [
+        "אוניברסיטת ראטגרס – עש הבגדים, לרבות המין נושא הנרתיק",
+        "https://extension.rutgers.edu/fs1182"
+      ],
+      [
+        "אוניברסיטת מרילנד – זיהוי ומניעת עש בגדים",
+        "https://www.extension.umd.edu/resource/clothes-moths"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Family folding wool garment into a clear storage bin with gasketed lid ready for closure. Natural domestic wardrobe context, no chemical products and no visible moths or arthropods.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Family folding wool garment into a clear storage bin with gasketed lid ready for closure. Natural domestic wardrobe context, no chemical products and no visible moths or arthropods.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "d8ede27a3d8ad0f6330b465b405756d9a32e94997ee5055f99192df5dbf7d1cd"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. One single original horizontal 16:9 editorial photograph-style illustration for a public Israeli pest education article. Landscape documentary-style editorial photograph of an ordinary Israeli family packing winter wool scarves and sweaters into a clean sealed transparent storage bin, lid resting beside it, neatly vacuumed wardrobe floor visible. Hands folding one garment, daylight, authentic fabric textures. No mothballs, no chemical containers, no fake insects, no logos or text. Emphasis on practical seasonal storage rather than a studio product display. Absolutely no visible insects, arthropods or branded packaging. A person's natural hands fold washed, dry wool clothing into a clean airtight storage container before closing the lid. No text, no watermark, no collage, no panel, no inset, no multiple images.",
+    "sha256": "d8ede27a3d8ad0f6330b465b405756d9a32e94997ee5055f99192df5dbf7d1cd",
+    "path": "/images/articles/generated/guide-case-making-clothes-moth-prevent-d8ede27a3d8a.webp"
+  }
+}

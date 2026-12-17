@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-latrodectus-black-widow-identify",
+  "draftSha256": "a8abc572f40caf0cd0c117c3a4e42b8de8d323e3a24dce86db52aff1fde48a29",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour species-specific account confirms Mediterranean black widow coloration variation, alternative lookalikes and irregular near-ground webs. Ministry of Health confirms urgent medical evaluation and first aid for suspected venomous spider bites.",
+    "sources": [
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות ונשיכות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "Insectour – אלמנה שחורה",
+        "https://www.insectour.com/עכבישים-אלמנה-שחורה"
+      ],
+      [
+        "Insectour – עכבישים מסוכנים לאדם בישראל",
+        "https://www.insectour.com/עכבישים-מסוכנים-לאדם-בישראל"
+      ],
+      [
+        "Insectour – החיים מתחת לאבן",
+        "https://www.insectour.com/החיים-מתחת-לאבן-חלק-ב"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Two preceding versions rejected for only seven discernible walking legs. Third version examined at native resolution before and after center crop: four fully distinguishable dark jointed legs on each side of compact cephalothorax; separate globular glossy black abdomen with discrete red-orange dorsal marks and subtle pale borders, comparable to the downloaded named L. tredecimguttatus female reference photo. Web is irregular and low between stones; body is a small fraction of a nearby olive leaf.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Latrodectus tredecimguttatus (female-like morphology)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Latrodectus_tredecimguttatus_female.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.insectour.com/עכבישים-אלמנה-שחורה",
+        "https://www.insectour.com/עכבישים-מסוכנים-לאדם-בישראל"
+      ],
+      "observedFeatures": [
+        "Exactly four dark jointed walking legs on each side",
+        "All eight walking legs attach to the compact cephalothorax, not abdomen",
+        "Glossy dark globular abdomen distinct from prosoma",
+        "Multiple discrete orange-red dorsal abdominal markings with pale edges",
+        "Two small separate anterior palps; fine mouthpart anatomy not diagnostic",
+        "Irregular ground-level silk web between stones; nearby leaf scale"
+      ],
+      "findings": "Two preceding versions rejected for only seven discernible walking legs. Third version examined at native resolution before and after center crop: four fully distinguishable dark jointed legs on each side of compact cephalothorax; separate globular glossy black abdomen with discrete red-orange dorsal marks and subtle pale borders, comparable to the downloaded named L. tredecimguttatus female reference photo. Web is irregular and low between stones; body is a small fraction of a nearby olive leaf.",
+      "limitations": "Spot count and shape vary with individuals and age; exact fine palp and mouthpart anatomy cannot be confirmed from AI pixels. Illustration not diagnostic; scale estimated relative to leaf.",
+      "imageSha256": "1ceb28373c451cf8283d26ad17d058ca30c34064ec8e0109a6f493499911197c"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "ONE original wide horizontal documentary photograph-style image of a female Mediterranean black widow Latrodectus tredecimguttatus in a dry Israeli garden. A directly overhead dorsal view of a tiny spider in a nearly transparent irregular cobweb on the ground between two limestone pieces. Its head is facing UP in the image and its rounded abdomen is DOWN. The spider is small with enough detail to count appendages. At the midline between head and abdomen, eight AND ONLY eight legs are independently visible; on LEFT side from front to rear exactly four distinct black legs extend in a fan towards clock positions 11, 10, 9, 7 o'clock. On RIGHT side exactly four separate legs extend towards 1, 2, 3, 5 o'clock. Symmetric fan, all legs attached to the small cephalothorax, all legs extend to visibly separated tips outside the body silhouette, no missing hidden leg, no crossing. Short pair of pedipalps immediately next to mouth separate from walking legs. Glossy rounded black abdomen with red-orange spots, some faint pale borders, like true Mediterranean species. Body approx 11 mm, much smaller than nearby 40 mm dry olive leaf; realistic and recognizable dry stone garden context, not a massive spider. No text, no overlay, no panels, no watermark. Natural light, detailed but not stylized.",
+    "sha256": "1ceb28373c451cf8283d26ad17d058ca30c34064ec8e0109a6f493499911197c",
+    "path": "/images/articles/generated/guide-latrodectus-black-widow-identify-1ceb28373c45.webp"
+  }
+}

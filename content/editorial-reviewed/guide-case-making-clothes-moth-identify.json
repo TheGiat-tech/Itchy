@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-case-making-clothes-moth-identify",
+  "draftSha256": "1492a2e931b5b98f5bfb7c31312b81789afb8643b0a5e05985c16a292750a82d",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula, Rutgers and Maryland Extension confirm fabric-feeding larvae, portable fibre case, adult moth does not cause fabric injury and need to distinguish food moths and other damage.",
+    "sources": [
+      [
+        "קוטיקולה – עש הבגדים",
+        "https://www.cuticula.co.il/הורסי-הבגדים-איך-נפטרים-מעש-הבגדים/"
+      ],
+      [
+        "אוניברסיטת ראטגרס – עש הבגדים, לרבות המין נושא הנרתיק",
+        "https://extension.rutgers.edu/fs1182"
+      ],
+      [
+        "אוניברסיטת מרילנד – זיהוי ומניעת עש בגדים",
+        "https://www.extension.umd.edu/resource/clothes-moths"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "First oversized hollow-looking case rejected. Replacement inspected against the named Tinea pellionella larval-case reference: compact tapered grey-brown rough fibre case roughly three quarters the nearby garment button diameter, next to small knit damage. No visible larva or invented limbs. Context is folded wool sweater in wardrobe.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "contextReferenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Tinea_pellionella,_larwe,_Pretoria,_a.jpg"
+      ],
+      "findings": "First oversized hollow-looking case rejected. Replacement inspected against the named Tinea pellionella larval-case reference: compact tapered grey-brown rough fibre case roughly three quarters the nearby garment button diameter, next to small knit damage. No visible larva or invented limbs. Context is folded wool sweater in wardrobe.",
+      "limitations": "Fibre case illustration only, does not prove a live larva or exact species; scale inferred from domestic button.",
+      "imageSha256": "30530449cea17367768167376c8aff6fd2a21a453ae9b512317bf9131aff3245"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "One original 16:9 realistic editorial photograph of an ordinary Israeli wardrobe shelf with folded charcoal-gray wool sweater, a small slightly irregular feeding hole close to its seam, one small portable case of case-making clothes moth Tinea pellionella, naturally situated by the damage. Composition is a close but contextual image with shelf and folded textiles visible. Scale anchored by an ordinary 12 mm shirt button resting on the same plane on the folded sweater: the moth case is 6–8 mm long, approximately half the button diameter, 1.5–2 mm thick. Make case an inconspicuous gray-brown cigar-shaped slightly flattened tapering tube of fine textile fibres and silk, rough irregular flecks and fragments matching fabric, dark tiny slit-like opening at either end rather than large round gaping holes, like a real portable larval case. No visible larva, no adult insect, no woven miniature tube, no giant husk. The button is a natural garment button, not an overlay or scale bar. Natural daylight and textile texture, no lettering, no watermark, no inset, no collage.",
+    "sha256": "30530449cea17367768167376c8aff6fd2a21a453ae9b512317bf9131aff3245",
+    "path": "/images/articles/generated/guide-case-making-clothes-moth-identify-30530449cea1.webp"
+  }
+}

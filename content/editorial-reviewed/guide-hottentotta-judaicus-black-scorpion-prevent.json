@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-hottentotta-judaicus-black-scorpion-prevent",
+  "draftSha256": "ddf74ed2f42d2d4030931e5ac57fef95eb6a9328a9a6f36c775bf838f10d2f1e",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Current Ministry first aid, KKL, verified ITIS taxonomic record and Texas A&M extension scorpion IPM confirm prompt 101, reduced clutter/harborage, door sweeps and exclusion. No unverified pesticide or handling advice.",
+    "sources": [
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות ונשיכות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "קק״ל – היכרות עם עקרבי ישראל והתגוננות",
+        "https://www.kkl.org.il/education/field_active/take_action/bites-and-stings/"
+      ],
+      [
+        "מדע גדול בקטנה – הכירו את עקרבי ישראל",
+        "https://www.lbscience.org/blog/2018/09/14/הכירו-את-עקרבי-ישראל/"
+      ],
+      [
+        "ITIS – שחרן יהודה",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1208417"
+      ],
+      [
+        "Texas A&M – מניעה סביבתית של עקרבים",
+        "https://schoolipm.tamu.edu/forms/pest-management-plans/ipm-action-plan-for-bark-scorpions/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Brightly lit garden shed, unobstructed aisle, storage off ground, boots and flashlight on bench. No scorpion or other visible arthropod, no unsafe procedure.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Brightly lit garden shed, unobstructed aisle, storage off ground, boots and flashlight on bench. No scorpion or other visible arthropod, no unsafe procedure.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "24abfdc63086b4f6511675a9bc193f1a62430fd8e3ad5038840fb86a874ba2de"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. One single original horizontal 16:9 editorial photograph-style illustration for a public Israeli pest education article. Wide practical editorial photograph of a small Israeli residential garden shed with tools and outdoor equipment organized on accessible shelves, a clear walking aisle and a closed doorway threshold. A flashlight and sturdy work shoes are visible near the entrance. The composition emphasizes maintenance and reducing accidental encounters, not catching a scorpion. No insecticide, no person reaching into dark gaps, no text or branding, natural daylight and credible household proportions. Absolutely no visible animal or arthropod. No person reaching into dark spaces. Clear path, shelving and safe threshold. No text, no watermark, no collage, no panel, no inset, no multiple images.",
+    "sha256": "24abfdc63086b4f6511675a9bc193f1a62430fd8e3ad5038840fb86a874ba2de",
+    "path": "/images/articles/generated/guide-hottentotta-judaicus-black-scorpion-prevent-24abfdc63086.webp"
+  }
+}

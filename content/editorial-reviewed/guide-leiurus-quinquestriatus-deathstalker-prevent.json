@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-leiurus-quinquestriatus-deathstalker-prevent",
+  "draftSha256": "4b827ed309812b343c53203f26bb05effbfe3472a32b0e55ca1977034710422a",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Current Ministry guidance and KKL source confirm high closed shoes, good lighting, checking belongings, avoiding handling and urgent 101 call for any scorpion sting. Taxonomic review confirms separate local species. Prioritize current Ministry first-aid advice.",
+    "sources": [
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות ונשיכות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "קק״ל – היכרות עם עקרבי ישראל והתגוננות",
+        "https://www.kkl.org.il/education/field_active/take_action/bites-and-stings/"
+      ],
+      [
+        "מכון דוידסון – העקצן הצהוב והעיתונות הצהובה",
+        "https://davidson.org.il/read-experience/sciencepanorama/העקצן-הצהוב-והעיתונות-הצהובה/"
+      ],
+      [
+        "סקירת הסוג Leiurus, מחקר טקסונומי",
+        "https://mds.marshall.edu/euscorpius/vol2014/iss191/1/"
+      ],
+      [
+        "ITIS – השם המדעי המעודכן",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1209624"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Open tent entrance with closed shoes on floor inside, headlamp and closed backpack in clear prepared campsite. No visible animal, no unsafe handling; appropriate contextual prevention illustration.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Open tent entrance with closed shoes on floor inside, headlamp and closed backpack in clear prepared campsite. No visible animal, no unsafe handling; appropriate contextual prevention illustration.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "6fdc44b827ececea76f08ca159293785274ed2628ebe5fc1fb9e72f12e787914"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. One single original horizontal 16:9 editorial photograph-style illustration for a public Israeli pest education article. Wide horizontal outdoor lifestyle editorial photograph at an Israeli desert camping site shortly before sunset. A tent stands on a designated clear area, with sturdy closed hiking shoes placed safely inside its entrance, a headlamp and a closed backpack nearby. The landscape includes dry rocky ground, but no person is lifting stones or touching wildlife. Emphasize sensible camping preparation, natural warm light, realistic equipment, no giant scorpion, no brands or lettering. Absolutely no visible animal or arthropod. Shoes and flashlight in open tent entrance, not a dangerous encounter. No text, no watermark, no collage, no panel, no inset, no multiple images.",
+    "sha256": "6fdc44b827ececea76f08ca159293785274ed2628ebe5fc1fb9e72f12e787914",
+    "path": "/images/articles/generated/guide-leiurus-quinquestriatus-deathstalker-prevent-6fdc44b827ec.webp"
+  }
+}
