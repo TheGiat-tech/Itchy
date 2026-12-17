@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-psocids-prevent",
+  "draftSha256": "6a2718fd6ba2761cb30085abf53edd37e4ab0d92d6bcac7a685d89bbc7d649a4",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Cuticula and University of Minnesota Extension confirm booklice and moisture management, keeping books off floors, decreasing humidity toward 45–50%, removing infested food and avoiding reliance on pesticides.",
+    "sources": [
+      [
+        "קוטיקולה – הפסוקאים אינם כיני ספרים",
+        "https://www.cuticula.co.il/הפסוקאים-אינם-כיני-ספרים/"
+      ],
+      [
+        "אוניברסיטת מינסוטה – פסוקאים במבנים",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/booklice-barklice"
+      ],
+      [
+        "קוטיקולה – חרקים המתפתחים וחיים בבתים",
+        "https://www.cuticula.co.il/פרוקי-רגליים-מטרידים-חרקים-המתפתחים-ו/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Ventilated storage area with raised books in containers, wardrobe spaced from adjacent wall, humidity monitor and dehumidifier. No insects visible or false scale. Display intentionally blank.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Ventilated storage area with raised books in containers, wardrobe spaced from adjacent wall, humidity monitor and dehumidifier. No insects visible or false scale. Display intentionally blank.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "eceed47b3ff019944b0643ac9dab3c398245c5ba43186f4bd6233024b518efb0"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. One single original horizontal 16:9 editorial photograph-style illustration for a public Israeli pest education article. Natural daylight horizontal editorial photo of an Israeli apartment storage corner being reorganized: a small digital humidity monitor (display not legible), books in open containers placed on raised shelving, a wardrobe moved slightly from an exterior wall with faint condensation evidence. Scene communicates moisture management; no implausibly giant insects, no text overlays, no pesticide or unsafe electrical setup. Calm, ordinary lived-in room. Absolutely no visible insects, arthropods, brands or readable digits. Practical storage and ventilation. No text, no watermark, no collage, no panel, no inset, no multiple images.",
+    "sha256": "eceed47b3ff019944b0643ac9dab3c398245c5ba43186f4bd6233024b518efb0",
+    "path": "/images/articles/generated/guide-psocids-prevent-eceed47b3ff0.webp"
+  }
+}

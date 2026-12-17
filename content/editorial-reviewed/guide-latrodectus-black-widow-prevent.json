@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-latrodectus-black-widow-prevent",
+  "draftSha256": "9fc2e19c340aa53e6855b68bec6b46adec54eced04041aaffaf99bb87bf87afb",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour's species-specific article and local spider safety articles support sheltered near-ground webs and avoiding accidental contact. Ministry medical guidance confirms urgent care for suspected venomous spider bite.",
+    "sources": [
+      [
+        "משרד הבריאות – עזרה ראשונה בעקבות עקיצות ונשיכות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      [
+        "Insectour – אלמנה שחורה",
+        "https://www.insectour.com/עכבישים-אלמנה-שחורה"
+      ],
+      [
+        "Insectour – עכבישים מסוכנים לאדם בישראל",
+        "https://www.insectour.com/עכבישים-מסוכנים-לאדם-בישראל"
+      ],
+      [
+        "Insectour – החיים מתחת לאבן",
+        "https://www.insectour.com/החיים-מתחת-לאבן-חלק-ב"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Garden bench with suitable closed work footwear, gloves, pots and equipment on accessible shelving. No visible spider or arthropod, no unsafe reaching or handling.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Garden bench with suitable closed work footwear, gloves, pots and equipment on accessible shelving. No visible spider or arthropod, no unsafe reaching or handling.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "988655d0559e09fb25e65e13004d57c94ca1ce1eae3df5002ff1bf55eb2a5b84"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. One single original horizontal 16:9 editorial photograph-style illustration for a public Israeli pest education article. Wide realistic editorial lifestyle photograph in an Israeli residential garden with several terracotta pots beside a stone wall, a storage shelf and a small bench holding sturdy garden gloves and closed work shoes. The scene illustrates preparation before gardening and visual inspection of equipment. No hands reaching under pots or stones, no exaggerated spider, no pesticide bottles, no labels or text, natural Mediterranean daylight and realistic domestic proportions. Absolutely no visible animals or arthropods. Practical gloves and closed work shoes, no handling wildlife. No text, no watermark, no collage, no panel, no inset, no multiple images.",
+    "sha256": "988655d0559e09fb25e65e13004d57c94ca1ce1eae3df5002ff1bf55eb2a5b84",
+    "path": "/images/articles/generated/guide-latrodectus-black-widow-prevent-988655d0559e.webp"
+  }
+}
