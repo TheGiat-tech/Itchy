@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-green-bottle-fly-identify",
+  "draftSha256": "1392ff478a4dfae34601e269f00da46320a95a61714cae33dd8c3838a3aa99eb",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "מראה ירוק מטאלי בחזה ובבטן תואם תצלום בוהקן ירוק ומקורות Lucilia; המאמר נמנע מזיהוי חד־משמעי על סמך צבע בלבד.",
+    "sources": [
+      [
+        "קוטיקולה – מקרי ריממת באדם ובחיות בית בישראל",
+        "https://www.cuticula.co.il/מקרי-ריממת-באדם-ובחיות-בית-בישראל-2/"
+      ],
+      [
+        "אוניברסיטת יוטה – בוהקניים",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/blow-flies"
+      ],
+      [
+        "אוניברסיטת פלורידה – Lucilia sericata, הבוהקן הירוק",
+        "https://ask.ifas.ufl.edu/publication/in903"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "זבוב ירוק מתכתי על שפת פח חיצוני מכוסה, בורג קטן לצדו; מתחם הפחים והחצר ברקע.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Lucilia-like blow fly",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Green_bottle_fly.jpg"
+      ],
+      "scientificReferences": [
+        "https://ask.ifas.ufl.edu/publication/IN903",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/blow-flies"
+      ],
+      "observedFeatures": [
+        "חזה ירוק־ברונזה בעל ברק מתכתי",
+        "בטן ירוקה מתכתית בעלת פרקים נראים",
+        "עין מורכבת אדמדמה בחזית הראש",
+        "כנפיים שקופות חופפות חלקית עם ורידים",
+        "רגליים כהות ומפרקיות וזיפים אופייניים"
+      ],
+      "findings": "הושווה לצילום ייחוס של בוהקן ירוק; נראים ברק מתכתי בחזה ובבטן, עיניים אדמדמות וכנפיים שקופות. הגוף נראה בסדר גודל סביר מול ראש הבורג.",
+      "limitations": "מבט הצד והחפיפה אינם מאפשרים ספירה אמינה של כל הרגליים או בדיקת זיפים אבחנתיים. אין התחייבות לזיהוי המין Lucilia sericata מהאיור.",
+      "imageSha256": "c32c809eacd195509c3b76545aa0037143d78212699b42ff2b2794e364e12723"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: scientific-educational editorial photography. Original article header for Itchy Israel, landscape 16:9, a single visually credible photo, not collage or diagram. Photorealistic wide editorial close view of a green bottle fly, Lucilia-like with metallic emerald-green body and reddish compound eyes, at natural 8–10 mm body length resting on the outside rim of a closed household refuse bin in an Israeli apartment courtyard. Background includes shaded wall and bin enclosure. One pair of wings, no graphic material, no exaggerated insects, no text, clear environmental context. One sharply focused primary fly next to a 10 mm screw head or equivalent real-scale element on bin rim. Metallic emerald green thorax and abdomen, red-brown compound eyes, black bristles, short aristate antennae, exactly six thorax-attached legs, one pair of clear veined wings folded naturally, no additional wing pairs. Likely Lucilia genus. Realistic scale and textures, natural light, no text, watermarks, branding or pesticide use. Do not copy any reference photo.",
+    "sha256": "c32c809eacd195509c3b76545aa0037143d78212699b42ff2b2794e364e12723",
+    "path": "/images/articles/generated/guide-green-bottle-fly-identify-c32c809eacd1.webp"
+  }
+}

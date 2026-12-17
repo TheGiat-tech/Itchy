@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-lesser-house-fly-prevent",
+  "draftSha256": "1022478d84475ef79de9c5c8c9dcbdf61a58dc27f7b00b1b329b459efe501698",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "מקורות ישראליים ואוניברסיטאיים תומכים בבדיקת מצע אורגני לח, חומרי פסולת, סביבת חיות ורשתות לצד ניקיון, בלי להסתמך על תצפית בסלון בלבד.",
+    "sources": [
+      [
+        "קוטיקולה – זבוב הבית הקטן",
+        "https://www.cuticula.co.il/זבוב-הבית-הקטן/"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מניעת מפגעי זבובים",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ],
+      [
+        "אוניברסיטת יוטה – זבוב הבית הקטן",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/lesser-house-flies"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "אדם בודק רשת ליד חלון בסלון, צמחייה ומכל קומפוסט סגור נראים בחוץ; אין זבוב ניכר בתמונה.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "אדם בודק רשת ליד חלון בסלון, צמחייה ומכל קומפוסט סגור נראים בחוץ; אין זבוב ניכר בתמונה. המוקד הוא פעולה למניעה בסביבה אמיתית, ולא תיאור אנטומי של מזיק.",
+      "limitations": "איור מקורי של סביבת מניעה ללא חרק נראה; אינו משמש לתיאור מורפולוגי או לזיהוי מין.",
+      "imageSha256": "bf769b0a16e3344659858573252f464c9e726b416ac1cf7fc4aa663d528e68a0"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: scientific-educational editorial photography. Original article header for Itchy Israel, landscape 16:9, a single visually credible photo, not collage or diagram. Photorealistic horizontal editorial scene from inside an Israeli living room toward an open screened window overlooking a shaded courtyard with garden vegetation and a closed compost container some distance away. A resident inspecting screen edges safely at standing height. A few tiny airborne flies only if believable. Ordinary light, no chemical treatment, no text, indoor-outdoor connection is the visual story. Context-only prevention scene: absolutely no visible insects, flies, ants, larvae or any other arthropods anywhere, even if original brief suggests optional insect. Focus on the practical action. Realistic scale and textures, natural light, no text, watermarks, branding or pesticide use. Do not copy any reference photo.",
+    "sha256": "bf769b0a16e3344659858573252f464c9e726b416ac1cf7fc4aa663d528e68a0",
+    "path": "/images/articles/generated/guide-lesser-house-fly-prevent-bf769b0a16e3.webp"
+  }
+}

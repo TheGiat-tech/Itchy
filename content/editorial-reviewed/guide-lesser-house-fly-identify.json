@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-lesser-house-fly-identify",
+  "draftSha256": "76da8c1db0d1fb0ee0a2bbf2c381f42921363a8b36566efdcf7260e2e53fe118",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "מקורות קוטיקולה ו-IPM תומכים בהבחנה של מעוף חוזר של זבוב הבית הקטן במרחב פנים ובקשר למצע אורגני לח; דגם המעוף אינו לבדו הוכחה למין.",
+    "sources": [
+      [
+        "קוטיקולה – זבוב הבית הקטן",
+        "https://www.cuticula.co.il/זבוב-הבית-הקטן/"
+      ],
+      [
+        "אוניברסיטת קליפורניה – זבובים ומניעתם",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ],
+      [
+        "אוניברסיטת יוטה – זבוב הבית הקטן",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/lesser-house-flies"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "שלושה זבובים קטנים מרחפים מתחת למנורת הסלון, וזבוב כהה אחד נראה בקדמת התמונה על אדן ליד דסקית מתכת גדולה ממנו, בהתאם לסיפור ההתנהגותי וליחס קנה המידה.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Fannia-like small fly (behavioural illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Fannia.canicularis.male.jpg"
+      ],
+      "scientificReferences": [
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/lesser-house-flies",
+        "https://www.cuticula.co.il/זבוב-הבית-הקטן/"
+      ],
+      "observedFeatures": [
+        "גוף כהה קטן ופחות חסון מבוהקן",
+        "בטן צרה בגוון חום כהה עם כתמים עדינים",
+        "עין אדמדמה וראש קטן יחסית",
+        "שתי כנפיים שקופות נראות בקדמת התמונה",
+        "רגליים דקות ומפרקיות וקנה מידה קטן מהדסקית"
+      ],
+      "findings": "הזבוב בקדמת התמונה הושווה לתצלום הייחוס של Fannia; הגוף הכהה והצר, זוג הכנפיים והרגליים הדקות סבירים, ושלושת הצלליות מתחת למנורה ממחישות מעוף חוזר. זהו איור התנהגותי.",
+      "limitations": "הזבוב בגודל טבעי קטן ולכן עורק הכנף האבחנתי, מניין הרגליים המלא ומבנה העיניים אינם ניתנים לאימות מדויק. הצלליות באוויר אינן ניתנות לזיהוי למין; אין אישור טקסונומי ודאי.",
+      "imageSha256": "0246e296cb1648b7f5f920d1e8906679c47e01374cdc21f3c9ccb154fe032f6c"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic educational wide 16:9 image for Itchy Israel, for an article on lesser house fly (Fannia canicularis), match the morphology in the genuine Wikimedia Commons male reference Fannia.canicularis.male.jpg: dark slender lightly bristled body, gray-black narrow thorax with subtle narrow longitudinal striping, dark abdomen with subtle basal pale translucent patches, not pale yellow all along, prominent dark red eyes, short antennae, exactly six slender legs and only one pair of transparent wings. Modest Israeli living room daylight, pendant ceiling fixture and three tiny gray flies hovering below it in middle distance; foreground at lower edge a single small scientifically plausible dark lesser house fly on a flat window ledge, 5 mm body next to a 12 mm washer, to indicate scale. All insects tiny relative to environment, distant flies only silhouettes. Avoid giant fly and wide striped black-and-white bands, no housefly/muscid thick body, no flesh fly. Interior is prominent, no text, logos, watermarks, no exaggerated macro-only framing. Distinct natural photography, no collage.",
+    "sha256": "0246e296cb1648b7f5f920d1e8906679c47e01374cdc21f3c9ccb154fe032f6c",
+    "path": "/images/articles/generated/guide-lesser-house-fly-identify-0246e296cb16.webp"
+  }
+}

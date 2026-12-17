@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-longhorn-crazy-ant-prevent",
+  "draftSha256": "45a3db87da6fffee1f064175a3a7bec1c5df591af31bdc29a83d422b85c1989c",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "תואם מניעת נמלים: מעקב אחר נתיבי כניסה, סגירת מזון ובדיקת מקורות חלופיים; אין הבטחת היעלמות מושבה באמצעות ניקיון בלבד.",
+    "sources": [
+      [
+        "אוניברסיטת פלורידה – אצנית ארוכת מחוש",
+        "https://ask.ifas.ufl.edu/publication/IN299"
+      ],
+      [
+        "אוספי הטבע הלאומיים, אוניברסיטת תל אביב – תיעוד מינים פולשים",
+        "https://smnh.tau.ac.il/wp-content/uploads/2020/02/Annual_report_2010.pdf"
+      ],
+      [
+        "Insectour – מה אוכלות הנמלים?",
+        "https://www.insectour.com/מה-אוכלות-הנמלים"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "אדם בודק את חיבור המשקוף לקיר בפנס, קופסאות מזון סגורות על השיש וסביבה ביתית בהירה; אין נמלים בתמונה.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "אדם בודק את חיבור המשקוף לקיר בפנס, קופסאות מזון סגורות על השיש וסביבה ביתית בהירה; אין נמלים בתמונה. המוקד הוא פעולה למניעה בסביבה אמיתית, ולא תיאור אנטומי של מזיק.",
+      "limitations": "איור מקורי של סביבת מניעה ללא חרק נראה; אינו משמש לתיאור מורפולוגי או לזיהוי מין.",
+      "imageSha256": "c803d9988be9b21f5d29b8c35e2e1bb57820caf95d42e902131fd13f0010e6ab"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: scientific-educational editorial photography. Original article header for Itchy Israel, landscape 16:9, a single visually credible photo, not collage or diagram. Horizontal photoreal editorial photo of an ordinary Israeli kitchen during a simple pest inspection: an adult examines the junction of a window frame and wall with a handheld flashlight, counter clean, dry food in tightly closed containers, nearby plant visible outside. No pesticides, no dangerous ladder or electrical access, no giant ants, realistic lighting and practical household context. Context-only prevention scene: absolutely no visible insects, flies, ants, larvae or any other arthropods anywhere, even if original brief suggests optional insect. Focus on the practical action. Realistic scale and textures, natural light, no text, watermarks, branding or pesticide use. Do not copy any reference photo.",
+    "sha256": "c803d9988be9b21f5d29b8c35e2e1bb57820caf95d42e902131fd13f0010e6ab",
+    "path": "/images/articles/generated/guide-longhorn-crazy-ant-prevent-c803d9988be9.webp"
+  }
+}

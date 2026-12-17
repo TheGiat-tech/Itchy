@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-blue-bottle-fly-identify",
+  "draftSha256": "e8a131b1c256878d465f0f63a05497eb59bbad6ad3099808e654d80fe6d65e26",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "ההבחנה בין חזה כהה לבטן כחולה תואמת תצלום Calliphora ומדריכי בוהקניים; היעדר ודאות בזיהוי מין והאפשרות למקור נסתר נשמרים.",
+    "sources": [
+      [
+        "אוניברסיטת יוטה – בוהקניים",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/blow-flies"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מניעת מפגעי זבובים",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ],
+      [
+        "קוטיקולה – ריממת בישראל",
+        "https://www.cuticula.co.il/מקרי-ריממת-באדם-ובחיות-בית-בישראל-2/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "זבוב מרכזי על אדן חלון בחדר שירות עם רשת; חזה כהה ובטן מבריקה בכחול, עיניים כהות אדמדמות, ובורג קטן לקנה מידה.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Calliphora-like blow fly",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Calliphora_vicina_2.JPG"
+      ],
+      "scientificReferences": [
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/blow-flies",
+        "https://ipm.ucanr.edu/home-and-landscape/flies/"
+      ],
+      "observedFeatures": [
+        "חזה אפור־שחור שאינו כחול מטאלי",
+        "בטן כחולה מתכתית רחבה ומחולקת לפרקים",
+        "עיניים מורכבות בגוון חום אדמדם",
+        "שתי כנפיים שקופות נפרדות עם עורקים נראים",
+        "גוף זבוב חסון ורגליים מפרקיות כהות"
+      ],
+      "findings": "הזבוב המרכזי מתאים חזותית למבנה הבוהקן הכחול בתצלום הייחוס, כולל ניגוד בין החזה הכהה לבטן כחולה, ושני כנפיים בקנה מידה סביר ביחס לבורג קטן.",
+      "limitations": "רגליים חופפות, פרטי עורקי כנף והפתח הנשימתי אינם ברורים; זבובים זעירים ברקע אינם ניתנים לזיהוי. האיור איננו אישור ודאי למין Calliphora vicina.",
+      "imageSha256": "d410b438d5a7c9e5119f13b701297d31283822a26740141c69b67e2566f7bb7f"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: scientific-educational editorial photography. Original article header for Itchy Israel, landscape 16:9, a single visually credible photo, not collage or diagram. Wide horizontal photorealistic editorial view of an Israeli utility room, one robust bluebottle fly (Calliphora vicina) at real roughly one-centimeter scale resting on a pale windowsill; dark dusty thorax and metallic cobalt-blue abdomen, reddish eyes, single pair of wings. Several small distant flies only if naturally credible, window screen and closed service door contextualize a possible indoor source. No carcasses, no text, no macro-only photo. One sharply focused main fly dorsal-oblique next to a 10 mm screw head or similar authentic scale cue on window; robust, dull charcoal gray thorax, metallic blue abdomen, red compound eyes, short antennae, precisely six thorax-attached legs, two clear wings with realistic veins, natural size, no green metallic thorax. Realistic scale and textures, natural light, no text, watermarks, branding or pesticide use. Do not copy any reference photo.",
+    "sha256": "d410b438d5a7c9e5119f13b701297d31283822a26740141c69b67e2566f7bb7f",
+    "path": "/images/articles/generated/guide-blue-bottle-fly-identify-d410b438d5a7.webp"
+  }
+}
