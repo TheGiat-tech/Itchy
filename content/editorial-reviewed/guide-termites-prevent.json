@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-termites-prevent",
+  "draftSha256": "e34de7bfe331f0f2647dc9cdca0167a75d2b480122be4c913ce0cc0f45f7e533",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM distinguishes subterranean termites that require moisture and access soil from drywood species; the text correctly avoids a one-size-fits-all treatment. Insectour and Cuticula support wood/cellulose feeding and distinctions between termites and other damage. Professional inspection rather than invasive DIY; no chemical directions.",
+    "sources": [
+      [
+        "Insectour – בין נמלה לטרמיט",
+        "https://www.insectour.com/בין-נמלה-לטרמיט"
+      ],
+      [
+        "UC IPM – טרמיטי קרקע",
+        "https://ipm.ucanr.edu/home-and-landscape/subterranean-and-other-termites/"
+      ],
+      [
+        "UC IPM – טרמיטי עץ יבש",
+        "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/"
+      ],
+      [
+        "קוטיקולה – חרקים מזיקים במוזאונים, ארכיונים וספריות",
+        "https://www.cuticula.co.il/חרקים-מזיקים-במוזאונים-ארכיונים-ספרי/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original contextual renovation scene: homeowner inspecting a wooden jamb in a partially renovated room, building materials nearby. No fabricated visible insects or diagnostic damage claims.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. Wide realistic architectural editorial photograph in a partially renovated Israeli apartment. An adult homeowner visually inspects the accessible bottom of an older wooden doorframe beside a tiled wall, with a small area of repaired plaster and ordinary renovation materials nearby. Show the relationship between wood, wall and floor. No structural demolition, no exposed electrical wiring, no chemicals, no large insects, no text. Calm natural light and realistic scale. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
+    "sha256": "ba4a72ab5461ffb3dcc624587566d00b1dcca6d89e46f87fefe41ad6a71ef755",
+    "path": "/images/articles/generated/guide-termites-prevent-ba4a72ab5461.webp"
+  }
+}

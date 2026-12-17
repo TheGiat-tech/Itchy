@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-silverfish-prevent",
+  "draftSha256": "429683349188707ff677d10dd1f8a0ab5133f747902ed0e048898c5fce10d103",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour and Cuticula support paper/starch feeding and dry, accessible book storage; UC IPM supports humidity reduction, sanitation and avoiding unnecessary spraying. Advice distinguishes wet items from dry sealed storage.",
+    "sources": [
+      [
+        "UC IPM – דג הכסף וקרוביו",
+        "https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/"
+      ],
+      [
+        "משרד הבריאות הקנדי – דג הכסף",
+        "https://www.canada.ca/en/health-canada/services/pest-control-tips/silverfish-firebrats.html"
+      ],
+      [
+        "Insectour – זנב־זיפאים",
+        "https://www.insectour.com/זְנַב־זִיפָאִים"
+      ],
+      [
+        "קוטיקולה – חרקים מזיקים במוזאונים, ארכיונים וספריות",
+        "https://www.cuticula.co.il/חרקים-מזיקים-במוזאונים-ארכיונים-ספרי/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original contextual scene of adult moving old paper into appropriate closed storage container near bookshelf; no invented insect damage.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. Wide realistic editorial photograph in a modest Israeli home study or storage room. An adult is organizing a bookshelf and transferring old papers from a worn cardboard carton into a clean suitable closed storage box on a table. Show a well-ventilated room, shelves and floor clearance, with practical everyday objects. No giant insects or dramatic damage, no pesticide products, no text, no staged commercial smile, soft window light and realistic details. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
+    "sha256": "4dc66f847cdbd315cb629212a370dadca0ca5328ea279bba87b450e6b2b80931",
+    "path": "/images/articles/generated/guide-silverfish-prevent-4dc66f847cdb.webp"
+  }
+}

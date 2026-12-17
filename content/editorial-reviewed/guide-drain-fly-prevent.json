@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-drain-fly-prevent",
+  "draftSha256": "54e69f08f051b67b8b11935f0b566bf86eb6db4a377985637d2f40b514dba04e",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Minnesota confirms source removal and mechanical brushing of drain deposits rather than relying on harsh chemicals; Israel Ministry of Economy advises never mixing cleaners. Accessible parts only, appropriate maintenance and professional referral for hidden leaks.",
+    "sources": [
+      [
+        "אוניברסיטת מינסוטה – זבובים בבית",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/flies"
+      ],
+      [
+        "אוניברסיטת מינסוטה – זיהוי יתוש עש",
+        "https://apps.extension.umn.edu/garden/diagnose/insect/indoor/flies/small/moth-flies.html"
+      ],
+      [
+        "משרד הכלכלה והתעשייה – המלצות לשימוש בחומרי ניקוי",
+        "https://www.gov.il/he/pages/cleaning-products-recommendations"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original bathroom scene shows an adult with glove brushing a removable drain cover by shower, accessible mechanical maintenance; no chemical misuse.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. Wide practical editorial photograph of a routine bathroom maintenance scene in an Israeli home. An adult wearing household gloves cleans an accessible removable shower drain cover with a small brush beside the shower area. Show tiles, sink and the drain context clearly, with realistic hands and ordinary household tools. No drain disassembly, no exposed sewage, no chemical mixing or bottles, no text, natural light, modest realistic composition. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
+    "sha256": "792072d2df0518fa9134e523267389d2df164c67cc97249e4d94da26a909c505",
+    "path": "/images/articles/generated/guide-drain-fly-prevent-792072d2df05.webp"
+  }
+}

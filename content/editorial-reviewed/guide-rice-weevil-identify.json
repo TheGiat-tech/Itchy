@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-rice-weevil-identify",
+  "draftSha256": "3caffa6f48d059462bce51e5d0cd64e42df9c561089600e82bf8a510dbbe720a",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Maine confirms minute brown rice weevil usually with pale spots and stored grain range; USU confirms internal grain development; UC IPM supports isolating and discarding infested food, not spraying food or assuming all packages are infested.",
+    "sources": [
+      [
+        "אוניברסיטת מיין – חדקונית האורז",
+        "https://extension.umaine.edu/home-and-garden-ipm/fact-sheets/common-name-listing/rice-weevil/"
+      ],
+      [
+        "אוניברסיטת יוטה – זיהוי חדקונית האורז",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/rice-weevil"
+      ],
+      [
+        "UC IPM – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Initial draft rejected for size and unclear markings; replacement inspected in crop: tiny brown snouted beetle with mottled wing covers on grains of long rice, appreciably shorter than a grain, plausible scale and morphology; no exact species-diagnostic claim.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original 16:9 photorealistic editorial photograph in a normal apartment kitchen with a white dish of dry uncooked long-grain rice, unbranded open bag and pantry visible. One tiny adult rice weevil (Sitophilus oryzae) on the rice, only 2.5–3.5 mm long including rostrum, approximately HALF the length of a 6-7mm rice grain; natural small scale, elongated slender snout with elbowed antennae, dark reddish brown hard wing covers with four subtle reddish-orange spots, six legs. Show the unmistakable rice context, not an enlarged macro; no labels, words, logos or pesticides. Natural daylight.",
+    "sha256": "96cf3323f83ed77cfa6c9d295d1e9d83b69f9ff4a2d80fe7d0d63e639aa70bfa",
+    "path": "/images/articles/generated/guide-rice-weevil-identify-96cf3323f83e.webp"
+  }
+}

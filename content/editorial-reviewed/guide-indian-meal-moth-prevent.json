@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-indian-meal-moth-prevent",
+  "draftSha256": "3c4a3683a34c76ab5fdfd56b93304d0bc5c476e571c70814ff0d2bbdd7bacb80",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM pantry guidance supports tight-fitting containers, washing before refilling, not mixing old and new food, removing infested items and vacuuming crevices. Pheromone traps monitor activity rather than eliminate the source.",
+    "sources": [
+      [
+        "UC IPM – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ],
+      [
+        "UC IPM – מניעת מזיקי מזווה",
+        "https://ipm.ucanr.edu/legacy_assets/pdf/qt/qtpantrypests.pdf"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original pantry storage scene with food package being checked and closed clear jars. Relevant preventive action without invented infestation.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. Landscape lifestyle editorial photograph of a practical Israeli family kitchen pantry during routine organization. Several clear tightly sealed jars contain rice, lentils and nuts, with an adult hand checking one recently purchased dry-food package on the counter. Show a clean but lived-in cupboard, realistic quantities and simple storage, no insects necessary, no text, logos or labels, no insecticide products. Soft daylight and restrained natural colors. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
+    "sha256": "d0752ce2cd0f4751c4e413daf71b35e09fcefa24cded6485e334cc3d0d2d4c06",
+    "path": "/images/articles/generated/guide-indian-meal-moth-prevent-d0752ce2cd0f.webp"
+  }
+}

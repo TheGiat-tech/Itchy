@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-fruit-fly-identify",
+  "draftSha256": "c8eda11c10bfdb2d34d00b9c125ef8cb99187840e2d7cb15919fbbea8d38f50f",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Kentucky and Wisconsin confirm adult fruit fly size/color, ripe or fermenting produce and hidden organic breeding sources; removal of breeding sites is necessary rather than traps alone. Minnesota confirms other small flies associated with drains and houseplants; Israeli cleaning safety guidance supports no mixing.",
+    "sources": [
+      [
+        "אוניברסיטת ויסקונסין – זבובי תסיסה בבית",
+        "https://hort.extension.wisc.edu/articles/fruit-flies-home/"
+      ],
+      [
+        "אוניברסיטת קנטקי – זבובי פירות",
+        "https://entomology.mgcafe.uky.edu/ef621"
+      ],
+      [
+        "אוניברסיטת מינסוטה – זבובים בבית",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/flies"
+      ],
+      [
+        "משרד הכלכלה והתעשייה – המלצות לשימוש בחומרי ניקוי",
+        "https://www.gov.il/he/pages/cleaning-products-recommendations"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original context of fruit bowl in a real kitchen with small fly-like insects near the fruits; crop inspected for plausible small scale; not a diagnostic image.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. A realistic wide editorial photograph of an everyday Israeli kitchen with a ceramic fruit bowl containing ripe bananas and peaches on a stone countertop. A few extremely small tan fruit flies hover close to one overripe fruit, at natural millimeter scale. Show the nearby sink, daylight through a window and recognizable kitchen context. No oversized insects, no exaggerated rotten food or dirt, no text, watermarks, products or staged advertising aesthetic. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
+    "sha256": "d75322d5f6410fc54b5c651b05f9cab3ef8895d48591cd09feafc263b365bb1b",
+    "path": "/images/articles/generated/guide-fruit-fly-identify-d75322d5f641.webp"
+  }
+}
