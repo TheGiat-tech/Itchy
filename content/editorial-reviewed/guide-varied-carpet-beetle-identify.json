@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-varied-carpet-beetle-identify",
+  "draftSha256": "297238af861c9ff2d2c5258cfe273668ca0c2dde0e91fbf6a14950d28c579d3d",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Maryland Extension and NPIC verify the tiny round-to-oval mottled adult, window attraction, fabric damage by larvae and inspection of larval cast skins.",
+    "sources": [
+      [
+        "אוניברסיטת מרילנד – חיפושיות שטיחים",
+        "https://www.extension.umd.edu/resource/carpet-beetles"
+      ],
+      [
+        "מרכז המידע הלאומי לחומרי הדברה, אורגון – חיפושיות שטיחים",
+        "https://npic.orst.edu/pest/carpetbeetle.html"
+      ],
+      [
+        "אוניברסיטת טקסס – חרקי מזון וטקסטיל",
+        "https://citybugs.tamu.edu/factsheets/household/food-fabric/ent-2007/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Single compact mottled oval adult with short clubbed antennae and small legs on a windowsill; screw head and rug establish scale and context.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Anthrenus verbasci (adult illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Anthrenus.verbasci.7062.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.extension.umd.edu/resource/carpet-beetles",
+        "https://npic.orst.edu/pest/carpetbeetle.html",
+        "https://citybugs.tamu.edu/factsheets/household/food-fabric/ent-2007/"
+      ],
+      "observedFeatures": [
+        "Compact domed oval body",
+        "Mottled cream brown dark scale pattern",
+        "Short paired clubbed antennae",
+        "Fine short jointed walking legs",
+        "Small size relative to visible screw head"
+      ],
+      "findings": "Single compact mottled oval adult with short clubbed antennae and small legs on a windowsill; screw head and rug establish scale and context.",
+      "limitations": "The tiny scales and some far-side legs are not individually resolvable; identification to species requires examination of real specimens.",
+      "imageSha256": "a57d29e528d88897fae9c14ca18855c1c47afe57678e4ea1135afbc1a61b8761"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create a NEW original horizontal 16:9 realistic editorial photograph for a Hebrew pest guide. Horizontal photorealistic editorial photograph of a small adult Anthrenus verbasci, approximately 2–3 mm, mottled brown, cream and dark scales, on a sunlit windowsill of an Israeli sitting room. A wool rug edge is visible beneath the window, linking the two locations without misrepresenting feeding. Natural proportions, realistic room, no enlarged insect, no overlays or chemicals. A single tiny 2–3 mm adult, compact oval almost round domed body with natural mottled cream tan dark scales as reference and short antennae, six short legs. On window sill beside ordinary screw head around 5 mm diameter for scale, wool rug and room in background. Not ladybug. The supplied real entomological reference photograph is only to establish species anatomy; do not copy pose, background, composition or any watermark. Natural photographic detail, physically plausible proportions, no extra appendages, no lettering, labels or text. Anatomical credibility takes priority over drama.",
+    "sha256": "a57d29e528d88897fae9c14ca18855c1c47afe57678e4ea1135afbc1a61b8761",
+    "path": "/images/articles/generated/guide-varied-carpet-beetle-identify-a57d29e528d8.webp"
+  }
+}

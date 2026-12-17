@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-confused-flour-beetle-identify",
+  "draftSha256": "70ae27fa2123843305143084f13dea921d5906992e1e2411a5bc8771ce63b704",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Canadian Grain Commission identifies Tribolium confusum and its reddish-brown millimetre-scale adult, gradual antennal club versus T. castaneum; UC IPM supports removing infested food.",
+    "sources": [
+      [
+        "נציבות התבואה של קנדה – חיפושית הקמח המבולבלת",
+        "https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/confused-flour-beetle.html"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ],
+      [
+        "נציבות התבואה של קנדה – מגדיר חרקים בוגרים",
+        "https://www.grainscanada.gc.ca/en/grain-quality/manage/insect-identification-keys/stored-grain-pests/pdf/sgp-irg-en.pdf#page=17"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Regenerated after rejecting abrupt antennal clubs. Brown elongated ridged adult with gradually broadening short paired antennae and exposed head by flour dust and wheat kernels.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Tribolium confusum (adult illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Tribolium.confusum.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/confused-flour-beetle.html",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/",
+        "https://www.grainscanada.gc.ca/en/grain-quality/manage/insect-identification-keys/stored-grain-pests/pdf/sgp-irg-en.pdf#page=17"
+      ],
+      "observedFeatures": [
+        "Elongate reddish chestnut body",
+        "Parallel longitudinal elytral grooves",
+        "Exposed head without a rostrum",
+        "Gradually broadening beaded antennae",
+        "Three near-side jointed legs"
+      ],
+      "findings": "Regenerated after rejecting abrupt antennal clubs. Brown elongated ridged adult with gradually broadening short paired antennae and exposed head by flour dust and wheat kernels.",
+      "limitations": "Exact antennomere count and far-side legs are not fully resolvable; this is an illustration, not a definitive diagnostic specimen.",
+      "imageSha256": "cfc9ba3bee94786906c373e8c303aa5cd2c74027427d9500f4ff11d304cd2048"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create a NEW original wide 16:9 entomologically accurate macro-environment editorial photograph of ONE adult confused flour beetle Tribolium confusum, from real reference supplied, crawling over a very thin dusting of white flour on a wooden kitchen shelf next to a few individual wheat kernels about 6 mm long, opened paper flour bag blurred behind, kitchen pantry context. Beetle body length 3.5 mm, LESS THAN a single kernel. Anatomy: glossy uniformly reddish chestnut-brown (not black head), flattened elongated parallel-sided oval wing covers with fine regular longitudinal striae, square-rounded pronotum, visible head with no rostrum, exactly 6 slim legs, precisely two short bead-like antennae, each gradually increasing in width across last five segments, NOT an abrupt distinct 3-segment club or paddle at the tip. Antennae are gently curved and short, not longhorn. Match beetle shape and size faithfully, but entirely different original scene, pose and lighting. One only, no other arthropods, no watermark, no lettering, no fake scale label, natural daylight. Beetle sharp enough to read antennae with room context and wheat as natural size reference.",
+    "sha256": "cfc9ba3bee94786906c373e8c303aa5cd2c74027427d9500f4ff11d304cd2048",
+    "path": "/images/articles/generated/guide-confused-flour-beetle-identify-cfc9ba3bee94.webp"
+  }
+}

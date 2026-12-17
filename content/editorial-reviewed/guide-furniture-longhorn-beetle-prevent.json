@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-furniture-longhorn-beetle-prevent",
+  "draftSha256": "031c58b7551e6c0a29123f87a51dd718884cec9ec6ab2e633a9a569d3f1cf97d",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli Cerambycidae catalogue and UC IPM support wood-borer identification and inspecting evidence before deciding on treatment; no invasive homeowner testing or fumigation recommended.",
+    "sources": [
+      [
+        "קטלוג היקרוניתיים בישראל – Sama ואחרים",
+        "https://www.cerambycoidea.com/titles/samaalii2010.pdf#page=14"
+      ],
+      [
+        "אוניברסיטת קליפורניה – חיפושיות קודחות בעץ",
+        "https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Person examining wooden jamb with flashlight and small scale next to several holes, floor and wall visible. No insect, pesticide or damage exaggeration.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Person examining wooden jamb with flashlight and small scale next to several holes, floor and wall visible. No insect, pesticide or damage exaggeration.",
+      "limitations": "Only an inspection illustration; holes are not proof of current activity or attribution to Stromatium.",
+      "imageSha256": "c3cef73340bc76b49211e949fdf122613a76f80c53c55e36d7400f762ceec3e8"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for Itchy, Israeli public pest education website. Landscape realistic editorial photograph in an Israeli hallway, showing a homeowner inspecting a wooden door jamb with a small flashlight and an unmarked simple scale next to several old and possible newer exit holes. Include the entire joint between door frame, floor and wall to establish the material and context. Natural domestic daylight, subtle actual wood wear, no powder spraying, no drilling or exaggerated infestation, no text. IMPORTANT: depict the inspection, warning signs, and prevention context only, with no visible insect or other arthropod anywhere. Avoid exaggerated holes or dust, realistic household setting and natural light. No legible text, brand markings or logos. Do not portray dangerous actions or imply confirmed infestation.",
+    "sha256": "c3cef73340bc76b49211e949fdf122613a76f80c53c55e36d7400f762ceec3e8",
+    "path": "/images/articles/generated/guide-furniture-longhorn-beetle-prevent-c3cef73340bc.webp"
+  }
+}

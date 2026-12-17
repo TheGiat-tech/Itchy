@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-messor-semirufus-identify",
+  "draftSha256": "5474c69bec78168521ccb92af198a7b24655634e55fbbd64f52a08c1e9d8c84c",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "AntWeb confirms Israeli records of Messor semirufus, including a Jerusalem worker specimen. Insectour describes harvester ant seed collection; text explicitly avoids species certainty by color or behavior.",
+    "sources": [
+      [
+        "AntWeb – תיעוד Messor semirufus בישראל",
+        "https://www.antweb.org/browse.do?countryName=Israel&genus=messor&global=true&rank=species&species=semirufus&subfamily=myrmicinae"
+      ],
+      [
+        "Insectour – נמלת קציר חולית (רקע על הסוג)",
+        "https://www.insectour.com/נמלת-קציר-חולית"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Worker morphology informed by Israeli CASENT0900483: two distinct waist nodes, dark gaster, dark chestnut head, elbowed antennae and thoracic legs carrying a seed; natural dry garden context. Compared in addition to Wikimedia Messor structor worker photographs for genus-level waist, antennae and seed-carrying posture; the Israeli specimen remains the taxon-specific reference.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Messor spp. (worker illustration informed by M. semirufus CASENT0900483)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Messor_structor-foraging.jpg",
+        "https://commons.wikimedia.org/wiki/File:Messor_structor_ANTWEB1008070_profile.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.antweb.org/browse.do?countryName=Israel&genus=messor&global=true&rank=species&species=semirufus&subfamily=myrmicinae",
+        "https://www.insectour.com/נמלת-קציר-חולית"
+      ],
+      "observedFeatures": [
+        "Brown chestnut head and mesosoma",
+        "Dark glossy oval posterior gaster",
+        "Two discrete waist nodes",
+        "Paired elbowed antennae",
+        "Jointed thoracic walking legs",
+        "Mandibles carrying grass seed"
+      ],
+      "findings": "Worker morphology informed by Israeli CASENT0900483: two distinct waist nodes, dark gaster, dark chestnut head, elbowed antennae and thoracic legs carrying a seed; natural dry garden context. Compared in addition to Wikimedia Messor structor worker photographs for genus-level waist, antennae and seed-carrying posture; the Israeli specimen remains the taxon-specific reference.",
+      "limitations": "Several far-side leg segments and antennal segment counts are occluded. Scale is inferred from seed and stones. Genus-level illustrative morphology only; species cannot be confirmed. Wikimedia photographs document a related Messor species, not M. semirufus.",
+      "imageSha256": "0eba3a8b65d991fd2a2c31e58d503ac3b26b5c54294255f95d01bddd9eb55b0c",
+      "supplementalReferenceImages": [
+        "https://antark.net/data/images/webp/casent0900483_p.webp",
+        "https://antark.net/data/images/webp/casent0900483_d.webp",
+        "https://antark.net/data/images/webp/casent0900483_h.webp"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original 16:9 photorealistic nature editorial photograph. Natural-history landscape editorial photograph in an Israeli garden with native dry grasses along a stone path. Several Messor worker ants of naturally varied millimeter sizes carry individual dried grass seeds toward a small inconspicuous ground nest. Focus on the trail and its garden setting, warm late afternoon sunlight, natural scale, no giant heads or food piles, no people, text or treatment chemicals. Match the actual Israeli museum worker specimen supplied (CASENT0900483), dark chestnut head, brownish chest, shiny near-black oval gaster, precisely two small nodes between thorax and gaster, exactly six jointed legs all from mesosoma, two elbowed antennae, realistic seed-carrying mandibles, no wings. One worker in crisp close focus carrying a small wild grass seed, other one or two distant workers may be blurred, on sandy dry soil alongside limestone garden path, show sparse dry grasses and pebbles for realistic scale. Worker body about 5–7 mm, seeds only a few mm. Don't copy pinned reference composition, gray background, scale bar or text. Natural anatomy and true scale, no exaggeration, no labels.",
+    "sha256": "0eba3a8b65d991fd2a2c31e58d503ac3b26b5c54294255f95d01bddd9eb55b0c",
+    "path": "/images/articles/generated/guide-messor-semirufus-identify-0eba3a8b65d9.webp"
+  }
+}

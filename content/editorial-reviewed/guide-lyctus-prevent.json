@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-lyctus-prevent",
+  "draftSha256": "fc4a79ab3a9174bda52ee2480d17f3575ee203bd990fc20ae805ecbcfb8a5ba4",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and Kentucky Entomology confirm inspecting unfinished hardwood, documenting holes and frass, and avoiding assumptions that surface finishes eliminate existing larvae.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – חיפושיות קודחות בעץ",
+        "https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/"
+      ],
+      [
+        "אוניברסיטת קנטקי – חיפושיות אבקנית",
+        "https://entomology.mgcafe.uky.edu/ef616"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Person shining a flashlight under a used hardwood chair, inspecting subtle pinholes; white paper beneath for monitoring. No visible arthropod or treatment.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Person shining a flashlight under a used hardwood chair, inspecting subtle pinholes; white paper beneath for monitoring. No visible arthropod or treatment.",
+      "limitations": "Inspection scene only, not a real diagnosis of the chair or evidence of a living infestation.",
+      "imageSha256": "b75cb387b3f52b3d8f7ff8f0bfb39276fc243ff568973374cd86af73c88b1d2f"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for Itchy, Israeli public pest education website. Photorealistic horizontal editorial photograph in an Israeli apartment entryway showing a person inspecting the underside of a secondhand hardwood dining chair with a small flashlight. Focus on exposed grain, joints and a few tiny suspicious pinholes, with blank white paper on the floor to reveal possible fine frass. Ordinary living room behind, natural light, no chemicals, no cutting tools, no lettering or staged giant beetle. IMPORTANT: depict the inspection, warning signs, and prevention context only, with no visible insect or other arthropod anywhere. Avoid exaggerated holes or dust, realistic household setting and natural light. No legible text, brand markings or logos. Do not portray dangerous actions or imply confirmed infestation.",
+    "sha256": "b75cb387b3f52b3d8f7ff8f0bfb39276fc243ff568973374cd86af73c88b1d2f",
+    "path": "/images/articles/generated/guide-lyctus-prevent-b75cb387b3f5.webp"
+  }
+}

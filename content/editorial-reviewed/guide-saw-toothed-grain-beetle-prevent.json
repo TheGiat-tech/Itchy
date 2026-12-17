@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-saw-toothed-grain-beetle-prevent",
+  "draftSha256": "20659cc1dd3a0b0a9ff7c4b0e4a6bb7543ac600cfc4083555f5d31cc60d55bae",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Virginia Tech, UC IPM and Minnesota Extension support disposing of infested product, vacuuming pantry cracks, and storing verified clean dry foods in tightly sealed containers.",
+    "sources": [
+      [
+        "Virginia Tech – חיפושית האורז המשוננת",
+        "https://www.sites.ext.vt.edu/departments/entomology/factsheets/sawtooth.html"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ],
+      [
+        "אוניברסיטת מינסוטה – זיהוי וטיפול במזיקי מזווה",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/pantry-pests-insects-found-in-stored-food"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Homeowner inspecting partly emptied pantry, airtight dry-food containers, a separate closed suspect cereal bag and handheld vacuum. Shelf debris appears as food crumbs, no recognizable arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Homeowner inspecting partly emptied pantry, airtight dry-food containers, a separate closed suspect cereal bag and handheld vacuum. Shelf debris appears as food crumbs, no recognizable arthropod.",
+      "limitations": "Prevention context only; no species or actual infestation is depicted and no pesticide product is shown.",
+      "imageSha256": "1f10292350a9598e58eb84fe2be7226b424314fc4d98ccd708daca1123f3eee9"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for Itchy, Israeli public pest education website. Natural horizontal editorial photograph of an Israeli kitchen during a careful pantry inspection. Show a partially emptied cupboard, several transparent airtight dry-food containers, one suspect unbranded cereal bag sealed separately for disposal, and a handheld vacuum resting on the counter nearby. Only a tiny physically plausible brown grain beetle may appear near a crumb on the affected shelf. Realistic household arrangement, warm natural light, no insects in clean sealed jars, no chemicals or text. IMPORTANT: depict the inspection, warning signs, and prevention context only, with no visible insect or other arthropod anywhere. Avoid exaggerated holes or dust, realistic household setting and natural light. No legible text, brand markings or logos. Do not portray dangerous actions or imply confirmed infestation.",
+    "sha256": "1f10292350a9598e58eb84fe2be7226b424314fc4d98ccd708daca1123f3eee9",
+    "path": "/images/articles/generated/guide-saw-toothed-grain-beetle-prevent-1f10292350a9.webp"
+  }
+}

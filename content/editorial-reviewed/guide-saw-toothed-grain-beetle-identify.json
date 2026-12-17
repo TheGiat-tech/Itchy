@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-saw-toothed-grain-beetle-identify",
+  "draftSha256": "66e2662727cf200a17890b147585670feb219986fdabc7b358790d94063da704",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Virginia Tech verifies 2–3 mm flattened brown adult and six lateral pronotal teeth per side, with close resemblance to O. mercator; advice on source removal agrees with UC IPM.",
+    "sources": [
+      [
+        "Virginia Tech – חיפושית האורז המשוננת",
+        "https://www.sites.ext.vt.edu/departments/entomology/factsheets/sawtooth.html"
+      ],
+      [
+        "אוניברסיטת יוטה – חיפושיות במזון מאוחסן",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/grain-beetles"
+      ],
+      [
+        "אוניברסיטת קליפורניה – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Rejected smooth pronotum, exaggerated spines and an extra thoracic plate in earlier attempts. Final shows narrow dark brown body, one subtly serrated pronotum, paired beaded antennae and short legs next to a much larger cornflake.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Oryzaephilus spp. (adult illustration informed by O. surinamensis)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Oryzaephilus_surinamensis.jpg",
+        "https://commons.wikimedia.org/wiki/File:Oryzaephilus_surinamensis_176670540.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.sites.ext.vt.edu/departments/entomology/factsheets/sawtooth.html",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/grain-beetles",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ],
+      "observedFeatures": [
+        "Small elongated flattened brown body",
+        "Single pronotum with low lateral serrations",
+        "Fine longitudinally ridged wing covers",
+        "Paired short beaded antennae",
+        "Small body relative to cornflake"
+      ],
+      "findings": "Rejected smooth pronotum, exaggerated spines and an extra thoracic plate in earlier attempts. Final shows narrow dark brown body, one subtly serrated pronotum, paired beaded antennae and short legs next to a much larger cornflake.",
+      "limitations": "Fine individual teeth and far-side legs cannot all be counted in this angle; no exact tooth count or distinction from O. mercator is claimed by the illustration itself.",
+      "imageSha256": "1b136fd1bdfa73de1f05170f4924fd6210101b9c880570776625f1ab82d2d533"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original wide landscape 16:9 photo of a single tiny adult sawtoothed grain beetle on a pantry shelf beside a much larger cornflake. Make it look just like the genuine macro photograph provided in anatomical structure: ONE small head, ONE flat oblong pronotal shield with subtle serrated side edges, ONE long closed pair of striated elytra (no extra body plates or sections). Six short legs partly obscured under the insect silhouette, two short segmented antennae. Brown slightly hairy flat beetle. Camera at an oblique close macro angle, body about 12% frame width, cornflake about 4 times body length, packet and kitchen shelf in background. Natural actual-sized environment. Keep the subtle outline of the real pronotum and body proportions; do NOT exaggerate the serrations. No giant teeth, fantasy characteristics, letters or graphics. Do not duplicate the reference photo's background or pose; make a new photographic scene.",
+    "sha256": "1b136fd1bdfa73de1f05170f4924fd6210101b9c880570776625f1ab82d2d533",
+    "path": "/images/articles/generated/guide-saw-toothed-grain-beetle-identify-1b136fd1bdfa.webp"
+  }
+}
