@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-camponotus-carpenter-ant-prevent",
+  "draftSha256": "6296155009a40deece01acad93b84f2a7424aeb04b83cef0af2e10911447f4c4",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and University of Maryland support excavation rather than eating wood, damp wood as a risk and focused inspection/moisture correction; Insectour supports honeydew feeding in ants; AntWeb confirms local Camponotus. Text avoids claiming all members nest in wood.",
+    "sources": [
+      [
+        "UC IPM – נמלי עץ",
+        "https://ipm.ucanr.edu/home-and-landscape/carpenter-ants/"
+      ],
+      [
+        "University of Maryland – נמלי עץ",
+        "https://www.extension.umd.edu/resource/carpenter-ants"
+      ],
+      [
+        "Insectour – מה אוכלות הנמלים?",
+        "https://www.insectour.com/מה-אוכלות-הנמלים"
+      ],
+      [
+        "AntWeb – Camponotus fellah בישראל",
+        "https://www.antweb.org/description.do?countryName=Israel&genus=camponotus&rank=species&species=fellah"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult inspecting wet wooden decking beside raised plant pot and drip irrigation, showing the water problem rather than exaggerated damage. No visible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Adult inspecting wet wooden decking beside raised plant pot and drip irrigation, showing the water problem rather than exaggerated damage. No visible arthropod.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "2035c19446010ab872a1aa049cc7f00c3d2d55faf5ac1e9b0562ddd7aed27732"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original Itchy Israel article header, wide landscape 16:9 single authentic photographic scene. Natural landscape photograph of a modest Israeli balcony with wooden decking, a potted plant raised above the deck on a stand, a small visible drip irrigation line and a person inspecting a damp corner from a safe position. A wooden doorframe in the background creates context. No pesticide application, no exaggerated wood damage, no text overlays, ordinary daylight and realistic textures. Context-only prevention: wooden balcony deck and damp corner from drip irrigation, no visible insect, no dramatic damaged wood. No text, labels, logos, watermark, collage or artificial appearance. No reference photograph copied.",
+    "sha256": "2035c19446010ab872a1aa049cc7f00c3d2d55faf5ac1e9b0562ddd7aed27732",
+    "path": "/images/articles/generated/guide-camponotus-carpenter-ant-prevent-2035c1944601.webp"
+  }
+}

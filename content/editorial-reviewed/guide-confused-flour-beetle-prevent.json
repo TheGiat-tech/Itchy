@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-confused-flour-beetle-prevent",
+  "draftSha256": "73724c913cdb142be4f17d7ec90c7d4809c29ddf3f0f60fd639916c48a3c61ab",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and Canada Grain Commission substantiate flour and dry-food infestation, identification limits, discarding infested food, cleaning crevices and separating stock in sealed containers; Israeli entomological conference proceedings confirm two Tribolium species in Israel.",
+    "sources": [
+      [
+        "נציבות התבואה הקנדית – חיפושית הקמח המבולבלת",
+        "https://www.canada.ca/en/grain-commission/services/grain-quality/manage-stored-grain/identify-insect/primary-insect-pests/confused-flour-beetle.html"
+      ],
+      [
+        "UC IPM – מזיקי מזווה",
+        "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/"
+      ],
+      [
+        "החברה האנטומולוגית בישראל – תקצירים 2022, עמ׳ 43",
+        "https://entomology.org.il/wp-content/uploads/2022/10/Israel-Entomological-Society-mtg-abstracts-2022_17_10_22.pdf#page=43"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Household pantry with clean closed jars and an adult inspecting a food-safe lid, a separate plain paper bag on the counter, and no visible insects or contaminated food contact.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Household pantry with clean closed jars and an adult inspecting a food-safe lid, a separate plain paper bag on the counter, and no visible insects or contaminated food contact.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "e767b28eac5f44d5198533de67ea0ce4b6735bf2b0ab4141b7434216b8b9e303"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original Itchy Israel article header, wide landscape 16:9 single authentic photographic scene. Wide realistic editorial photograph of an Israeli kitchen pantry, opaque and clear food-safe containers with secure lids arranged on a shelf, one unopened plain paper flour bag on the counter awaiting inspection, an adult hand checking a container rim over the counter. Natural kitchen lighting, plausible proportions, no mock branding, no text overlay, no pesticide. Visual story is separating and inspecting incoming dry groceries. Context only, no insect visible. Sealed storage jars, clean pantry and inspection of paper bag. No text, labels, logos, watermark, collage or artificial appearance. No reference photograph copied.",
+    "sha256": "e767b28eac5f44d5198533de67ea0ce4b6735bf2b0ab4141b7434216b8b9e303",
+    "path": "/images/articles/generated/guide-confused-flour-beetle-prevent-e767b28eac5f.webp"
+  }
+}

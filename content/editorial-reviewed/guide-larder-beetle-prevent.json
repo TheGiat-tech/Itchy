@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-larder-beetle-prevent",
+  "draftSha256": "116c681703c9645e634aa1321c0bd80dfe80ad7dfa109442c8e945675adb7515",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UMN and Penn State confirm the striped Dermestes adult, animal by-products and dead-insect food sources, wandering larvae and need to locate the source; Cuticula supplies local dermestid context.",
+    "sources": [
+      [
+        "אוניברסיטת מינסוטה – עורית המזווה",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/larder-beetles"
+      ],
+      [
+        "Penn State – עורית המזווה",
+        "https://extension.psu.edu/larder-beetle"
+      ],
+      [
+        "קוטיקולה – העוריות",
+        "https://www.cuticula.co.il/העוריות-חיפושיות-מזיקות-לרכוש/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult visually inspects the exterior of a closed service panel in a utility room; closed pet-food container above, vacuum nearby, no opening or unsafe handling. No visible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Adult visually inspects the exterior of a closed service panel in a utility room; closed pet-food container above, vacuum nearby, no opening or unsafe handling. No visible arthropod.",
+      "limitations": "Contextual prevention scene; no depicted specimen or claim of species identification.",
+      "imageSha256": "57b694ebda6d76dcfca15c68b387252985610e0fbc074b16b931dd0d18cfd224"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: original Itchy Israel article header, wide landscape 16:9 single authentic photographic scene. Photorealistic horizontal environmental editorial photograph in a compact Israeli utility room, a clean sealed dry pet-food container on a shelf, a vacuum-cleaned skirting area and a closed utility access panel nearby. One adult is visually checking the exterior of the panel without opening it or handling animals. Natural window light, believable home, no dead animals, no pesticide, no magnified insects, no written labels. Context only, no visible insect. Check closed access panel from outside; sealed pet food container. No text, labels, logos, watermark, collage or artificial appearance. No reference photograph copied.",
+    "sha256": "57b694ebda6d76dcfca15c68b387252985610e0fbc074b16b931dd0d18cfd224",
+    "path": "/images/articles/generated/guide-larder-beetle-prevent-57b694ebda6d.webp"
+  }
+}
