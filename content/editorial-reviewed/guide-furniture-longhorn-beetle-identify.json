@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-furniture-longhorn-beetle-identify",
+  "draftSha256": "314b232f57a158ad4da0bfb0b7b6294daa4e8528253fbef08c555e3744e7e5df",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "The Israeli Cerambycidae catalogue documents Stromatium unicolor and historical S. fulvum usage in Israel; UC IPM describes the relevance and limitations of exit-hole evidence.",
+    "sources": [
+      [
+        "קטלוג היקרוניתיים בישראל – Sama ואחרים",
+        "https://www.cerambycoidea.com/titles/samaalii2010.pdf#page=14"
+      ],
+      [
+        "אוניברסיטת קליפורניה – חיפושיות קודחות בעץ",
+        "https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Regenerated to correct original oversized beetle. Tawny long-bodied longhorn with two long slender antennae and jointed legs beside an exit hole and visible screw, realistically small relative to hinge.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Stromatium unicolor / fulvum (adult illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Stromatium_unicolor_20090722_6.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cerambycoidea.com/titles/samaalii2010.pdf#page=14",
+        "https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/"
+      ],
+      "observedFeatures": [
+        "Tawny elongated parallel wing covers",
+        "Rounded brown pronotum and exposed head",
+        "Paired long fine segmented antennae",
+        "Three near-side jointed legs",
+        "Size comparable to twice screw diameter"
+      ],
+      "findings": "Regenerated to correct original oversized beetle. Tawny long-bodied longhorn with two long slender antennae and jointed legs beside an exit hole and visible screw, realistically small relative to hinge.",
+      "limitations": "Detailed antenna segments and far legs are partly hidden. Screw and hinge indicate approximate scale; the constructed scene is not evidence of infestation.",
+      "imageSha256": "0447de4edcbf9ba17372e2c3757b2841dcebf6408c0a65c6869917f9589b3c1c"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create original photorealistic landscape editorial photograph of a normal older wooden doorway indoors. One real-looking adult Stromatium unicolor longhorn beetle, 18 mm BODY length, on wood next to a visible normal 8-mm diameter screw head and a round ~3-4 mm exit hole. It is about twice the diameter of the screw head and around one quarter the length of an ordinary metal 75 mm door hinge if visible. Keep beetle occupying only 7–10% image width, not gigantic on the door. Accurate light brown elongated rounded parallel-sided wing covers, subtle short pubescence, rounded pronotum, six legs, two fine segmented antennae around body length, no horns or spikes. Reference for morphology only. Natural scale and environmental context, no lettering.",
+    "sha256": "0447de4edcbf9ba17372e2c3757b2841dcebf6408c0a65c6869917f9589b3c1c",
+    "path": "/images/articles/generated/guide-furniture-longhorn-beetle-identify-0447de4edcbf.webp"
+  }
+}

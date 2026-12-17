@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-larder-beetle-identify",
+  "draftSha256": "24d3565f67d8054d02ec918cd0f3baf7efdd9392b404192a0ab3e4323cce0392",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Minnesota and Utah Extension confirm the roughly 6–9 mm dark adult with pale dotted elytral band, hairy larvae and dry animal-associated food sources.",
+    "sources": [
+      [
+        "אוניברסיטת מינסוטה – עורית המזווה",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/larder-beetles"
+      ],
+      [
+        "אוניברסיטת יוטה – עורית המזווה",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/larder-beetle"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Replacement shows a dark oval adult with cream-tawny spotted band, short clubbed antennae and fine jointed legs, smaller than loose kibble beside pet bowl.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "taxon": "Dermestes lardarius (adult illustration)",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Dermestes_lardarius.jpg"
+      ],
+      "scientificReferences": [
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/larder-beetles",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/larder-beetle"
+      ],
+      "observedFeatures": [
+        "Elongated dark oval wing covers",
+        "Tawny transverse anterior band",
+        "Dark spots within pale band",
+        "Short clubbed paired antennae",
+        "Body smaller than dry kibble pieces"
+      ],
+      "findings": "Replacement shows a dark oval adult with cream-tawny spotted band, short clubbed antennae and fine jointed legs, smaller than loose kibble beside pet bowl.",
+      "limitations": "The oblique angle hides some limbs, and the markings do not establish a real specimen identification; scale inferred from kibble.",
+      "imageSha256": "a951cffbcd51195b1ba8f704c27376bd88583af8a0063a6487795cfc59e9a2b8"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal editorial photograph of a pet feeding station with a stainless bowl and loose normal-sized 12–15 mm kibble pieces on floor. A SINGLE Dermestes lardarius adult about 8 mm body length (clearly SMALLER than any intact piece of kibble, about two-thirds its length), oval elongate dark wing cases, tawny pale band across anterior part with three black dots on each wing case, dark black rear half, dark pronotum, six slim legs and two short clubbed antennae. Compare original reference to morphology, but completely different pose/composition. Use close photographic view, with real perspective and bowl recognizable. Beetle 7–12% frame width, not oversized, no other animals, no labels or watermarks.",
+    "sha256": "a951cffbcd51195b1ba8f704c27376bd88583af8a0063a6487795cfc59e9a2b8",
+    "path": "/images/articles/generated/guide-larder-beetle-identify-a951cffbcd51.webp"
+  }
+}

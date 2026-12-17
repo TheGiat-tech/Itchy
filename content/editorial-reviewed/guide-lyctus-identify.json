@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-lyctus-identify",
+  "draftSha256": "763cc5c2800cd7f2264770832615be1b7ef9fd78dc820e92b452c64de6aa0f33",
+  "reviewedAt": "2026-12-17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM and Kentucky Entomology distinguish lyctid activity by small round exit holes in suitable hardwood and very fine flour-like frass; old holes alone do not prove current activity.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – חיפושיות קודחות בעץ",
+        "https://ipm.ucanr.edu/home-and-landscape/wood-boring-beetles-in-homes/"
+      ],
+      [
+        "אוניברסיטת קנטקי – חיפושיות אבקנית",
+        "https://entomology.mgcafe.uky.edu/ef616"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small round pinholes on exposed wooden furniture edge and a small pile of flour-like frass beneath, in room context. No visible arthropod.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "noVisibleArthropod": true,
+      "referenceImages": [],
+      "findings": "Small round pinholes on exposed wooden furniture edge and a small pile of flour-like frass beneath, in room context. No visible arthropod.",
+      "limitations": "Signs-only illustration; holes and frass do not prove active Lyctus infestation or establish a species.",
+      "imageSha256": "f2213a7ec880ff3ba54420b0268de03683e10476abeb1ad7d506e3c86bc39e4e"
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Original horizontal 16:9 editorial image for Itchy, Israeli public pest education website. Realistic horizontal interior editorial photograph at floor level next to a natural hardwood sideboard, showing a few tiny circular pinholes in the exposed unfinished inner wooden edge and a small pale flour-like pile of fine wood frass below. Soft side daylight reveals grain and dust texture, with the surrounding living room visible. Optional tiny slender brown beetle nearby only if anatomically reliable, no dramatic crumbling, no arrows or text. IMPORTANT: depict the inspection, warning signs, and prevention context only, with no visible insect or other arthropod anywhere. Avoid exaggerated holes or dust, realistic household setting and natural light. No legible text, brand markings or logos. Do not portray dangerous actions or imply confirmed infestation.",
+    "sha256": "f2213a7ec880ff3ba54420b0268de03683e10476abeb1ad7d506e3c86bc39e4e",
+    "path": "/images/articles/generated/guide-lyctus-identify-f2213a7ec880.webp"
+  }
+}
