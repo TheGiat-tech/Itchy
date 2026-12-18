@@ -10,3 +10,7 @@ The old daily publication workflow was paused on main. The original article coll
 - The Sunday schedule creates at most one seasonal article per week in Israel time after activation. If the text, research or image fails review, nothing is published. No stock-photo fallback. A generated illustration is explicitly identified as such.
 - AI scores and source metadata do not establish human expert verification. Review the first live samples and monitor failures. The workflow is intentionally fail-closed. No API call is made in PR validation.
 - Rollback: stop the workflow first, then revert the migration commit; the archive branch retains the original collection. Do not re-enable the old daily generator.
+
+
+### Final offline library (2026-12-18)
+The owner's final seven-image exception permits only the exact licensed documentary photos in the publication policy. These are locally hosted, individually attributed, and explicitly identified as documentary photographs. The remaining 143 seed images are generated illustrations; the normal weekly workflow still has no stock-photo fallback. All 150 reviews are required before the offline state is activated. Weekly automation consumes reviewed packages without calling a paid API.

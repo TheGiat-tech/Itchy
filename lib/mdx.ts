@@ -54,6 +54,13 @@ export function getAllPests(): Pest[] {
 export interface ArticleFrontmatter {
   editorialVersion?: number;
   imageSha256?: string;
+  imageProvider?: string;
+  imageCredit?: string;
+  imageSource?: string;
+  imageLicense?: string;
+  imageLicenseUrl?: string;
+  imageChanges?: string;
+  imageTaxon?: string;
   title?: string;
   titleHebrew?: string;
   subtitle?: string;
@@ -192,10 +199,10 @@ export function getPostImage(
   frontmatter: ArticleFrontmatter,
   slug?: string
 ): string {
-  // Editorial v2 must never fall back to a stock or remote photo.
+  // Editorial v2 admits only local reviewed generated or explicitly licensed assets.
   if (frontmatter.editorialVersion === 2) {
     const local = frontmatter.image?.trim();
-    return local && /^\/images\/articles\/generated\/[a-z0-9-]+\.(png|jpg|webp)$/.test(local) && fs.existsSync(path.join(process.cwd(), "public", local)) ? local : "";
+    return local && /^\/images\/articles\/(?:generated|licensed)\/[a-z0-9-]+\.(png|jpg|webp)$/.test(local) && fs.existsSync(path.join(process.cwd(), "public", local)) ? local : "";
   }
   // 0. Explicit imageOverride always takes priority.
   const override = frontmatter.imageOverride?.trim();

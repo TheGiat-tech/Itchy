@@ -2,26 +2,92 @@
   "schema": 1,
   "mode": "progressive-reviewed",
   "approvedAt": "2026-12-17",
-  "legacyImageHashes": {
-    "guide-american-cockroach-identify": "42e6b83a3ee8802f0ee542017a37ca7d467114cdc575bd01f5f3a5c082710a91",
-    "guide-asian-tiger-mosquito-identify": "e9f7382e8904a1ad92eca7d426b05a17a88249309aa0bd8406dd05cb5f742c43",
-    "guide-bed-bug-identify": "4eb8d907e8c59db28508dfb9d4dc191cf3f2241196d8dcb599b51dd8091a5929",
-    "guide-cat-flea-identify": "8ef0346e8b07a0a7ab0f5ee67653355e242306798bee25e8a81ad641842a1c0f",
-    "guide-drain-fly-identify": "41e2e8d02dc410b2ce9a7cc170b7b5302b30c5e8d9e70ef63d6e0be9505242f4",
-    "guide-fruit-fly-identify": "d75322d5f6410fc54b5c651b05f9cab3ef8895d48591cd09feafc263b365bb1b",
-    "guide-german-cockroach-identify": "d0d4a0b1a43fd1e610106d3c3962579df6db5f3cd858624596a1b0f54b3188b6",
-    "guide-german-cockroach-prevent": "fc756b1c99160a88fb8d7ac1dfa051a1bccabf5912f5334940f081983b882434",
-    "guide-house-ants-identify": "5f9270bdd346ae06d5ec81cacce65515b02160f6fcc6af8e32468fee964f5d95",
-    "guide-house-ants-prevent": "f61cc9e649011997c4a2bb78c9d3247995daa1e6251e57655c511b53212e078d",
-    "guide-house-mouse-identify": "0e5badfa2e54cdd29c7fc2bc8d4742b03b148bfcf7c28d4b3042506b9ee4bd2c",
-    "guide-indian-meal-moth-identify": "aeaacd2a0f9fa50d50a68fe6a587f0b97398ccb75c8257047c22fc984903dff1",
-    "guide-little-fire-ant-identify": "0d17add5db65048f4aff20e18030f4823d1c8f628ecfc7e9c80ede8cadca58e2",
-    "guide-norway-rat-identify": "5231f719798ce08011fc5b3e892580ba4c41dc9ec7ec372e197dd4ad43d70d4f",
-    "guide-rice-weevil-identify": "96cf3323f83ed77cfa6c9d295d1e9d83b69f9ff4a2d80fe7d0d63e639aa70bfa",
-    "guide-roof-rat-identify": "7cb7e423e91b579fa3dbf1a557118d0fb10503efc1933e45bd2c1e73979671d8",
-    "guide-silverfish-identify": "52123c31630ad4effe475d53c143334f326b9741cdf5a8c8320917e040ef5efe",
-    "guide-termites-identify": "680388a2fbdced2e1ae7f372687d87db1c1a7539c0ea3074ea59985599234573"
+  "legacyImageHashes": {},
+  "legacyScope": "Closed on 2026-12-18: every seed guide has a strict, hash-bound review; no legacy exceptions remain.",
+  "weeklyRequiresCompleteMorphology": true,
+  "licensedImageApprovals": {
+    "guide-bed-bug-identify": {
+      "sha256": "a6074e8947857ed554f416b651f4e5bfbba7bb0860568d2780a911d70595d59e",
+      "originalSha256": "0a0214c9ed5062f61cc11c4b8a56a860d7ed7f4118efe3f3af993bd80e33c0ba",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_bed_bug,_Cimex_lectularius.jpg",
+      "author": "Piotr Naskrecki; CDC/Harvard University, Dr. Gary Alpert, Dr. Harold Harlan, Richard Pollack",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Cimex lectularius",
+      "sourceNote": "CDC PHIL 9820; courtesy credit requested.",
+      "approvedAt": "2026-12-18"
+    },
+    "guide-drain-fly-identify": {
+      "sha256": "3f085a79468d35b01e9909af5f46dcc82eab403ec7742001717387e41e32d4cf",
+      "originalSha256": "375c5808b2fa3225044e99a04af18b2a6c4dad0518448d6456b8ecdd710d6559",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clogmia_albipunctata.jpg",
+      "author": "Mvuijlst (Michel Vuijlsteke)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Clogmia albipunctata",
+      "approvedAt": "2026-12-18"
+    },
+    "guide-fruit-fly-identify": {
+      "sha256": "eb48c29932681e2e7e5bd1eba60b3634f6f2f4f05ae6e590a38c62f4f4d2cb2a",
+      "originalSha256": "2a66a100d8405cc95d2c17474a8a55ade755e5580a5d47f6863dc22342cdf05b",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_side_(aka).jpg",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Drosophila melanogaster",
+      "approvedAt": "2026-12-18"
+    },
+    "guide-house-ants-identify": {
+      "sha256": "a94bf9c3203971d6a6ace5dc4f476ce8b6f692ab692baf41b1934f8e1aa7af21",
+      "originalSha256": "22a1a1dd824fde38d9f4e0eda3d838032a61be6f7fdb7d12589a76a022e01dcc",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%90%D7%99%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA_%D7%A2%D7%9C_%D7%A4%D7%A8%D7%97_%D7%91%D7%96%D7%99%D7%9C%D7%99%D7%A7%D7%95%D7%9D.jpg",
+      "author": "Ohadzad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Tapinoma israele",
+      "sourceNote": "Depicts one local species, not all house ants.",
+      "approvedAt": "2026-12-18"
+    },
+    "guide-little-fire-ant-identify": {
+      "sha256": "519e3023436e0c898f2344a453c1911b62640161174cbe8a0fa3439e7010e5a7",
+      "originalSha256": "c63842fa957f8c84d8ac512b30dca661482a96c016b311064f9b8d4b448d2ed0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasmannia.jpg",
+      "author": "Plegadis",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Wasmannia auropunctata",
+      "sourceNote": "Photographed on human skin at Tel Aviv University, Israel.",
+      "approvedAt": "2026-12-18"
+    },
+    "guide-rice-weevil-identify": {
+      "sha256": "4f43cafaa4c14004f63cfe3e95019851b9b79ba5b257f68c7fd38e1c2575d1b0",
+      "originalSha256": "fd873544a7cc2d15508e4af13a7ec6b88c086bb62c07d855674282dee2cfd67a",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2754_Rice_Weevil_Sitophilus_oryzae.jpg",
+      "author": "CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Sitophilus oryzae",
+      "sourceNote": "CSIRO ScienceImage 2754.",
+      "approvedAt": "2026-12-18"
+    },
+    "guide-silverfish-identify": {
+      "sha256": "45ea50cd3531f67239f436f3a5d0ad01675aabcd5a00ad34a014d1abbc4a539e",
+      "originalSha256": "43c5ff9f24c64f0169bba6e45571a043ec860ffb97f031d128bf46a5cb23e7ca",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LepismaSaccharina.jpg",
+      "author": "Christian Fischer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+      "taxon": "Lepisma saccharinum",
+      "sourceNote": "Indoor wall in Lower Saxony, Germany.",
+      "approvedAt": "2026-12-18"
+    }
   },
-  "legacyScope": "Exactly the 18 previously text- and visually-reviewed images already present at the owner-authorized initial release. Not morphology-certified; no new exemption. Any replacement or new article requires the strict gate.",
-  "weeklyRequiresCompleteMorphology": true
+  "licensedScope": "Owner approved seven exact named source photos on 2026-12-18 after reviewing them; commercial reuse with mandatory attribution and license links. No new stock or remote fallback; no weekly exception. The seven photo approvals bind both source-file and published WebP SHA-256."
 }

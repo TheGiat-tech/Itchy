@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-bed-bug-identify",
-  "draftSha256": "84c1d7fcfd6a89969e9e7785409a6dd779d7db88686154630d1f9a1d033e8dd0",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "2c7852fd0ee0e25c872c53cf52dea22df6f5482b9530339e71098023ff7bb972",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -26,19 +26,49 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "Direct inspection shows a bedroom mattress seam gently uncovered and checked with a flashlight, with tiny plausible reddish-brown specks near the seam. No skin lesions, chemicals or watermarks; the illustration cannot establish infestation.",
+    "findings": "A genuine CDC specimen photograph shows the flattening and segmented brown abdomen, six articulated legs with far-side overlap, paired antennae and piercing feeding apparatus in context.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
-      "originalGeneration": true
+      "originalGeneration": false,
+      "ownerApprovedLicensedPhoto": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "a6074e8947857ed554f416b651f4e5bfbba7bb0860568d2780a911d70595d59e",
+      "taxon": "Cimex lectularius",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Adult_bed_bug,_Cimex_lectularius.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.cdc.gov/bed-bugs/about/"
+      ],
+      "findings": "A genuine CDC specimen photograph shows the flattening and segmented brown abdomen, six articulated legs with far-side overlap, paired antennae and piercing feeding apparatus in context.",
+      "limitations": "Some overlapping legs and mouthpart details are not independently resolved; this single photograph does not prove any household infestation.",
+      "observedFeatures": [
+        "Flattened reddish brown wingless body",
+        "Segmented abdominal plates",
+        "Jointed legs on thorax",
+        "Antennae projecting from head",
+        "Feeding on human skin"
+      ]
     }
   },
   "image": {
-    "provider": "chatgpt-imagegen",
-    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Horizontal editorial photograph of a normal Israeli bedroom with light bedding, the mattress corner and upholstered headboard visible. An adult holds a small flashlight directed toward the mattress seam, which contains a few discreet dark specks and a single plausible tiny flat reddish-brown bed bug. The image should demonstrate environmental inspection, not diagnose stains or show an exaggerated infestation. Realistic five-millimeter insect scale, calm natural morning light, no skin close-up, no text, no chemical containers. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
-    "sha256": "4eb8d907e8c59db28508dfb9d4dc191cf3f2241196d8dcb599b51dd8091a5929",
-    "path": "/images/articles/generated/guide-bed-bug-identify-4eb8d907e8c5.webp"
+    "provider": "licensed-photograph",
+    "path": "/images/articles/licensed/guide-bed-bug-identify-a6074e894785.webp",
+    "sha256": "a6074e8947857ed554f416b651f4e5bfbba7bb0860568d2780a911d70595d59e",
+    "originalSha256": "0a0214c9ed5062f61cc11c4b8a56a860d7ed7f4118efe3f3af993bd80e33c0ba",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_bed_bug,_Cimex_lectularius.jpg",
+    "author": "Piotr Naskrecki; CDC/Harvard University, Dr. Gary Alpert, Dr. Harold Harlan, Richard Pollack",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+    "taxon": "Cimex lectularius",
+    "sourceNote": "CDC PHIL 9820; courtesy credit requested."
   }
 }

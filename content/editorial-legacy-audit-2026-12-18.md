@@ -27,3 +27,8 @@ All 18 previously allowlisted WebP files were re-opened at native resolution wit
 - `guide-termites-identify`: Shed wings and a mud-like trail are depicted; wing dimensions and shape relative to the sill are uncertain. Require a credible signs-only replacement or properly scaled evidence.
 
 The previous exact-hash publication exemptions are unchanged, and none of the pending images is counted as morphology-certified. Weekly publication remains gated on complete strict review of 150/150 images. The final 10 newly prepared articles and their unique image records are staged in the PR.
+
+
+## Resolution — 2026-12-18
+
+All 11 holds above have been replaced, individually reviewed and bound to new image SHA-256 values. The Asian tiger mosquito illustration was compared with the named Wikimedia reference and ECDC. The termite signs-only, German-cockroach prevention and house-ant prevention scenes depict no visible arthropod. For bed bug, drain fly, fruit fly, Israeli ant, little fire ant, rice weevil and silverfish, the owner explicitly approved genuine commercially reusable documentary photographs (the latter two requested replacements were reviewed and approved). The article titles for fruit flies now include דרוזופילה. Exact source and license evidence and source-file hashes are in the publication policy; published credit is displayed under each licensed photograph, and the image disclosure distinguishes photography from generated illustrations. All 150 images now pass the recorded review gate; seven are licensed, 143 are generated. No automatic photo fallback or paid generation authorized. These are visual reviews with documented limitations, not authenticated identification specimens or expert field determinations.

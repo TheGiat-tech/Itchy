@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-rice-weevil-identify",
-  "draftSha256": "3caffa6f48d059462bce51e5d0cd64e42df9c561089600e82bf8a510dbbe720a",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "e92337a86f7a56f4e76dc02d96d2c6b04a8260ac3849a9df529d264b55ca2ed2",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -26,19 +26,49 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "Initial draft rejected for size and unclear markings; replacement inspected in crop: tiny brown snouted beetle with mottled wing covers on grains of long rice, appreciably shorter than a grain, plausible scale and morphology; no exact species-diagnostic claim.",
+    "findings": "CSIRO colour macro of grain weevils documented as Sitophilus oryzae. Small dark beetles against grain, projecting rostrum, compact body and elytra, articulated legs visible.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
-      "originalGeneration": true
+      "originalGeneration": false,
+      "ownerApprovedLicensedPhoto": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "4f43cafaa4c14004f63cfe3e95019851b9b79ba5b257f68c7fd38e1c2575d1b0",
+      "taxon": "Sitophilus oryzae",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2754_Rice_Weevil_Sitophilus_oryzae.jpg"
+      ],
+      "scientificReferences": [
+        "https://extension.umaine.edu/home-and-garden-ipm/fact-sheets/common-name-listing/rice-weevil/"
+      ],
+      "findings": "CSIRO colour macro of grain weevils documented as Sitophilus oryzae. Small dark beetles against grain, projecting rostrum, compact body and elytra, articulated legs visible.",
+      "limitations": "Source labels rice weevil; the view cannot independently distinguish every similar Sitophilus species or resolve all antenna and leg details. Grain type is not asserted.",
+      "observedFeatures": [
+        "Elongate projecting rostrum",
+        "Compact dark beetle body",
+        "Elytra on dorsal abdomen",
+        "Jointed legs on thorax",
+        "Small size compared with cereal grain"
+      ]
     }
   },
   "image": {
-    "provider": "chatgpt-imagegen",
-    "prompt": "Original 16:9 photorealistic editorial photograph in a normal apartment kitchen with a white dish of dry uncooked long-grain rice, unbranded open bag and pantry visible. One tiny adult rice weevil (Sitophilus oryzae) on the rice, only 2.5–3.5 mm long including rostrum, approximately HALF the length of a 6-7mm rice grain; natural small scale, elongated slender snout with elbowed antennae, dark reddish brown hard wing covers with four subtle reddish-orange spots, six legs. Show the unmistakable rice context, not an enlarged macro; no labels, words, logos or pesticides. Natural daylight.",
-    "sha256": "96cf3323f83ed77cfa6c9d295d1e9d83b69f9ff4a2d80fe7d0d63e639aa70bfa",
-    "path": "/images/articles/generated/guide-rice-weevil-identify-96cf3323f83e.webp"
+    "provider": "licensed-photograph",
+    "path": "/images/articles/licensed/guide-rice-weevil-identify-4f43cafaa4c1.webp",
+    "sha256": "4f43cafaa4c14004f63cfe3e95019851b9b79ba5b257f68c7fd38e1c2575d1b0",
+    "originalSha256": "fd873544a7cc2d15508e4af13a7ec6b88c086bb62c07d855674282dee2cfd67a",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2754_Rice_Weevil_Sitophilus_oryzae.jpg",
+    "author": "CSIRO",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+    "taxon": "Sitophilus oryzae",
+    "sourceNote": "CSIRO ScienceImage 2754."
   }
 }
