@@ -33,6 +33,29 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Mus_musculus.jpg",
+        "https://commons.wikimedia.org/wiki/File:House_mouse_(Mus_musculus)_2808.jpg"
+      ],
+      "findings": "At native scale and enlarged, the grey-brown small rodent has a tapered muzzle, whiskers, prominent rounded ears, black eye, small pink feet and a narrow tail. The animal is proportioned plausibly against the pantry pipe fitting. Both named Commons references and UC IPM were compared.",
+      "limitations": "Tail length is perspective-dependent; far-side feet overlap. A juvenile rat cannot be excluded by an illustration alone.",
+      "imageSha256": "0e5badfa2e54cdd29c7fc2bc8d4742b03b148bfcf7c28d4b3042506b9ee4bd2c",
+      "taxon": "Mus musculus",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/house-mouse/"
+      ],
+      "observedFeatures": [
+        "Small grey-brown furred body",
+        "Tapered muzzle with whiskers",
+        "Prominent rounded ears",
+        "Small black eye and pink feet",
+        "Single slender tapering tail"
+      ]
     }
   },
   "image": {

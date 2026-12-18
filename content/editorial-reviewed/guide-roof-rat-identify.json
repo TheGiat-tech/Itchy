@@ -33,6 +33,28 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:House_Rat_David_Raju.jpg"
+      ],
+      "findings": "At native scale and enlarged crop the rodent shows an elongated body, tapered muzzle, relatively prominent thin ears, slender limbs and a long tapering tail. The photographed black rat and UC IPM description support these features; roof beam gives plausible climbing context.",
+      "limitations": "Tail tip is partly hidden by a storage box, so exact length ratio and species identity are not determinable. No anatomical certainty is claimed.",
+      "imageSha256": "7cb7e423e91b579fa3dbf1a557118d0fb10503efc1933e45bd2c1e73979671d8",
+      "taxon": "Rattus rattus",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/rats/"
+      ],
+      "observedFeatures": [
+        "Elongated relatively slender body",
+        "Tapered pointed muzzle",
+        "Prominent rounded ears",
+        "Long bare tapering tail",
+        "Visible small pink feet"
+      ]
     }
   },
   "image": {

@@ -33,6 +33,28 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Blattella_germanica_1236168.jpg"
+      ],
+      "findings": "The enlarged native image shows a tan flattened cockroach with paired longitudinal dark pronotal marks, long antennae, folded wings and jointed legs. Comparison against the adult reference and UC IPM supports the intended appearance; coffee machine gives domestic context.",
+      "limitations": "Oblique view and limited pixel detail obscure some far-side legs, mouthparts and portions of the second stripe; this does not establish a specimen identification.",
+      "imageSha256": "d0d4a0b1a43fd1e610106d3c3962579df6db5f3cd858624596a1b0f54b3188b6",
+      "taxon": "Blattella germanica",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      "observedFeatures": [
+        "Tan flattened adult body",
+        "Dark parallel pronotal markings",
+        "Pair of long antennae",
+        "Elongated overlapping light-brown wings",
+        "Visible jointed thoracic legs"
+      ]
     }
   },
   "image": {
