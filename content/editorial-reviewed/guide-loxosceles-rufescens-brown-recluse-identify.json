@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-loxosceles-rufescens-brown-recluse-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "2f8aca105448760a9df34753959ae7948b22bf35b0909d419722b2eb921b77ac",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Loxosceles rufescens is a Mediterranean species distinct from L. reclusa. Peer-reviewed medical review documents the difficulty verifying bites; Ichilov confirms Israeli clinical importance and need for professional evaluation.",
+    "sources": [
+      [
+        "איכילוב – נשיכות עכבישים",
+        "https://www.tasmc.org.il/health/dermatology/spiders-ahead/"
+      ],
+      [
+        "מחקר – Loxosceles rufescens ונשיכות",
+        "https://pubmed.ncbi.nlm.nih.gov/28408204/"
+      ],
+      [
+        "מוזיאון הטבע ברן – Loxosceles rufescens",
+        "https://www.araneae.nmbe.ch/data/1502"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small brown spider in storage room beside complete screw head, eight slender uniformly colored legs, oval tawny abdomen and understated cephalothorax. No enlarged violin marking or injury.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Loxosceles_rufescens_female_1.png"
+      ],
+      "findings": "Small brown spider in storage room beside complete screw head, eight slender uniformly colored legs, oval tawny abdomen and understated cephalothorax. No enlarged violin marking or injury.",
+      "limitations": "Six-eye arrangement cannot be resolved at this scale. Relative size plausible, not measured. Generated image not a diagnostic specimen.",
+      "imageSha256": "7f818faf57fc809bd7296b128b6860bbc35e3592ccc581c066bbd77b954655c7",
+      "taxon": "Loxosceles rufescens",
+      "scientificReferences": [
+        "https://www.tasmc.org.il/health/dermatology/spiders-ahead/",
+        "https://pubmed.ncbi.nlm.nih.gov/28408204/",
+        "https://www.araneae.nmbe.ch/data/1502"
+      ],
+      "observedFeatures": [
+        "Eight thin jointed legs in four pairs",
+        "Unbanded tawny brown legs",
+        "Plain oval light-brown abdomen",
+        "Darker brown cephalothorax",
+        "Small paired pedipalps anteriorly"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate original editorial photo in quiet Israeli utility storage room. Supplied genuine Loxosceles rufescens specimen is ONLY anatomical reference. ONE small Mediterranean recluse spider on pale wall beside folded cardboard box edge and clearly visible ordinary small 5 mm screw head in the same plane, spider body 7–10 mm, span about 2–3 cm, not giant. Eight long slender relatively smooth unbanded tan-brown legs in four pairs attached to cephalothorax, two small pedipalps, plain oval tawny abdomen, subtle non-exaggerated dark mark on cephalothorax only; do not add extra eyes or prominent hair; don't invent explicit eye count at this scale. No web enclosing it, no bite or handling, natural indoor daylight, contextual horizontal composition, no text or watermark.",
+    "sha256": "7f818faf57fc809bd7296b128b6860bbc35e3592ccc581c066bbd77b954655c7",
+    "path": "/images/articles/generated/guide-loxosceles-rufescens-brown-recluse-identify-7f818faf57fc.webp"
+  }
+}

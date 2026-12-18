@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-loxosceles-rufescens-brown-recluse-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "9b7b46076be043afc34fc184d99068408ead90d82661d808c734e17ada9baa29",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Ichilov and medical literature support medical evaluation of suspected bites and the importance of differentiating unverified accusations. Reduce accidental contact in storage, wear appropriate protection and avoid reaching blindly.",
+    "sources": [
+      [
+        "איכילוב – נשיכות עכבישים",
+        "https://www.tasmc.org.il/health/dermatology/spiders-ahead/"
+      ],
+      [
+        "מחקר – Loxosceles rufescens ונשיכות",
+        "https://pubmed.ncbi.nlm.nih.gov/28408204/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Safe visual inspection of orderly shelves and closed boxes with flashlight, adult remains outside cupboard. No arthropod; horizontal crop retains core action.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Safe visual inspection of orderly shelves and closed boxes with flashlight, adult remains outside cupboard. No arthropod; horizontal crop retains core action.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "dacf36811861fe52c4a200aa5388026100e8157d5f82d87ac6b3ce6a5fef60e8",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic landscape editorial image of a modest Israeli utility cupboard with orderly closed shoe storage and clean sealed cardboard boxes on raised shelves, flashlight held by adult standing at a safe distance inspecting exposed area without inserting hands into dark gaps. Natural everyday interior light, authentic home details, no visible spider, no injury or chemical treatment, no writing, logos or watermark.",
+    "sha256": "dacf36811861fe52c4a200aa5388026100e8157d5f82d87ac6b3ce6a5fef60e8",
+    "path": "/images/articles/generated/guide-loxosceles-rufescens-brown-recluse-prevent-dacf36811861.webp"
+  }
+}

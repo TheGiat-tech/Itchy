@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-jumping-spider-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "9c7993a016a9bdd8acd2d2d7c7d7dcb932b3ab58b4758032068b911b5f3d6eb3",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli checklist documents rich Salticidae diversity. Utah State Extension confirms compact appearance and prominent anterior eyes, active predatory behavior and window habitat.",
+    "sources": [
+      [
+        "רשימת עכבישי ישראל",
+        "https://pubmed.ncbi.nlm.nih.gov/26146703/"
+      ],
+      [
+        "אוניברסיטת יוטה – קפצניים",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/jumping-spiders"
+      ],
+      [
+        "אוניברסיטת יוטה – פרוקי רגליים נפוצים",
+        "https://extension.usu.edu/planthealth/uppdl/top-20-arachnids"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Compact mottled gray jumping spider with paired prominent forward principal eyes, smaller lateral eyes, jointed legs and two pedipalps beside complete screw head and aluminum frame.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Menemerus_semilimbatus.jpg"
+      ],
+      "findings": "Compact mottled gray jumping spider with paired prominent forward principal eyes, smaller lateral eyes, jointed legs and two pedipalps beside complete screw head and aluminum frame.",
+      "limitations": "Some far-side leg origins are occluded by body; species-specific diagnostic details not resolvable. Scale relative to screw, not measured.",
+      "imageSha256": "267e2e83ae96126bcd03e49240eb7275bd62e1d28e2e289a995b657e9df77f83",
+      "taxon": "Salticidae (Menemerus-like)",
+      "scientificReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/26146703/",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/jumping-spiders",
+        "https://extension.usu.edu/planthealth/uppdl/top-20-arachnids"
+      ],
+      "observedFeatures": [
+        "Two large forward-facing principal eyes",
+        "Smaller lateral eyes",
+        "Compact mottled dark gray hairy body",
+        "Short robust jointed walking legs",
+        "Two small anterior pedipalps"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal macro editorial image on sunny Israeli apartment windowsill, depicting a single tiny jumping spider of the genus Menemerus, with real Menemerus photograph used strictly for anatomy. Natural 5–8 mm body about equal to a complete ordinary 6 mm screw head clearly visible beside it in same plane, never gigantic; body compact gray mottled with pale hairs and dark facial markings, two large forward-facing glossy principal eyes and smaller lateral eyes, exactly eight jointed walking legs in four pairs and two small pedipalps, distinct head region and oval abdomen, no extra antennae or mandibles. Slight front three-quarter angle, ordinary aluminum frame and green plant outdoors blurred in background, gentle natural light, no text, watermark or handling.",
+    "sha256": "267e2e83ae96126bcd03e49240eb7275bd62e1d28e2e289a995b657e9df77f83",
+    "path": "/images/articles/generated/guide-jumping-spider-identify-267e2e83ae96.webp"
+  }
+}

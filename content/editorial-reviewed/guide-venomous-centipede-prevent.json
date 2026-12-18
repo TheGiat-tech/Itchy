@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-venomous-centipede-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "6d2490b82240d22ec335a58e3972d8d65b03ceeb7dc038fce0b30107ab59642c",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Poison Control notes that centipedes seek dark damp hiding places, advises protective hands and feet, illumination and reducing nearby woodpiles/clutter. MedlinePlus advises against handling.",
+    "sources": [
+      [
+        "מרכז הרעלות – נשיכת נדל ומניעה",
+        "https://www.poison.org/articles/are-centipede-stings-harmful-191"
+      ],
+      [
+        "MedlinePlus – נשיכת נדל",
+        "https://www.medlineplus.gov/ency/article/002842.htm"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult preparing for garden work with gloves and closed boots beside orderly raised bed and clear path, no animal or handling.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Adult preparing for garden work with gloves and closed boots beside orderly raised bed and clear path, no animal or handling.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "0a64fa779498785114b402bf68df7f998a061b460b48aec1fbc22beb8eaea563",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic landscape editorial photo in a Mediterranean Israeli garden, adult in sturdy closed-toe work boots and gloves preparing to garden, tidy raised planter, gardening tools stored off soil, neat path and no scattered boards. No visible centipede or other arthropod, no hands beneath stone or hazardous action. Natural daylight, original realistic setting and proportions, no chemical products, letters, logos, watermark or collage.",
+    "sha256": "0a64fa779498785114b402bf68df7f998a061b460b48aec1fbc22beb8eaea563",
+    "path": "/images/articles/generated/guide-venomous-centipede-prevent-0a64fa779498.webp"
+  }
+}

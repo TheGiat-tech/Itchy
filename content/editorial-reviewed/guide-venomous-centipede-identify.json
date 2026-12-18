@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-venomous-centipede-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "e4700aea4f2609f3aca56c9c7257e7c338eb796b404a8c49885483d9041b4ff7",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Centipedes have a flattened segmented trunk with one pair of legs per leg-bearing segment; Israeli Scolopendra occurrence recorded. MedlinePlus and Poison Control confirm painful bites and appropriate hygiene, avoidance and emergency escalation for severe allergic symptoms.",
+    "sources": [
+      [
+        "האוניברסיטה העברית – Haasiana, רבנדל",
+        "https://openscholar.huji.ac.il/sites/default/files/nnhc/files/haasiana_6_2012.pdf"
+      ],
+      [
+        "מרכז הרעלות – נשיכת נדל",
+        "https://www.poison.org/articles/are-centipede-stings-harmful-191"
+      ],
+      [
+        "MedlinePlus – נשיכת נדל",
+        "https://www.medlineplus.gov/ency/article/002842.htm"
+      ],
+      [
+        "Missouri Department of Conservation – מבנה נדלים",
+        "https://mdc.mo.gov/discover-nature/field-guide/centipedes"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Flattened banded trunk, dark head, paired reddish antennae, single pair of yellow walking legs per visible leg-bearing segment; rear body naturally concealed under limestone. Initial full-body candidate rejected due to uncertain total segment count.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Scolopendra_cingulata_-_D7-08-229.jpg"
+      ],
+      "findings": "Flattened banded trunk, dark head, paired reddish antennae, single pair of yellow walking legs per visible leg-bearing segment; rear body naturally concealed under limestone. Initial full-body candidate rejected due to uncertain total segment count.",
+      "limitations": "Posterior body is concealed, so total pairs and terminal leg morphology cannot be independently counted. Exact species is not established by generated illustration.",
+      "imageSha256": "9d174e7609dd0e353955f6d768c3ba993f099fe6303d5c05db01246df5e28455",
+      "taxon": "Scolopendra cingulata-like Scolopendromorpha",
+      "scientificReferences": [
+        "https://openscholar.huji.ac.il/sites/default/files/nnhc/files/haasiana_6_2012.pdf",
+        "https://www.poison.org/articles/are-centipede-stings-harmful-191",
+        "https://www.medlineplus.gov/ency/article/002842.htm",
+        "https://mdc.mo.gov/discover-nature/field-guide/centipedes"
+      ],
+      "observedFeatures": [
+        "Flattened tan and brown segmented trunk",
+        "Dark narrow bands between dorsal plates",
+        "Single pair of yellow lateral legs on visible segments",
+        "Dark head with two segmented reddish antennae",
+        "Natural position partly beneath rock"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal editorial photograph of a Mediterranean banded centipede Scolopendra cingulata naturally emerging from a narrow gap beneath a large limestone rock in an Israeli garden. Use the real reference photo only for species morphology. Show the head and about the first nine to twelve consecutive flattened trunk segments, the rest of its body and tail naturally hidden under the rock, not amputated; no person lifting the rock. Visible front body about 4–6 cm beside fallen small leaf. Exactly one pair of thin yellowish walking legs emerging laterally from each visible leg-bearing segment, distinct flattened overlapping tan-brown dorsal plates with fine dark bands, two reddish antennae arising naturally from dark brown head. No duplicate legs per segment, no additional appendages or antennae, not a millipede. Real soil, pebbles and leaves provide familiar scale. Moderate distance, garden setting visible, daylight, no text or watermark.",
+    "sha256": "9d174e7609dd0e353955f6d768c3ba993f099fe6303d5c05db01246df5e28455",
+    "path": "/images/articles/generated/guide-venomous-centipede-identify-9d174e7609dd.webp"
+  }
+}
