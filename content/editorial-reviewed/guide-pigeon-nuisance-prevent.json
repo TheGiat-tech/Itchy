@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-pigeon-nuisance-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "84d2ea088b85a3a2fccccab553b9eb6b41febf624415209fba2515e2454eebda",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו מניעה באמצעות מחסום פיזי, צורך במניעת לכידת ציפורים ובתחזוקה, וניקוי בטוח בלי ליצור אבק.",
+    "sources": [
+      [
+        "Cornell Lab — Rock pigeon identification",
+        "https://www.allaboutbirds.org/guide/Rock_Pigeon/id"
+      ],
+      [
+        "NYC Health — pigeon-related diseases and cleaning",
+        "https://www.nyc.gov/site/doh/health/health-topics/pigeon.page"
+      ],
+      [
+        "CDC — reducing histoplasmosis risk",
+        "https://www.cdc.gov/histoplasmosis/prevention/"
+      ],
+      [
+        "Cornell IPM — bird exclusion",
+        "https://cals.cornell.edu/integrated-pest-management/outreach-education/ipm-areas/community-ipm/pest-exclusion"
+      ],
+      [
+        "RSPCA — humane deterrence and net maintenance",
+        "https://education.rspca.org.uk/en/web/rspca/adviceandwelfare/wildlife/birds/pigeons/garden"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "A taut exclusion mesh across utility-balcony opening, ventilated AC unit and laundry rack; no animal visible and no worker at height. Installation is illustrative, not an engineering specification.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "A taut exclusion mesh across utility-balcony opening, ventilated AC unit and laundry rack; no animal visible and no worker at height. Installation is illustrative, not an engineering specification.",
+      "limitations": "Context-only preventive illustration, no animal is visible, no anatomical or species identification claimed.",
+      "imageSha256": "3bea97f68d39773db09be9293cc1bcce30e5cb86a87d807c343dfe1a0bcd6251",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: Itchy prevention guide. From inside an Israeli apartment's utility balcony at daytime: show professionally fitted taut pigeon exclusion net securely fastened at its entire perimeter to rigid posts across the exterior opening, geometrically consistent square net openings. AC outdoor condenser is safely ventilated and clear of obstructions, ordinary drying rack nearby, no birds or nests trapped. Show the whole opening, not a close-up. No worker at risk of falling. Horizontal 16:9 natural photorealistic editorial image, authentic modest Israeli residential setting, natural scale and convincing materials, no text, logo, watermark, collage, or chemicals. No visible animal or arthropod whatsoever; focus on environmental prevention only.",
+    "sha256": "3bea97f68d39773db09be9293cc1bcce30e5cb86a87d807c343dfe1a0bcd6251",
+    "path": "/images/articles/generated/guide-pigeon-nuisance-prevent-3bea97f68d39.webp"
+  }
+}

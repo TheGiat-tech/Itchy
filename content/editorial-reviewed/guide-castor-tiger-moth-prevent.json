@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-castor-tiger-moth-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "ed79107f73125d25c07262e3855e7ef65c3a3ac073d7d519ef4c83e8d51ca49d",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו הנחיות המשרד לגבי צורך בטיפול נקודתי בלבד במטרד, הימנעות ממגע עם זחלים ושמירת הפרדה בטוחה מהצמחייה.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה — דובון הקיקיון",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterIndex=12"
+      ],
+      [
+        "Müller et al. — description of early stages of Olepa schleini",
+        "https://www.zobodat.at/pdf/MittMuenchEntGes_095_0011-0018.pdf"
+      ],
+      [
+        "Müller et al. — distribution and ecology of Olepa schleini",
+        "https://www.zobodat.at/pdf/MittMuenchEntGes_095_0019-0029.pdf"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Recognizable large palmate castor foliage beyond railing, clean walkway and closed fitted screen, representing separation from larval habitat without showing any caterpillar.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Recognizable large palmate castor foliage beyond railing, clean walkway and closed fitted screen, representing separation from larval habitat without showing any caterpillar.",
+      "limitations": "Context-only preventive illustration, no animal is visible, no anatomical or species identification claimed.",
+      "imageSha256": "969f5b394ff2f7b57a1db0a5bc94c93a850325cbe21bf2a45c027cbb436fb731",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: Itchy prevention guide. Israeli ground floor terrace with a neat safe walkway and closed well-fitted fine insect mesh screen in the sliding door. Outside the low fence grows a recognizable castor oil plant Ricinus communis, large glossy palmately lobed star-shaped leaves with pointed serrated lobes emerging from central petiole. Keep the plant beyond the fence. No touching, no caterpillars visible, no dramatic infestation. Horizontal 16:9 natural photorealistic editorial image, authentic modest Israeli residential setting, natural scale and convincing materials, no text, logo, watermark, collage, or chemicals. No visible animal or arthropod whatsoever; focus on environmental prevention only.",
+    "sha256": "969f5b394ff2f7b57a1db0a5bc94c93a850325cbe21bf2a45c027cbb436fb731",
+    "path": "/images/articles/generated/guide-castor-tiger-moth-prevent-969f5b394ff2.webp"
+  }
+}

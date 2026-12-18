@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-pigeon-nuisance-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "1dd22617eae79e4592119a3f320b31981ac375d612f697d7b739ba8530be154e",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו זיהוי יונת הבית, הסיכון בדרך כלל הנמוך בכתם מקומי לעומת הצטברות לשלשת, והזהירות בחשיפה לאבק ולמדוכאי חיסון.",
+    "sources": [
+      [
+        "Cornell Lab — Rock pigeon identification",
+        "https://www.allaboutbirds.org/guide/Rock_Pigeon/id"
+      ],
+      [
+        "NYC Health — pigeon-related diseases and cleaning",
+        "https://www.nyc.gov/site/doh/health/health-topics/pigeon.page"
+      ],
+      [
+        "CDC — reducing histoplasmosis risk",
+        "https://www.cdc.gov/histoplasmosis/prevention/"
+      ],
+      [
+        "Cornell IPM — bird exclusion",
+        "https://cals.cornell.edu/integrated-pest-management/outreach-education/ipm-areas/community-ipm/pest-exclusion"
+      ],
+      [
+        "RSPCA — humane deterrence and net maintenance",
+        "https://education.rspca.org.uk/en/web/rspca/adviceandwelfare/wildlife/birds/pigeons/garden"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Two ordinary feral pigeons standing on a limestone residential ledge beside a small amount of droppings; anatomical silhouette, wing markings and head agree with references.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Rock_pigeon_or_common_pigeon_(Columba_livia).jpg",
+        "https://commons.wikimedia.org/wiki/File:Columba_livia.jpg"
+      ],
+      "findings": "Two ordinary feral pigeons standing on a limestone residential ledge beside a small amount of droppings; anatomical silhouette, wing markings and head agree with references.",
+      "limitations": "Rear toes partly hidden by posture and plumage varies among feral pigeons; no diagnostic age or sex claimed.",
+      "imageSha256": "37a0e5a4659824e9bc8dd1dc105df3cd9d4a898daacaa899151031bf3f5b4bdd",
+      "taxon": "Columba livia, typical feral blue-bar plumage",
+      "scientificReferences": [
+        "https://www.allaboutbirds.org/guide/Rock_Pigeon/id",
+        "https://www.nyc.gov/site/doh/health/health-topics/pigeon.page",
+        "https://www.cdc.gov/histoplasmosis/prevention/",
+        "https://cals.cornell.edu/integrated-pest-management/outreach-education/ipm-areas/community-ipm/pest-exclusion",
+        "https://education.rspca.org.uk/en/web/rspca/adviceandwelfare/wildlife/birds/pigeons/garden"
+      ],
+      "observedFeatures": [
+        "Typical grey blue-bar folded wing pattern with two black bars",
+        "Small blue-grey head and orange iris with pale cere",
+        "Plump chest and green-violet iridescent throat",
+        "Two short pink scaly feet supporting natural posture",
+        "Dark tail tip and ordinary wide pigeon tail"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural, original horizontal 16:9 editorial photograph for an Israeli pest identification article. Reference photo(s) are for anatomical accuracy ONLY, not for copying composition, setting, or pixels. Depict the animal in a new natural scene, biologically plausible proportions and natural scale, sharp subject, realistic lighting and textures. No lettering, watermark, collage, or human contact. Two ordinary adult feral rock pigeons Columba livia on a wide balcony ledge of an Israeli limestone apartment building, one in clear profile and one a little farther away. Blue-gray head, plump breast and small head, green and violet iridescence of neck, two dark wing bars on folded pale grey wings in typical blue-bar plumage, narrow dark-tipped beak with pale cere, orange eye, two short pink scaly feet with natural perching toes. Folded wings and normal tail length. Include a modest few localized dried droppings on ledge, neighboring apartments behind, realistic size 30-36 cm length. No large infestation, nests or traps.",
+    "sha256": "37a0e5a4659824e9bc8dd1dc105df3cd9d4a898daacaa899151031bf3f5b4bdd",
+    "path": "/images/articles/generated/guide-pigeon-nuisance-identify-37a0e5a46598.webp"
+  }
+}

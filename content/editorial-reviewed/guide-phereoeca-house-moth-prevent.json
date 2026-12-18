@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-phereoeca-house-moth-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "165e73a3994e29722721ebc0850a7a1cae2543946f7fe66a1433183dddbd808d",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו מקורות מקומיים ומידע על מין קרוב לגבי חומר אורגני, קורים, שיער, לחות וניקיון ממוקד; הימנעות מריסוס גורף.",
+    "sources": [
+      [
+        "Insectour — עש הבית בישראל, Phereoeca",
+        "https://www.insectour.com/עש-הבית"
+      ],
+      [
+        "UF IFAS — casebearer biology, P. uterella (related species)",
+        "https://ask.ifas.ufl.edu/publication/in129"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult removing dust from floor-wall junction with microfiber cloth, nearby vacuum and open ventilation window; no discernible arthropod or case.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Adult removing dust from floor-wall junction with microfiber cloth, nearby vacuum and open ventilation window; no discernible arthropod or case.",
+      "limitations": "Context-only preventive illustration, no animal is visible, no anatomical or species identification claimed.",
+      "imageSha256": "676c6b32d14cb9bcc89e8c9ca4f38df9f36f78cb69f33087f11403f1a0fc82ef",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: Itchy prevention guide. Israeli home bathroom, adult cleaning a low wall and tile joint with a dry microfiber cloth, open ventilation window, a small vacuum with hose nearby, towel rail and ordinary bath fixtures. The action is focused on removing collected dust and hair; no discernible moth, larva, or case. Natural daylight, no product branding or dangerous cleaning mixture. Horizontal 16:9 natural photorealistic editorial image, authentic modest Israeli residential setting, natural scale and convincing materials, no text, logo, watermark, collage, or chemicals. No visible animal or arthropod whatsoever; focus on environmental prevention only.",
+    "sha256": "676c6b32d14cb9bcc89e8c9ca4f38df9f36f78cb69f33087f11403f1a0fc82ef",
+    "path": "/images/articles/generated/guide-phereoeca-house-moth-prevent-676c6b32d14c.webp"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-yellow-slug-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "1bfaefebc2518ba4cea99e0f13c4a0ec4daf48571e8122fb42710a192899d7ab",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקה התלות בתנאים לחים, בדיקת מעברים וניקוז, צמצום מסתור והעדפת פעולות סביבתיות בלי המלצה על פיזור מלח או רעל.",
+    "sources": [
+      [
+        "מוזיאון הטבע — מגדיר חשופיות בישראל",
+        "https://citizen-science.smnh.tau.ac.il/main-shell-shape/חשופית/"
+      ],
+      [
+        "RHS — comparative cellar slug ID guide",
+        "https://www.rhs.org.uk/science/pdf/slug-id-guide.pdf"
+      ],
+      [
+        "University of Minnesota — slug management",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/slugs"
+      ],
+      [
+        "UC IPM — snails and slugs",
+        "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Adult inspecting the lower sliding door seal with flashlight, raised planters and drainage grate, with no visible slug or chemicals.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Adult inspecting the lower sliding door seal with flashlight, raised planters and drainage grate, with no visible slug or chemicals.",
+      "limitations": "Context-only preventive illustration, no animal is visible, no anatomical or species identification claimed.",
+      "imageSha256": "2cea873db694713307796f1f877042fe4225bfad5c8abc3b414e3169592e9406",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: Itchy prevention guide. Morning at a ground-floor Israeli garden door, close documentary view of a competent adult crouching on tiled floor with flashlight checking door bottom seal and drainage area; garden planters stand raised on feet, tiled surface is mostly dry, garden foliage visible. No salt, no slug, no chemicals. Horizontal 16:9 natural photorealistic editorial image, authentic modest Israeli residential setting, natural scale and convincing materials, no text, logo, watermark, collage, or chemicals. No visible animal or arthropod whatsoever; focus on environmental prevention only.",
+    "sha256": "2cea873db694713307796f1f877042fe4225bfad5c8abc3b414e3169592e9406",
+    "path": "/images/articles/generated/guide-yellow-slug-prevent-2cea873db694.webp"
+  }
+}
