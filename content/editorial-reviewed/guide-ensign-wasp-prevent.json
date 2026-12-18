@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-ensign-wasp-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "2f5a21cc4732a70292aacc5d9d93110d18edebf706eb9c7f23d4dda8724c4571",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UF documents ensign wasps as cockroach egg parasitoids, not evidence of the size of a cockroach infestation. WaspWeb confirms taxon and distribution; inspect cockroach sources rather than target beneficial parasitoids.",
+    "sources": [
+      [
+        "אוניברסיטת פלורידה – צרתיקן",
+        "https://ask.ifas.ufl.edu/publication/IN319"
+      ],
+      [
+        "Iziko Museums – Evania appendigaster",
+        "https://www.waspweb.org/Evanioidea/Evaniidae/Evania/Evania_appendigaster.htm"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Dry under-sink cabinet, exposed plumbing and an adult using flashlight, no insect, egg case or product depicted. Safe inspection context.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Dry under-sink cabinet, exposed plumbing and an adult using flashlight, no insect, egg case or product depicted. Safe inspection context.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "29624dd4a5ed4dfd215c0cbb2f899bccfb55b2dc56ae7e9db6dc6a0925ac1f67",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic landscape editorial image showing open under-sink cabinet in a modest Israeli kitchen, intact dry plumbing, clean floor and soft flashlight beam at back corner, adult visually inspecting from outside, no hands in dark gap. Focus on checking potential cockroach hiding areas and leaks as source management. No visible insects, no invented ootheca, no spray, natural realistic setting, no text, logo, or watermark.",
+    "sha256": "29624dd4a5ed4dfd215c0cbb2f899bccfb55b2dc56ae7e9db6dc6a0925ac1f67",
+    "path": "/images/articles/generated/guide-ensign-wasp-prevent-29624dd4a5ed.webp"
+  }
+}

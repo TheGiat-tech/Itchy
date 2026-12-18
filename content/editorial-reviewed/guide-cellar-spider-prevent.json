@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cellar-spider-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "089f181b87e1d620ae9df6590cbae7aebf7eebd397df5e3c4b28a1eea8dd86a1",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Penn State explains cellar spiders live in protected, quiet locations and construct irregular webs. Local arachnid lab demonstrates regional pholcid diversity; cleaning and nonchemical exclusion are proportionate to nuisance.",
+    "sources": [
+      [
+        "אוניברסיטת פנסילבניה – רעדנים",
+        "https://extension.psu.edu/longbodied-cellar-spider"
+      ],
+      [
+        "מעבדת העכבישנים הישראלית – Artema nephilit",
+        "https://www.spiderlab.co.il/copy-of-filistata-insidiatrix"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Tidy shelf, window and vacuum in ordinary storage room; faint sheltered corner strands, no visible spider, no dangerous access.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Tidy shelf, window and vacuum in ordinary storage room; faint sheltered corner strands, no visible spider, no dangerous access.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "3572b75dbead5334855b8823319f23b41cf4706b56f726de3dbe27dce2826e27",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic horizontal editorial photograph of ordinary Israeli utility storage room during a tidy-up, small irregular delicate old spider web in sheltered ceiling corner above modest clean storage shelf, vacuum resting on floor, window and door visible. No person on ladder and no visible spider or other arthropod; context illustrates quiet sheltered corners. Natural ambient daylight, no exaggerated infestation, no text, watermark, or chemicals.",
+    "sha256": "3572b75dbead5334855b8823319f23b41cf4706b56f726de3dbe27dce2826e27",
+    "path": "/images/articles/generated/guide-cellar-spider-prevent-3572b75dbead.webp"
+  }
+}

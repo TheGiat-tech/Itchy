@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-ensign-wasp-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "fd19d535c599fb85e52f5dc26f4f4655a4838b4a905a3c1fb3312cbdb55f5530",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Florida confirms high propodeal petiole, small laterally compressed abdomen and parasitoid development in cockroach egg cases. WaspWeb confirms species taxonomy and broad distribution.",
+    "sources": [
+      [
+        "אוניברסיטת פלורידה – צרתיקן",
+        "https://ask.ifas.ufl.edu/publication/IN319"
+      ],
+      [
+        "Iziko Museums – Evania appendigaster",
+        "https://www.waspweb.org/Evanioidea/Evaniidae/Evania/Evania_appendigaster.htm"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Black wasp beside screw, high narrow petiole and small flag-shaped laterally compressed gaster, clear wings, long hind legs and fine antennae. Broad correct family shape and relative scale.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Evania_appendigaster_369727808.jpg",
+        "https://commons.wikimedia.org/wiki/File:Evania_appendigaster_375902232.jpg"
+      ],
+      "findings": "Black wasp beside screw, high narrow petiole and small flag-shaped laterally compressed gaster, clear wings, long hind legs and fine antennae. Broad correct family shape and relative scale.",
+      "limitations": "Some far-side legs and wings overlap in this oblique view; anatomy is reference-informed but not a diagnostic specimen. Screw provides relative scale only.",
+      "imageSha256": "2c831d4f6b9ff12b6f1c79cbdc11cf762d6438ce03c57631227e22b44fecf044",
+      "taxon": "Evania appendigaster",
+      "scientificReferences": [
+        "https://ask.ifas.ufl.edu/publication/IN319",
+        "https://www.waspweb.org/Evanioidea/Evaniidae/Evania/Evania_appendigaster.htm"
+      ],
+      "observedFeatures": [
+        "Small compressed black flag-like abdomen",
+        "Thin petiole rises from rear thorax",
+        "Long slender hind legs",
+        "Pair of threadlike antennae",
+        "Translucent veined wings and dark thorax"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal editorial photorealistic macro photograph of ONE tiny black blue-eyed ensign wasp Evania appendigaster in an ordinary Israeli kitchen. Supplied real photos for morphology only. Pale tile near baseboard and complete 5–6 mm screw head in same focal plane for scale, insect body about 5–7 mm, not larger than ordinary window screw. Side three-quarter view with unmistakable tiny triangular laterally compressed black flag-shaped abdomen attached high on rear thorax by thin upward stalk (not large striped wasp abdomen), black robust thorax, six legs with distinctly long rear legs, two threadlike antennae, clear folded translucent wings and slight bluish eye reflection. Not mosquito, ant, cricket or normal yellowjacket. Real context, no cockroach, text, watermark, chemicals or hands.",
+    "sha256": "2c831d4f6b9ff12b6f1c79cbdc11cf762d6438ce03c57631227e22b44fecf044",
+    "path": "/images/articles/generated/guide-ensign-wasp-identify-2c831d4f6b9f.webp"
+  }
+}

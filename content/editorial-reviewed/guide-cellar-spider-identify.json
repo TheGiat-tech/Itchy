@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cellar-spider-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "5208bbdf938239d9acf78b57fc7b9fafcd4a8dd086a46826ff015c35e1156e17",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Penn State describes long-bodied cellar spider, irregular web, tremoring behavior and lack of medical significance. Israeli Arachnid Laboratory documents local Artema nephilit; illustration depicts a generic pholcid, not Artema specifically.",
+    "sources": [
+      [
+        "אוניברסיטת פנסילבניה – רעדנים",
+        "https://extension.psu.edu/longbodied-cellar-spider"
+      ],
+      [
+        "מעבדת העכבישנים הישראלית – Artema nephilit",
+        "https://www.spiderlab.co.il/copy-of-filistata-insidiatrix"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "A pholcid-like spider suspended in sparse irregular web near wall corner, tiny elongated body and very long thin articulated legs.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Pholcus_phalangioides_spider.jpg"
+      ],
+      "findings": "A pholcid-like spider suspended in sparse irregular web near wall corner, tiny elongated body and very long thin articulated legs.",
+      "limitations": "Some fine legs and junctions overlap web threads; exact species cannot be established from illustration. The illustrated slender Pholcus-like animal is not intended as Artema nephilit.",
+      "imageSha256": "61cd42b8323a34285bb48818520bc7b96a701b32c76e5a41fdc24e8a836802f5",
+      "taxon": "Pholcidae (Pholcus-like)",
+      "scientificReferences": [
+        "https://extension.psu.edu/longbodied-cellar-spider",
+        "https://www.spiderlab.co.il/copy-of-filistata-insidiatrix"
+      ],
+      "observedFeatures": [
+        "Small elongated body relative to leg length",
+        "Very thin long jointed walking legs",
+        "Legs radiate from small anterior body",
+        "Irregular loosely tangled web in corner",
+        "Pale tan gray coloring"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic landscape editorial photograph of a single cellar spider Pholcidae in a loose irregular delicate cobweb in the junction of two pale walls and a utility storage shelf inside Israeli apartment. Use actual Pholcus photograph strictly as anatomy reference. True proportions: small elongated tan-gray body around 7–9 mm, exactly eight exceptionally long fine threadlike angular jointed legs four pairs all from cephalothorax, not five or six legs or antennae, leg span roughly 4–6 cm. Include corner and shelf edge as scale and surrounding room, one small ordinary screw head as secondary scale cue; body much smaller than shelf hardware. Spider hangs naturally in sparse irregular tangle, not a radial orb web. No exaggerated thick web, no eggs, no handling, no text or watermark.",
+    "sha256": "61cd42b8323a34285bb48818520bc7b96a701b32c76e5a41fdc24e8a836802f5",
+    "path": "/images/articles/generated/guide-cellar-spider-identify-61cd42b8323a.webp"
+  }
+}

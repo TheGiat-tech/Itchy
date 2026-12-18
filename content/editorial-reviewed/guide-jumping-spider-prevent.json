@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-jumping-spider-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "5b8f70a826b10bc586235b2d472a1a90216dc14fc8eae47f6dc72abe39a5e203",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli checklist confirms Salticidae local diversity, Utah extension describes jumping spiders as active predators with superior vision near windows. Physical exclusion is appropriate for occasional wandering spiders.",
+    "sources": [
+      [
+        "רשימת עכבישי ישראל",
+        "https://pubmed.ncbi.nlm.nih.gov/26146703/"
+      ],
+      [
+        "אוניברסיטת יוטה – קפצניים",
+        "https://extension.usu.edu/planthealth/ipm/notes_nuisance/jumping-spiders"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Intact insect screen on window with clean sill and small houseplant; no arthropod. Physical barrier context, no pesticides.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Intact insect screen on window with clean sill and small houseplant; no arthropod. Physical barrier context, no pesticides.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "004cb4f33aa3c75889be7741ed5c7daf3d0db53b59fbf8a13cb1d5f13b527193",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic horizontal editorial photograph of a slightly open Israeli apartment window with an installed fine insect screen, clean windowsill, small houseplant, and realistic aluminum window track. Show intact mesh in context emphasizing physical exclusion without unnecessary spraying. No visible spider or insect, no exaggerated infestation, natural soft daylight, authentic home setting, no person, no writing or watermark.",
+    "sha256": "004cb4f33aa3c75889be7741ed5c7daf3d0db53b59fbf8a13cb1d5f13b527193",
+    "path": "/images/articles/generated/guide-jumping-spider-prevent-004cb4f33aa3.webp"
+  }
+}
