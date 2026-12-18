@@ -37,6 +37,28 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Periplaneta_americana_2013.jpg"
+      ],
+      "findings": "At native scale and enlarged crop, the flattened reddish-brown adult has a pale rim on the pronotum, paired long antennae, overlapping full-length dark wings and spined jointed legs. Bathroom tile and drain provide plausible scale. Compared with the named Commons side-view photograph and UC IPM description.",
+      "limitations": "Some far-side legs and mouthparts are obscured; scale is approximate. Illustration is not a definitive species specimen.",
+      "imageSha256": "42e6b83a3ee8802f0ee542017a37ca7d467114cdc575bd01f5f3a5c082710a91",
+      "taxon": "Periplaneta americana",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/cockroaches/"
+      ],
+      "observedFeatures": [
+        "Pale yellowish rim around pronotum",
+        "Reddish brown flattened adult body",
+        "Long paired antennae",
+        "Overlapping elongate folded wings",
+        "Jointed and spinose visible legs"
+      ]
     }
   },
   "image": {

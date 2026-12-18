@@ -29,6 +29,28 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Plodia_interpunctella_adult_FV.jpg"
+      ],
+      "findings": "Native enlarged shelf moth shows folded narrow forewings with pale proximal portions and coppery-brown outer portions, small head and antennae. Form and wing color transition agree with the photographed adult reference and UC IPM's illustrated pest notes. Scale against nearby pantry jars is plausible.",
+      "limitations": "Image resolution does not independently resolve all six legs, wing veins or mouthparts; the obvious two-tone forewing pattern is the main visible character.",
+      "imageSha256": "aeaacd2a0f9fa50d50a68fe6a587f0b97398ccb75c8257047c22fc984903dff1",
+      "taxon": "Plodia interpunctella",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/legacy_assets/PDF/PESTNOTES/pnpantrypests.pdf#page=1"
+      ],
+      "observedFeatures": [
+        "Small elongated adult moth",
+        "Folded narrow forewings",
+        "Pale whitish proximal wing portion",
+        "Copper-brown outer wing portion",
+        "Visible fine antennae and pantry scale"
+      ]
     }
   },
   "image": {

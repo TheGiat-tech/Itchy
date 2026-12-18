@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-house-ants-identify",
-  "draftSha256": "d16336e41c8e6731051c81906b545266614db2f66bfda8aec415d87963f246ed",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "aaca8f73f7cf065e0d73c5515767f3dde1507d45231dc3ebb5a569e23ac7d2b3",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -34,19 +34,49 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "Visually inspected the actual generated 1672×941 image. A realistic kitchen counter, sink, food container and narrow trail of small worker ants at the wall seam illustrate the article. No overlay, watermark or stock imagery. Individual details are plausible; the image is expressly not diagnostic photography.",
+    "findings": "Actual photo of an Israeli ant identified by the source as Tapinoma israele. Dark glossy segmented form, bent antennae and articulated legs are visible on a basil flower.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
-      "originalGeneration": true
+      "originalGeneration": false,
+      "ownerApprovedLicensedPhoto": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "a94bf9c3203971d6a6ace5dc4f476ce8b6f692ab692baf41b1934f8e1aa7af21",
+      "taxon": "Tapinoma israele",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%90%D7%99%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA_%D7%A2%D7%9C_%D7%A4%D7%A8%D7%97_%D7%91%D7%96%D7%99%D7%9C%D7%99%D7%A7%D7%95%D7%9D.jpg"
+      ],
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/ants/"
+      ],
+      "findings": "Actual photo of an Israeli ant identified by the source as Tapinoma israele. Dark glossy segmented form, bent antennae and articulated legs are visible on a basil flower.",
+      "limitations": "The image illustrates one Israeli ant species, not all household ants. Small diagnostic characters, exact scale and some appendage attachment are unresolved.",
+      "observedFeatures": [
+        "Dark glossy head and abdomen",
+        "Distinct head thorax and abdomen",
+        "Elbowed paired antennae",
+        "Jointed legs originating at thorax",
+        "Real flower provides scale context"
+      ]
     }
   },
   "image": {
-    "provider": "chatgpt-imagegen",
-    "prompt": "Use case: photorealistic-natural. Asset type: original horizontal editorial illustration for the Hebrew Itchy magazine article on why ants keep returning to a clean kitchen. Wide realistic everyday Israeli apartment kitchen with pale stone counter, closed glass food jar, tiny crumbs near the edge, and a subtle but visible trail of realistically small dark worker ants along the counter-to-backsplash joint toward a narrow gap. Sink and backsplash visible; natural scale, no exaggerated infestation, no giant insects, no lettering, logos, pesticides or watermark. Natural soft morning light and landscape 16:9 framing.",
-    "sha256": "5f9270bdd346ae06d5ec81cacce65515b02160f6fcc6af8e32468fee964f5d95",
-    "path": "/images/articles/generated/guide-house-ants-identify-5f9270bdd346.webp"
+    "provider": "licensed-photograph",
+    "path": "/images/articles/licensed/guide-house-ants-identify-a94bf9c32039.webp",
+    "sha256": "a94bf9c3203971d6a6ace5dc4f476ce8b6f692ab692baf41b1934f8e1aa7af21",
+    "originalSha256": "22a1a1dd824fde38d9f4e0eda3d838032a61be6f7fdb7d12589a76a022e01dcc",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%90%D7%99%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA_%D7%A2%D7%9C_%D7%A4%D7%A8%D7%97_%D7%91%D7%96%D7%99%D7%9C%D7%99%D7%A7%D7%95%D7%9D.jpg",
+    "author": "Ohadzad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+    "taxon": "Tapinoma israele",
+    "sourceNote": "Depicts one local species, not all house ants."
   }
 }

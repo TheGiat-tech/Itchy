@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-fruit-fly-identify",
-  "draftSha256": "c8eda11c10bfdb2d34d00b9c125ef8cb99187840e2d7cb15919fbbea8d38f50f",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "2ce9404b494016aaf37fb23569b89cf2b258da3447ab643b0553d14c1b829c82",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -30,19 +30,48 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "Original context of fruit bowl in a real kitchen with small fly-like insects near the fruits; crop inspected for plausible small scale; not a diagnostic image.",
+    "findings": "Side-view photographic Drosophila melanogaster shows red compound eyes, tan body and dark abdominal markings, transparent wings and articulated thoracic legs.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
-      "originalGeneration": true
+      "originalGeneration": false,
+      "ownerApprovedLicensedPhoto": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "eb48c29932681e2e7e5bd1eba60b3634f6f2f4f05ae6e590a38c62f4f4d2cb2a",
+      "taxon": "Drosophila melanogaster",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_side_(aka).jpg"
+      ],
+      "scientificReferences": [
+        "https://hort.extension.wisc.edu/articles/fruit-flies-home/"
+      ],
+      "findings": "Side-view photographic Drosophila melanogaster shows red compound eyes, tan body and dark abdominal markings, transparent wings and articulated thoracic legs.",
+      "limitations": "No calibrated scale is visible; far-side appendages and fine mouthparts overlap. The photograph represents one species, not all Drosophilidae.",
+      "observedFeatures": [
+        "Bright red compound eye",
+        "Pale yellow-brown thorax",
+        "Dark abdominal bands",
+        "Clear wings with visible venation",
+        "Jointed thoracic legs"
+      ]
     }
   },
   "image": {
-    "provider": "chatgpt-imagegen",
-    "prompt": "Create one ORIGINAL photorealistic horizontal editorial illustration specifically for this Hebrew public-facing Itchy article. A realistic wide editorial photograph of an everyday Israeli kitchen with a ceramic fruit bowl containing ripe bananas and peaches on a stone countertop. A few extremely small tan fruit flies hover close to one overripe fruit, at natural millimeter scale. Show the nearby sink, daylight through a window and recognizable kitchen context. No oversized insects, no exaggerated rotten food or dirt, no text, watermarks, products or staged advertising aesthetic. Website hero image, natural 16:9 landscape composition, believable real home environment and practical context, not an isolated pest portrait. If a tiny insect is shown, make its body accurate in scale relative to immediate everyday objects, with plausible anatomy, not artificially enlarged. No letters, labels, logos, flags, watermarks, or overlays. Natural documentary style.",
-    "sha256": "d75322d5f6410fc54b5c651b05f9cab3ef8895d48591cd09feafc263b365bb1b",
-    "path": "/images/articles/generated/guide-fruit-fly-identify-d75322d5f641.webp"
+    "provider": "licensed-photograph",
+    "path": "/images/articles/licensed/guide-fruit-fly-identify-eb48c2993268.webp",
+    "sha256": "eb48c29932681e2e7e5bd1eba60b3634f6f2f4f05ae6e590a38c62f4f4d2cb2a",
+    "originalSha256": "2a66a100d8405cc95d2c17474a8a55ade755e5580a5d47f6863dc22342cdf05b",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_side_(aka).jpg",
+    "author": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+    "taxon": "Drosophila melanogaster"
   }
 }

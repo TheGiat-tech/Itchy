@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-dwarf-honey-bee-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "ce30c1f701bbbf879ef84e5adc2919388ff886dddae703edcaad7f91dfca769e",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "FAO describes single exposed comb architecture and research confirms introduced Israeli populations; local reports establish occurrences in southern Israel. Safe distance and consultation are appropriate rather than self-removal.",
+    "sources": [
+      [
+        "FAO – מבנה קני דבורי דבש",
+        "https://www.fao.org/4/X0083E/X0083E02.htm"
+      ],
+      [
+        "אוניברסיטת תל אביב – פלישת Apis florea למזרח הקרוב",
+        "https://cris.tau.ac.il/en/publications/invasion-of-the-dwarf-honeybee-apis-florea-into-the-near-east/"
+      ],
+      [
+        "קוטיקולה – דבורה ננסית בבאר שבע",
+        "https://www.cuticula.co.il/דבורת-הדבש-הננסית-הפולשת-הגיעה-לבאר-שב/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Distant single exposed flattened oval colony on shaded shrub branch, dense tiny worker surface; parking and path establish scale and observation distance. No human disturbance, secondary comb or hive box.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Apis_florea_nest.JPG",
+        "https://commons.wikimedia.org/wiki/File:Apis_florea_nest_closeup2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Apis_florea_worker_1.jpg"
+      ],
+      "findings": "Distant single exposed flattened oval colony on shaded shrub branch, dense tiny worker surface; parking and path establish scale and observation distance. No human disturbance, secondary comb or hive box.",
+      "limitations": "Distant colony-level image; individual worker anatomy and exact species cannot be established at this scale.",
+      "imageSha256": "cb92acaecc302762a7d69c54add36a44bc8b1795c58a0ceccf0e24ad58886919",
+      "taxon": "Apis florea colony",
+      "scientificReferences": [
+        "https://www.fao.org/4/X0083E/X0083E02.htm",
+        "https://cris.tau.ac.il/en/publications/invasion-of-the-dwarf-honeybee-apis-florea-into-the-near-east/",
+        "https://www.cuticula.co.il/דבורת-הדבש-הננסית-הפולשת-הגיעה-לבאר-שב/"
+      ],
+      "observedFeatures": [
+        "One small oval comb hanging directly from branch",
+        "Dense worker curtain",
+        "Natural shrub-side location and scale",
+        "No enclosed hive or stacked combs"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create original horizontal documentary editorial photograph seen from safe distance of an Israeli apartment building parking area with a native leafy shrub and ONE small exposed Apis florea colony attached to a thin shaded branch, a parked vehicle and paved walkway safely well away in background. Actual florea reference photos for biology only. Single flattened oval vertical comb about 15–25 cm across, small workers form a thin dense rust-brown and dark-striped curtain over the comb, hint of wax edge; upper crown directly built around branch. No multiple honeycomb sheets, hive box, paper wasp nest, dramatic flying swarm or people handling. Natural neutral daylight, convincing branch and bee scale, no text or watermark.",
+    "sha256": "cb92acaecc302762a7d69c54add36a44bc8b1795c58a0ceccf0e24ad58886919",
+    "path": "/images/articles/generated/guide-dwarf-honey-bee-prevent-cb92acaecc30.webp"
+  }
+}

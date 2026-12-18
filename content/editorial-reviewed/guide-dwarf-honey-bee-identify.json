@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-dwarf-honey-bee-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "217e5bdedee491bb3f970ba3d4e49f5ea2b0d1b7f16161ba170cd5dee36c4da9",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "FAO technical text describes a single open-air comb with crest around the branch; peer-reviewed Near East study documents establishment in Israel and regional invasion.",
+    "sources": [
+      [
+        "FAO – מבנה קני דבורי דבש",
+        "https://www.fao.org/4/X0083E/X0083E02.htm"
+      ],
+      [
+        "אוניברסיטת תל אביב – פלישת Apis florea למזרח הקרוב",
+        "https://cris.tau.ac.il/en/publications/invasion-of-the-dwarf-honeybee-apis-florea-into-the-near-east/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "One flattened oval exposed comb directly surrounding a thin branch at crown; dense amber-dark worker curtain and a narrow pale wax-cell edge; no multiple combs or enveloped hive. Worker scale relative to branch is plausible.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Apis_florea_nest.JPG",
+        "https://commons.wikimedia.org/wiki/File:Apis_florea_nest_closeup2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Apis_florea_worker_1.jpg"
+      ],
+      "findings": "One flattened oval exposed comb directly surrounding a thin branch at crown; dense amber-dark worker curtain and a narrow pale wax-cell edge; no multiple combs or enveloped hive. Worker scale relative to branch is plausible.",
+      "limitations": "The colony is the subject. Individual legs, wings and antennae cannot all be counted amid worker overlap; not a definitive species record.",
+      "imageSha256": "2f5f9f375e45f5429b61d6d0fc068431ae8c3a81651e86ce2698c67224150c60",
+      "taxon": "Apis florea colony",
+      "scientificReferences": [
+        "https://www.fao.org/4/X0083E/X0083E02.htm",
+        "https://cris.tau.ac.il/en/publications/invasion-of-the-dwarf-honeybee-apis-florea-into-the-near-east/"
+      ],
+      "observedFeatures": [
+        "Single exposed oval vertical comb",
+        "Wax crown directly wraps around branch",
+        "Dense covering of small amber and dark-banded bees",
+        "Subtle pale hexagonal wax edge",
+        "No multiple combs or external paper envelope"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal natural-history editorial photograph of a plausible Apis florea single open-air comb around a thin horizontal shrub branch in an Israeli dry urban garden. Genuine nest and worker references for architecture and morphology only. ONE small compact flattened oval wax comb hangs vertically directly from the slender branch with the upper crown wrapped around branch, dense curtain of many tiny orange-brown and black banded workers covering most face, only a subtle exposed edge of pale regular hexagonal wax cells; no stacked multiple combs, no conventional box hive, no dangling second nest, no gigantic single bees. Colony about 15–25 cm wide, worker bodies around 7–10 mm, ordinary leaves and distant building for scale. Safe observational distance, natural light, no people, captions or watermark.",
+    "sha256": "2f5f9f375e45f5429b61d6d0fc068431ae8c3a81651e86ce2698c67224150c60",
+    "path": "/images/articles/generated/guide-dwarf-honey-bee-identify-2f5f9f375e45.webp"
+  }
+}

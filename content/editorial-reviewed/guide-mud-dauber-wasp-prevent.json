@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-mud-dauber-wasp-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "cda51418a5e5b76ebb33dc8fe5488488b48f9bda655195886407dd2f47956533",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour and Maryland describe solitary mud dauber nests assembled from mud, often near sheltered structures; old nests alone do not prove active wasps.",
+    "sources": [
+      [
+        "Insectour – טייחת שחורת חזה",
+        "https://www.insectour.com/%D7%98%D6%B7%D7%99%D6%B7%D6%BC%D7%97%D6%B7%D7%AA-%D7%A9%D7%97%D7%95%D7%A8%D7%AA-%D7%97%D6%B6%D7%96%D6%B6%D7%94-sceliphron-spirifex"
+      ],
+      [
+        "אוניברסיטת מרילנד – צרעות הבונות קיני בוץ",
+        "https://extension.umd.edu/resource/mud-daubers"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Compact dried irregular mud plaster attached near sheltered window ledge, no adult arthropod and no open paper comb; no scraping or intervention. Nest appearance is a clue, not proof of active occupation.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Compact dried irregular mud plaster attached near sheltered window ledge, no adult arthropod and no open paper comb; no scraping or intervention. Nest appearance is a clue, not proof of active occupation.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "4e9720a29fe6ec05dd16df3132352338adb2857e4b8903cae9e3a56a03b357f4",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal editorial photograph of the outside of an ordinary Israeli apartment window under a shaded ledge, showing a modest dried mud dauber nest attached to wall near window corner, modeled on genuine Sceliphron mud nest reference, compact brown earthen irregular cluster of joined cells with rough texture and a few tiny emergence holes, no exposed paper hexagonal comb, scaled against window fasteners. Intact window frame and fitted screen visible, safe distant observation. No visible adult arthropod, no scraping, spraying, or people, natural daylight, no text or watermark.",
+    "sha256": "4e9720a29fe6ec05dd16df3132352338adb2857e4b8903cae9e3a56a03b357f4",
+    "path": "/images/articles/generated/guide-mud-dauber-wasp-prevent-4e9720a29fe6.webp"
+  }
+}

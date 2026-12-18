@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-silverfish-identify",
-  "draftSha256": "1d408ce34ac933db2cf319850c18dd486e191d83f13bd90075b759d7ad4e5e71",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "435f2759c251d8f90421fc4a4b3c799a9107d53da78f32a54cdeb5a5897e5ef1",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -30,19 +30,49 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "First draft rejected for oversized insect; replacement shows small tapered silvery wingless insect with tail filaments by base of bathroom cabinet, context of tiled floor and rug; crop inspected, illustrative rather than diagnostic.",
+    "findings": "Actual close-up on indoor wall: silver scaled, flattened tapering wingless body, two long antennae, six visible/partly overlapping thoracic legs, and three terminal filaments.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
-      "originalGeneration": true
+      "originalGeneration": false,
+      "ownerApprovedLicensedPhoto": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "45ea50cd3531f67239f436f3a5d0ad01675aabcd5a00ad34a014d1abbc4a539e",
+      "taxon": "Lepisma saccharinum",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:LepismaSaccharina.jpg"
+      ],
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/"
+      ],
+      "findings": "Actual close-up on indoor wall: silver scaled, flattened tapering wingless body, two long antennae, six visible/partly overlapping thoracic legs, and three terminal filaments.",
+      "limitations": "No calibrated scale in image; photographer estimates body length near 1 cm, fine mouthparts not resolved. Source uses synonym Lepisma saccharina.",
+      "observedFeatures": [
+        "Silvery grey scaled body",
+        "Tapered flattened wingless abdomen",
+        "Two long paired antennae",
+        "Three slender tail filaments",
+        "Short jointed thoracic legs"
+      ]
     }
   },
   "image": {
-    "provider": "chatgpt-imagegen",
-    "prompt": "Original horizontal landscape 16:9 realistic magazine editorial image of a normal Israeli bathroom floor beside a bath mat and cabinet, from a low angle. A single small natural silverfish (Lepisma) crawls near the tile baseboard, flattened tapered silvery-gray body approximately 10–12 mm long excluding tail and antennae; the body is only twice the thickness of a grout line and far smaller than a tile. Exactly three slender rear tail filaments, two antennae, six short legs, no wings, no pincers. Show the small insect as a subtle part of the ordinary bathroom environment. Natural evening light, no text, no logos or products.",
-    "sha256": "52123c31630ad4effe475d53c143334f326b9741cdf5a8c8320917e040ef5efe",
-    "path": "/images/articles/generated/guide-silverfish-identify-52123c31630a.webp"
+    "provider": "licensed-photograph",
+    "path": "/images/articles/licensed/guide-silverfish-identify-45ea50cd3531.webp",
+    "sha256": "45ea50cd3531f67239f436f3a5d0ad01675aabcd5a00ad34a014d1abbc4a539e",
+    "originalSha256": "43c5ff9f24c64f0169bba6e45571a043ec860ffb97f031d128bf46a5cb23e7ca",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LepismaSaccharina.jpg",
+    "author": "Christian Fischer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+    "taxon": "Lepisma saccharinum",
+    "sourceNote": "Indoor wall in Lower Saxony, Germany."
   }
 }

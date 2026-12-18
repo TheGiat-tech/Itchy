@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-carpenter-bee-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "3d58f74404cffec816c05ebb566d9cbb4939df05b8207f660e53c522c34dc3e3",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli taxonomic survey documents multiple Xylocopa species including X. violacea; extension guidance describes wood nesting and robust body form. Black coloration alone does not establish species.",
+    "sources": [
+      [
+        "כתב העת הישראלי לאנטומולוגיה – דבורי עץ בישראל",
+        "https://www.ij-entomology.online/ojs/index.php/ije/article/view/249"
+      ],
+      [
+        "אוניברסיטת מרילנד – דבורי עץ וקינון",
+        "https://extension.umd.edu/resource/carpenter-bees"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Robust entirely black carpenter bee with violet translucent wing, dark hairy thorax, glossy dark abdomen, paired dark antennae and articulated legs gripping a flower; natural relative scale. Far-side appendages naturally overlap.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Xylocopa_violacea_female_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Xylocopa_violacea.jpg"
+      ],
+      "findings": "Robust entirely black carpenter bee with violet translucent wing, dark hairy thorax, glossy dark abdomen, paired dark antennae and articulated legs gripping a flower; natural relative scale. Far-side appendages naturally overlap.",
+      "limitations": "Overlapping far-side legs and wings are not independently countable; not a diagnostic specimen and other Israeli Xylocopa taxa are possible.",
+      "imageSha256": "85d8afea598603d61d11f37c02e39cc2fcbf9f3e6066a406baa4e6456f8e0d0e",
+      "taxon": "Xylocopa violacea-like carpenter bee",
+      "scientificReferences": [
+        "https://www.ij-entomology.online/ojs/index.php/ije/article/view/249",
+        "https://extension.umd.edu/resource/carpenter-bees"
+      ],
+      "observedFeatures": [
+        "Robust black body",
+        "Dark hairy thorax",
+        "Rounded glossy black abdomen",
+        "Violet-blue dark translucent wing",
+        "Jointed dark legs and paired dark antennae"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photographic realistic horizontal editorial image of a single violet carpenter bee Xylocopa violacea-like female visiting yellow Phlomis blossoms in an Israeli garden beside a wood pergola, actual references only for biology. Bee naturally about 20–25 mm in length, plausible size beside flower and foliage. Entire robust black body, dark hairy thorax and largely glossy black abdomen, two slender black bent antennae, exactly six jointed legs arising from thorax, dark iridescent violet blue translucent wings folded at realistic angle, no yellow thorax patches, no bumblebee stripes, no long wasp waist, no duplicate limbs. Oblique side view, blossom and wood pergola visible, natural sunlight, no text or watermark.",
+    "sha256": "85d8afea598603d61d11f37c02e39cc2fcbf9f3e6066a406baa4e6456f8e0d0e",
+    "path": "/images/articles/generated/guide-carpenter-bee-identify-85d8afea5986.webp"
+  }
+}
