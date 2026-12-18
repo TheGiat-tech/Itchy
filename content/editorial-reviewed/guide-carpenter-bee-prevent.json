@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-carpenter-bee-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "dab0ee6137dc79f0b741293e022c7b033712a44f1732822864e18ad1314a1783",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Maryland describes rounded entrance holes in exposed wood; because several Israeli carpenter bees occur and holes can have other causes, this is a clue requiring confirmation, not proof.",
+    "sources": [
+      [
+        "כתב העת הישראלי לאנטומולוגיה – דבורי עץ בישראל",
+        "https://www.ij-entomology.online/ojs/index.php/ije/article/view/249"
+      ],
+      [
+        "אוניברסיטת מרילנד – דבורי עץ וקינון",
+        "https://extension.umd.edu/resource/carpenter-bees"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small circular opening in exposed pergola beam, plausible nesting clue, no visible arthropod, pesticide, plug or active handling. Wood grain and building context preserved.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Small circular opening in exposed pergola beam, plausible nesting clue, no visible arthropod, pesticide, plug or active handling. Wood grain and building context preserved.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "2f44dace85f5d5e0cfe7912d74c07d1f81734f0962831b10ed2aecf1665794f2",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original landscape realistic documentary editorial photograph of a natural timber pergola beam in an Israeli garden, showing ONE plausible smooth circular carpenter bee entrance hole approximately 12–15 mm across and a modest sprinkling of pale wood shavings beneath. Include beam, adjacent post, garden furniture and foliage as scale. No insect visible, no exaggerated damage or tunnel cross-section, no person probing or closing hole, no chemical products, no text or watermark.",
+    "sha256": "2f44dace85f5d5e0cfe7912d74c07d1f81734f0962831b10ed2aecf1665794f2",
+    "path": "/images/articles/generated/guide-carpenter-bee-prevent-2f44dace85f5.webp"
+  }
+}

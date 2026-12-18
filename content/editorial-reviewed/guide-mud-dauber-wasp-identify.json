@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-mud-dauber-wasp-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "5799cb86e8f133ae2f0e32b11990c7493489c996b78a7454082facb225be69d0",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Insectour records Sceliphron spirifex in Israel and mud chambers provisioned with spiders; University of Maryland documents solitary mud daubers and their narrow petioles.",
+    "sources": [
+      [
+        "Insectour – טייחת שחורת חזה",
+        "https://www.insectour.com/%D7%98%D6%B7%D7%99%D6%B7%D6%BC%D7%97%D6%B7%D7%AA-%D7%A9%D7%97%D7%95%D7%A8%D7%AA-%D7%97%D6%B6%D7%96%D6%B6%D7%94-sceliphron-spirifex"
+      ],
+      [
+        "אוניברסיטת מרילנד – צרעות הבונות קיני בוץ",
+        "https://extension.umd.edu/resource/mud-daubers"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Slender black mud dauber with long thin yellow petiole and dark oval abdomen, jointed legs and antennae adjacent to attached brown mud cells under a sheltered building eave.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Sceliphron_spirifex_2015_10_10_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:Sceliphron_spirifex_nest.jpg"
+      ],
+      "findings": "Slender black mud dauber with long thin yellow petiole and dark oval abdomen, jointed legs and antennae adjacent to attached brown mud cells under a sheltered building eave.",
+      "limitations": "Side view obscures some appendages. Illustration is not an authenticated specimen.",
+      "imageSha256": "30a0ff25a82f9d3bb1c58358267205219656c0ed23f16d7ed46b25fdd2a546e1",
+      "taxon": "Sceliphron spirifex",
+      "scientificReferences": [
+        "https://www.insectour.com/%D7%98%D6%B7%D7%99%D6%B7%D6%BC%D7%97%D6%B7%D7%AA-%D7%A9%D7%97%D7%95%D7%A8%D7%AA-%D7%97%D6%B6%D7%96%D6%B6%D7%94-sceliphron-spirifex",
+        "https://extension.umd.edu/resource/mud-daubers"
+      ],
+      "observedFeatures": [
+        "Long thin yellow petiole",
+        "Dark thorax and oval abdomen",
+        "Yellow and black jointed legs",
+        "Dark antennae and folded wings",
+        "Attached plastered mud nest"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic horizontal editorial picture under sheltered eave of Israeli home. Authentic Sceliphron spirifex and nest photographs used for morphology only. ONE slender black mud-dauber wasp with black thorax and black oval abdomen connected by exceptionally long thin yellow petiole, two black antennae, six jointed legs with yellow sections and dark tips, folded narrow tinted translucent wings; body length around 20–25 mm, not huge. Wasp next to small brown attached mud nest made of joined elongated cells with irregular smooth mud coating, no paper honeycomb or exposed larvae. Include wall, eave and ordinary small screw head for natural scale; safe observational composition, no human contact, text or watermark.",
+    "sha256": "30a0ff25a82f9d3bb1c58358267205219656c0ed23f16d7ed46b25fdd2a546e1",
+    "path": "/images/articles/generated/guide-mud-dauber-wasp-identify-30a0ff25a82f.webp"
+  }
+}

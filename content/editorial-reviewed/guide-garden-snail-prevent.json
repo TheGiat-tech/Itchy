@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-garden-snail-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "359fdd98ca6e44a88c78509ccd883e4109b98d819845428e1ec0b44a8daa6cd0",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM recommends reducing excess moisture with drip irrigation or morning watering and removing cool shaded hiding sites; monitoring remains necessary.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – מניעת חלזונות וחשופיות",
+        "https://ipm.ucanr.edu/QT/snailsslugscard.html?src=LCH"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Raised vegetable bed with an orderly drip irrigation line and dry clear adjacent path; no visible mollusk or arthropod, no chemical or claim of protection.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Raised vegetable bed with an orderly drip irrigation line and dry clear adjacent path; no visible mollusk or arthropod, no chemical or claim of protection.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "8c1ee25691b082c7f19fa1997573e4934954bc2b810040fedf12e161651cbd44",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original horizontal photorealistic editorial photograph in an ordinary Israeli vegetable garden. Tidy raised bed with healthy young lettuce and leafy seedlings, drip irrigation line laid neatly along soil, open dry border free of piled boards or plant debris, soft morning light after watering. Show realistic plant spacing and irrigation, no snail or slug visible, no chemicals salt traps or dramatic damage. Natural garden colors, no text, watermark or collage.",
+    "sha256": "8c1ee25691b082c7f19fa1997573e4934954bc2b810040fedf12e161651cbd44",
+    "path": "/images/articles/generated/guide-garden-snail-prevent-8c1ee25691b0.webp"
+  }
+}

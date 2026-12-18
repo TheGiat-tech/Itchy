@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-garden-snail-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "917d0bcfac169559376c78ad5bdbcf04139153490f286df7eafe7f1d6f2d1171",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UC IPM confirms rounded brown garden snail shell, moist shelter, nocturnal feeding, irregular leaf holes and slime trails; these signs alone are not definitive.",
+    "sources": [
+      [
+        "אוניברסיטת קליפורניה – חלזונות וחשופיות",
+        "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+      ],
+      [
+        "אוניברסיטת קליפורניה – שבלול הגינה החום",
+        "https://ipm.ucanr.edu/agriculture/avocado/brown-garden-snail/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Mottled globose spiral shell with growth bands, granular grey-brown foot and two long ocular tentacles plus two short lower tentacles in side view. Leaf and raised bed provide natural scale; realistic feeding holes and no watermark.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Garden_Snail_2021-10-20_IZE-010.jpg",
+        "https://commons.wikimedia.org/wiki/File:MK-snail003.jpg"
+      ],
+      "findings": "Mottled globose spiral shell with growth bands, granular grey-brown foot and two long ocular tentacles plus two short lower tentacles in side view. Leaf and raised bed provide natural scale; realistic feeding holes and no watermark.",
+      "limitations": "Illustration, not a specimen; shell pattern varies and exact size cannot be measured.",
+      "imageSha256": "7dede72d18edb0a0039e5bcfc4b7a35c16747dc00473696fb3a135fe6e52f113",
+      "taxon": "Cornu aspersum",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+        "https://ipm.ucanr.edu/agriculture/avocado/brown-garden-snail/"
+      ],
+      "observedFeatures": [
+        "Globose brown spiral shell with dark mottled bands",
+        "Two longer ocular tentacles and shorter sensory pair",
+        "Single continuous muscular foot",
+        "Grey-brown granular soft body",
+        "Plausible small size against lettuce leaf"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Generate an original photorealistic horizontal editorial image in an Israeli raised vegetable garden after light rain. Real Israeli Cornu aspersum reference photographs are strictly for anatomy. One naturally sized brown garden snail with approximately 3 cm rounded globose brown shell with mottled dark spiral bands and fine growth lines, grey-brown textured soft body and muscular single crawling foot. Exactly two pairs of tentacles (long upper pair with tiny dark eyes at tips and short lower sensory pair), no extra feelers, no legs. Snail on damp soil beside an ordinary young lettuce leaf with a few irregular feeding holes and subtle mucus trail, leaf significantly larger than snail; coherent natural scene in morning light, no exaggerated damage, no text or watermark.",
+    "sha256": "7dede72d18edb0a0039e5bcfc4b7a35c16747dc00473696fb3a135fe6e52f113",
+    "path": "/images/articles/generated/guide-garden-snail-identify-7dede72d18ed.webp"
+  }
+}

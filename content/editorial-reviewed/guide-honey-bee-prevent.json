@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-honey-bee-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "698e2cc56590b7b3f2ecb473d66e7e7c8db603a1bcb5aed095572748f91751ef",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israel's Ministry of Environmental Protection prioritizes non-destructive options for honeybees and restricts pesticide treatment; suspected occupied voids should not simply be sealed or disturbed.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה – טיפול בדבורי דבש",
+        "https://www.gov.il/he/pages/professional_guidelines_for_pesticide?chapterIndex=6"
+      ],
+      [
+        "משרד הבריאות – עקיצות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/?source=7397"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Ordinary apartment facade with intact roller shutter and sheltered housing, no bee, pesticide or intervention depicted. The potential entry context is clear.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Ordinary apartment facade with intact roller shutter and sheltered housing, no bee, pesticide or intervention depicted. The potential entry context is clear.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "17e528d6e0a2fc83f1a7b5aeb94195c9824567703570d4a5a67865aa9766b484",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original realistic horizontal editorial photograph from safe outdoor distance of an Israeli apartment exterior, with ordinary closed window and clearly visible exterior roller shutter housing and its small existing gap, realistic masonry and balcony. The photo illustrates a potential entrance site for a bee colony; do not show a colony, insect or person, no climbing, no plugging holes, no pesticide. Natural daylight, quiet neutral documentary composition, no text or watermark.",
+    "sha256": "17e528d6e0a2fc83f1a7b5aeb94195c9824567703570d4a5a67865aa9766b484",
+    "path": "/images/articles/generated/guide-honey-bee-prevent-17e528d6e0a2.webp"
+  }
+}
