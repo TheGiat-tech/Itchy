@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-khumeini-beetle-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "702a7d2947652fe88473b26759e6b36b7b4806be38d10efadc8350cfedad850b",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו שם מדעי ושם נרדף בישראל, תיאור גוף קמור חום־אדמדם, פעילות ליד תאורה ושלב זחל בקרקע.",
+    "sources": [
+      [
+        "Argaman — original morphological redescription of Israeli Maladera matrida",
+        "https://ij-entomology.online/ojs/public/journals/1/archives/IJE-1990.Argaman-OCR.pdf"
+      ],
+      [
+        "Yathom et al. — phenology in Israel",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1439-0418.1994.tb00763.x"
+      ],
+      [
+        "Scarabaeoidea taxonomy — synonym and ecology",
+        "https://www.glaphyridae.com/Sericinae/M_insanabilis.html"
+      ],
+      [
+        "Israel Nature Site — Sericinae",
+        "https://israel-nature-site.com/?page_id=7699"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "One small convex reddish-brown scarab on paving beside a screw of plausible relative scale; distinct elytral seam, broad pronotum, short head, spined legs and one visible clubbed antenna. Earlier exaggerated-scale attempt rejected.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Maladera_Insanabilis.jpg",
+        "https://commons.wikimedia.org/wiki/File:Maladera_matrida_(Crop).JPG"
+      ],
+      "findings": "One small convex reddish-brown scarab on paving beside a screw of plausible relative scale; distinct elytral seam, broad pronotum, short head, spined legs and one visible clubbed antenna. Earlier exaggerated-scale attempt rejected.",
+      "limitations": "Species-level discrimination from other Maladera may require genital examination; far-side limbs can be obscured, precise length and antenna lamella count not independently measurable.",
+      "imageSha256": "a2bed6238af200ea4891e2b6230b7cae85f98ee5a8bb4c8ddbb1681ea2b4f337",
+      "taxon": "Maladera insanabilis (synonym M. matrida; illustrative)",
+      "scientificReferences": [
+        "https://ij-entomology.online/ojs/public/journals/1/archives/IJE-1990.Argaman-OCR.pdf",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1439-0418.1994.tb00763.x",
+        "https://www.glaphyridae.com/Sericinae/M_insanabilis.html",
+        "https://israel-nature-site.com/?page_id=7699"
+      ],
+      "observedFeatures": [
+        "Compact strongly convex oval reddish brown scarab body",
+        "Paired hardened elytra meeting at median seam",
+        "Broad reddish brown pronotum and short head",
+        "Short robust walking legs with tibial spines",
+        "One clearly visible short club-like antenna"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use reference images only for biological morphology. Photorealistic landscape 16:9 editorial image of a NORMAL-SIZED roughly 9 mm adult Maladera insanabilis reddish brown scarab living on a pale outdoor Israeli patio tile in evening light. Camera low down beside tile but MOVED BACK, wide environmental perspective so insect occupies ONLY about 6 percent of overall image width, not dominating frame. A single standard loose small Phillips-head screw on paving adjacent to beetle at SAME depth, screw head about 6mm across and screw 15mm long: the beetle's total body is noticeably shorter than screw length and only 1.5 times its head diameter; in focus. Paving joints and limestone wall, shaded wall lamp with warm evening light farther back. The small beetle has low compact strongly oval convex abdomen with closed grooved chestnut elytra and one seam, broad reddish rounded pronotum and short head, three pairs of robust short legs on thorax, two tiny scarab clubbed antennae. No extra limbs, no giant beetle, no extreme macro, no text or watermark.",
+    "sha256": "a2bed6238af200ea4891e2b6230b7cae85f98ee5a8bb4c8ddbb1681ea2b4f337",
+    "path": "/images/articles/generated/guide-khumeini-beetle-identify-a2bed6238af2.webp"
+  }
+}

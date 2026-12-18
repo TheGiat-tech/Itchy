@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-phereoeca-house-moth-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "14d24b49df2d8ecabc54dd5f5120fc5bc6f580933c2d57dd25da62c7ae4db4fe",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו תיאור נרתיק שטוח ומאורך, חומרי הבנייה וההבחנה מעש בגדים; המין המקומי אינו מזוהה בוודאות ולכן נשמר שם הסוג בלבד.",
+    "sources": [
+      [
+        "Insectour — עש הבית בישראל, Phereoeca",
+        "https://www.insectour.com/עש-הבית"
+      ],
+      [
+        "UF IFAS — casebearer biology, P. uterella (related species)",
+        "https://ask.ifas.ufl.edu/publication/in129"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Tiny spindle-shaped granular gray-brown case on pale wall beside a towel rail fastener; dark larval head just protrudes and case is appropriately small relative to visible screw. Earlier exaggerated-scale attempt rejected.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Phereoeca%2C_larwe%2C_Pretoria%2C_e.jpg"
+      ],
+      "findings": "Tiny spindle-shaped granular gray-brown case on pale wall beside a towel rail fastener; dark larval head just protrudes and case is appropriately small relative to visible screw. Earlier exaggerated-scale attempt rejected.",
+      "limitations": "Related-species reference and external case traits support genus-level appearance only. Concealed legs and fine cuticular traits are not countable; no exact Israeli species assigned.",
+      "imageSha256": "782d3aca84e4551646f9f65249eb1212a290f8b4d5dc73a7b3e4a0210ae9b2e1",
+      "taxon": "Phereoeca sp., larval case (genus-level illustration)",
+      "scientificReferences": [
+        "https://www.insectour.com/עש-הבית",
+        "https://ask.ifas.ufl.edu/publication/in129"
+      ],
+      "observedFeatures": [
+        "Small flattened fusiform portable larval case",
+        "Case widest at middle and tapering toward both ends",
+        "Gray brown fine granular lint and dust coating",
+        "Small dark larval head protrudes from one end"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photoreal horizontal 16:9 editorial image for Israeli pest guide, use real reference ONLY for biological appearance. On a pale wall in ordinary Israeli bathroom, show a single TINY Phereoeca larval case (about 10-12 millimeters long), camera about 30-40 cm from wall, no extreme macro, case spans no more than 4-5% of image width. Case visibly shorter than nearby metal wall fastener of known 15 mm length, same plane; or only 1.5 times a clearly visible normal ~6mm screw head on a towel rail mount near it. Crucial: case is much much smaller than entire towel rail fixture, at most about one-quarter diameter of its circular mount. Tiny narrow flattened tapered spindle case with gray-brown fine dust and lint on silken surface, both tapering ends, small dark larval head just protruding one end, no entire larva displayed. In-focus case and screw/fixture, ordinary tile joints lower, towel rail and small section of towel naturally visible. Wider context of real bathroom, diffuse daylight. No oversized fantasy bagworm, no text or watermark.",
+    "sha256": "782d3aca84e4551646f9f65249eb1212a290f8b4d5dc73a7b3e4a0210ae9b2e1",
+    "path": "/images/articles/generated/guide-phereoeca-house-moth-identify-782d3aca84e4.webp"
+  }
+}

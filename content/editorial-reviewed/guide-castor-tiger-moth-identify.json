@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-castor-tiger-moth-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "8609de2f258f51a74a3ecfcd20c8dd51077e6640861def5d748141cfc9c94d57",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו הקשר לקיקיון, שינויי צבע בין דרגות צעירות ובוגרות, נדידה להתגלמות וסיכון אפשרי מגירוי השערות. לא נטען זיהוי ודאי מזחל יחיד.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה — דובון הקיקיון",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterIndex=12"
+      ],
+      [
+        "Müller et al. — description of early stages of Olepa schleini",
+        "https://www.zobodat.at/pdf/MittMuenchEntGes_095_0011-0018.pdf"
+      ],
+      [
+        "Müller et al. — distribution and ecology of Olepa schleini",
+        "https://www.zobodat.at/pdf/MittMuenchEntGes_095_0019-0029.pdf"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small young hairy caterpillar with pale greenish body, ordered black spots and pale setae on a palmate castor leaf, closely matching the young larvae in the Glilot reference.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Olepa_schleini.jpg"
+      ],
+      "findings": "Small young hairy caterpillar with pale greenish body, ordered black spots and pale setae on a palmate castor leaf, closely matching the young larvae in the Glilot reference.",
+      "limitations": "Dorsal and lateral features visible; legs are partly obscured by leaf and setae. Exact instar and species cannot be assigned from generated image.",
+      "imageSha256": "1f682613601b480b2363b0e9f4fc9e025b5bea5f8e234c880c7d0a4f5475983d",
+      "taxon": "Olepa schleini, young larval instar (illustrative)",
+      "scientificReferences": [
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterIndex=12",
+        "https://www.zobodat.at/pdf/MittMuenchEntGes_095_0011-0018.pdf",
+        "https://www.zobodat.at/pdf/MittMuenchEntGes_095_0019-0029.pdf"
+      ],
+      "observedFeatures": [
+        "Greenish segmented young larval trunk",
+        "Repeated dark subdorsal markings on body segments",
+        "Fine long pale setae arising in rows from segments",
+        "Small dark rounded head capsule",
+        "Characteristic serrated palmate Ricinus leaf with feeding marks"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural, original horizontal 16:9 editorial photograph for an Israeli pest identification article. Reference photo(s) are for anatomical accuracy ONLY, not for copying composition, setting, or pixels. Depict the animal in a new natural scene, biologically plausible proportions and natural scale, sharp subject, realistic lighting and textures. No lettering, watermark, collage, or human contact. Israel coastal plain garden margin: one clearly visible EARLY INSTAR (second or third instar) Olepa schleini caterpillar naturally feeding on a broad green castor oil leaf (Ricinus communis, palmately lobed, central petiole, serrated pointed lobes). One or two much smaller blurred larvae behind if appropriate, no massive colony. Match actual young larvae in reference: cylindrical light greenish body, paired dark black subdorsal spots on each segment, rows of fine long pale setae from small distinct tubercles, dark small capsule head, no horns or spines, no huge fuzzy fox-red mature larva. Normal caterpillar three pairs of thoracic true legs, abdominal prolegs if visible, not centipede. Small juvenile about 10-20 mm relative to broad leaf veins; partial feeding marks in leaf. Photograph at a low diagonal macro angle, show leaf lobes and background garden.",
+    "sha256": "1f682613601b480b2363b0e9f4fc9e025b5bea5f8e234c880c7d0a4f5475983d",
+    "path": "/images/articles/generated/guide-castor-tiger-moth-identify-1f682613601b.webp"
+  }
+}

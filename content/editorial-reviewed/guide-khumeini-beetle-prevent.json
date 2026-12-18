@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-khumeini-beetle-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "2d2faa84207735fd3dd8c587dec85c60246940563632ff08e6eb69fb25d3d772",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו מחקרי פעילות בוגרים באמצעות מלכודות אור וחשיבות המניעה סביב פתחים, וההבחנה בין מטרד בוגרים לבין נזק השורשים.",
+    "sources": [
+      [
+        "Argaman — original morphological redescription of Israeli Maladera matrida",
+        "https://ij-entomology.online/ojs/public/journals/1/archives/IJE-1990.Argaman-OCR.pdf"
+      ],
+      [
+        "Yathom et al. — phenology in Israel",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1439-0418.1994.tb00763.x"
+      ],
+      [
+        "Scarabaeoidea taxonomy — synonym and ecology",
+        "https://www.glaphyridae.com/Sericinae/M_insanabilis.html"
+      ],
+      [
+        "Israel Nature Site — Sericinae",
+        "https://israel-nature-site.com/?page_id=7699"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Closed screen at patio opening and shielded downward wall lamp in dusk light, no visible insects, demonstrating physical exclusion and reduced attraction to doorway.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Closed screen at patio opening and shielded downward wall lamp in dusk light, no visible insects, demonstrating physical exclusion and reduced attraction to doorway.",
+      "limitations": "Context-only preventive illustration, no animal is visible, no anatomical or species identification claimed.",
+      "imageSha256": "9de3584253544723f7ac0f84ebaee2407595ee7a795b1072e457e3b7f38bfa2c",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural. Asset: Itchy prevention guide. At dusk, a typical Israeli apartment terrace with a properly fitted insect-screen door closed and a practical shielded outdoor wall light directing warm light downward away from the opening. Garden beyond, comfortable interior lighting behind mesh screen. Clean paving and realistic architectural details. No insect, no chemical treatment. Horizontal 16:9 natural photorealistic editorial image, authentic modest Israeli residential setting, natural scale and convincing materials, no text, logo, watermark, collage, or chemicals. No visible animal or arthropod whatsoever; focus on environmental prevention only.",
+    "sha256": "9de3584253544723f7ac0f84ebaee2407595ee7a795b1072e457e3b7f38bfa2c",
+    "path": "/images/articles/generated/guide-khumeini-beetle-prevent-9de358425354.webp"
+  }
+}

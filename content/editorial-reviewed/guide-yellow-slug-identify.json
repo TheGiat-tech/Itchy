@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-yellow-slug-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "e850feb90b496ebab8f4b523c06797dbbd02782720db3dfdce1b4c5ce67aee28",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "נבדקו תכונות הזיהוי במגדיר המקומי וב־RHS: גוון מנומר, מחושים אפרפרים־כחולים והבדלים בין מיני חשופיות. סימן ריר אינו זיהוי ודאי.",
+    "sources": [
+      [
+        "מוזיאון הטבע — מגדיר חשופיות בישראל",
+        "https://citizen-science.smnh.tau.ac.il/main-shell-shape/חשופית/"
+      ],
+      [
+        "RHS — comparative cellar slug ID guide",
+        "https://www.rhs.org.uk/science/pdf/slug-id-guide.pdf"
+      ],
+      [
+        "University of Minnesota — slug management",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/slugs"
+      ],
+      [
+        "UC IPM — snails and slugs",
+        "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Yellow-green mottled shell-less slug at a damp door threshold, two bluish grey upper eyestalks and one lower tentacle visible, mantle and tapered tail plausible; wet streak trails behind.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Yellow_slug.JPG",
+        "https://commons.wikimedia.org/wiki/File:Yellow_Cellar_Slug_(Limacus_flavus).jpg"
+      ],
+      "findings": "Yellow-green mottled shell-less slug at a damp door threshold, two bluish grey upper eyestalks and one lower tentacle visible, mantle and tapered tail plausible; wet streak trails behind.",
+      "limitations": "Far-side lower sensory tentacle is occluded. Exact length is not measurable; species-level separation from L. maculatus is not conclusive.",
+      "imageSha256": "a0e73167b2841d4dad61f0a8148e432ee61d3b698c5444cbff8a3e28f4775df1",
+      "taxon": "Limacus flavus (illustrative)",
+      "scientificReferences": [
+        "https://citizen-science.smnh.tau.ac.il/main-shell-shape/חשופית/",
+        "https://www.rhs.org.uk/science/pdf/slug-id-guide.pdf",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/slugs",
+        "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+      ],
+      "observedFeatures": [
+        "Yellow-green body with irregular light and dark mottling",
+        "Long bluish-grey upper eyestalks",
+        "One short lower sensory tentacle visible",
+        "Rounded anterior mantle shield with lateral opening",
+        "Shell-less elongated body and tapered tail"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use case: photorealistic-natural, original horizontal 16:9 editorial photograph for an Israeli pest identification article. Reference photo(s) are for anatomical accuracy ONLY, not for copying composition, setting, or pixels. Depict the animal in a new natural scene, biologically plausible proportions and natural scale, sharp subject, realistic lighting and textures. No lettering, watermark, collage, or human contact. Early morning stone threshold by an Israeli garden door, a single adult Limacus flavus yellow cellar slug naturally crawling on slightly damp tile. Accurate elongated soft yellow-green body with irregular gray-brown mottling, broad oval anterior mantle shield, subtle pale longitudinal stripe toward tail, pointed tapered posterior and muscular foot in contact with surface. Four tentacles total: two longer blue-gray upper eye stalks with tiny dark eyes at tips, two shorter lower sensory tentacles. No shell, no antennae beyond those four, no legs, no segmented worm. Realistic adult several centimeters long relative to tile joints and plant leaf; thin slime glistens behind, natural side dorsal angle. Show doorway and garden softly in background.",
+    "sha256": "a0e73167b2841d4dad61f0a8148e432ee61d3b698c5444cbff8a3e28f4775df1",
+    "path": "/images/articles/generated/guide-yellow-slug-identify-a0e73167b284.webp"
+  }
+}
