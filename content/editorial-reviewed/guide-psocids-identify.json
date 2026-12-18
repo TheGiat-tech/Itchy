@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-psocids-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "579271acc849441e7f64b2248d1910b679e788df2d304e63838fb5701ee17d8f",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University of Minnesota confirms indoor wingless Liposcelis, association with humidity and fungi, lack of harm to people and pets, and moisture reduction as primary management.",
+    "sources": [
+      [
+        "אוניברסיטת מינסוטה – פסוקאים במבנים",
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/booklice-barklice"
+      ],
+      [
+        "אוניברסיטת פנסילבניה – פסוקאים",
+        "https://extension.psu.edu/booklice"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Single tiny pale booklouse beside a complete screw head on wood, damp-looking wall and books; body smaller than screw head with broad head, fine antenna, wingless segmented abdomen and short legs. Earlier oversized candidate rejected.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Liposcelis_bostrychophila.jpg"
+      ],
+      "findings": "Single tiny pale booklouse beside a complete screw head on wood, damp-looking wall and books; body smaller than screw head with broad head, fine antenna, wingless segmented abdomen and short legs. Earlier oversized candidate rejected.",
+      "limitations": "Far-side antenna and legs partially occluded by lateral viewing angle. Screw gives relative not measured scale. No exact species assignment is claimed.",
+      "imageSha256": "882c43a8eecbe32531e15d1a59e7838b69bbbfb53c08dab4890163c9f731e76b",
+      "taxon": "Liposcelis spp.",
+      "scientificReferences": [
+        "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/booklice-barklice",
+        "https://extension.psu.edu/booklice"
+      ],
+      "observedFeatures": [
+        "Relatively broad rounded ochre head",
+        "Fine threadlike antenna visible",
+        "Small dark lateral eye",
+        "Wingless elongated pale segmented abdomen",
+        "Short jointed legs visible along thorax"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create an original exacting macro editorial photograph for a booklice identification guide. Use the supplied genuine Liposcelis bostrychophila specimen photo for anatomical shape ONLY. Dutch-angle top-down macro photograph of a wooden book shelf, with one COMPLETE ordinary 6 millimeter diameter Phillips screw head in the same focal plane, and a SINGLE minute cream-brown Liposcelis booklouse about 1–1.5 millimeters long next to it. IMPORTANT: from head to abdomen its body length is less than ONE QUARTER of the full screw head diameter; the whole circular screw head must fit within the shot, and both insect and screw head in focus. Distinct wingless broad rounded head, two fine thread antennae, narrow thorax, three pairs of short thin jointed legs, flattened subtly segmented translucent abdomen. Anatomically realistic, no wings, no ant waist, no termite mandibles, no jumping hind legs. Books and slightly damp plaster wall soft-focus in background, realistic wood texture, no giant bug. Natural daylight, original horizontal composition, no labels, text or watermark.",
+    "sha256": "882c43a8eecbe32531e15d1a59e7838b69bbbfb53c08dab4890163c9f731e76b",
+    "path": "/images/articles/generated/guide-psocids-identify-882c43a8eecb.webp"
+  }
+}

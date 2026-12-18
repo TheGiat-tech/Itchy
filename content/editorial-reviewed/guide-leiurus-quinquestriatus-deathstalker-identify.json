@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-leiurus-quinquestriatus-deathstalker-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "c385cd97fde8174484a06be2ea51e5f702fcdbfcf426b55b6b758ab5489072f0",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "2014 taxonomy elevates Leiurus hebraeus to species rank. Israeli species account confirms the dark fifth posterior segment may vary and is not diagnostic. Ministry of Health requires immediate 101 contact after any scorpion sting.",
+    "sources": [
+      [
+        "Lowe ואחרים – סקירה טקסונומית של Leiurus",
+        "https://mds.marshall.edu/euscorpius/vol2014/iss191/1/"
+      ],
+      [
+        "מדע גדול בקטנה – עקרבי ישראל",
+        "https://www.lbscience.org/blog/2018/09/14/הכירו-את-עקרבי-ישראל/"
+      ],
+      [
+        "משרד הבריאות – עקיצות ונשיכות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Original yellow scorpion on pale limestone gravel; narrow pincers, slender jointed walking legs, olive-yellow dorsal plates, raised articulated metasoma with darker distal segment and curved sting. Pebbles provide context, not exact scale.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Leiurus_hebraeus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Leiurus_hebraeus_6604869.jpg"
+      ],
+      "findings": "Original yellow scorpion on pale limestone gravel; narrow pincers, slender jointed walking legs, olive-yellow dorsal plates, raised articulated metasoma with darker distal segment and curved sting. Pebbles provide context, not exact scale.",
+      "limitations": "Several proximal limb attachments partially overlap; not a specimen photograph. Exact species and measured size cannot be established from illustration alone.",
+      "imageSha256": "e9a3b1fba0485ca3e2b67670b3351673d3be7ac7c6dadfb774225d169782ceda",
+      "taxon": "Leiurus hebraeus",
+      "scientificReferences": [
+        "https://mds.marshall.edu/euscorpius/vol2014/iss191/1/",
+        "https://www.lbscience.org/blog/2018/09/14/הכירו-את-עקרבי-ישראל/",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      "observedFeatures": [
+        "Pale yellow slender pedipalps with long thin pincers",
+        "Olive-grey segmented dorsal abdomen",
+        "Slender jointed yellow walking legs",
+        "Articulated narrow curved metasoma with darker distal segment",
+        "Distinct venom bulb and curved aculeus"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Use the two supplied genuine photographs ONLY as biological morphology references for Israeli Leiurus hebraeus, not their composition. Generate a new horizontal editorial nature photograph of a SINGLE Israeli yellow scorpion on limestone gravel beside a garden path, seen from low overhead oblique angle. Animal length around 6–8 cm, comparable to a few small stone pebbles; wider environment visible. Exactly eight slender walking legs in four pairs and two long very slender pedipalps with thin delicate pincers, broad segmented pale golden/yellow to olive-grey abdomen, five articulated narrow yellow metasomal segments ending in a distinct venom bulb with a curved sting; darker distal (fifth) segment may be visible, genuine species coloration matching actual photos. All limbs anatomically rooted, no extra claws or legs, no exaggerated thick pincers. Natural soft evening light and authentic Israeli dry limestone, scorpion recognizable and in focus. No person, no handling, no text, no watermark.",
+    "sha256": "e9a3b1fba0485ca3e2b67670b3351673d3be7ac7c6dadfb774225d169782ceda",
+    "path": "/images/articles/generated/guide-leiurus-quinquestriatus-deathstalker-identify-e9a3b1fba048.webp"
+  }
+}

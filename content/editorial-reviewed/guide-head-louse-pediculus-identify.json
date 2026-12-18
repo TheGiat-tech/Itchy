@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-head-louse-pediculus-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "bc9b578d2140ab0826805bbb179b4de2a7bcb51160e6941731b06c2d4298ec23",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC identifies live adult or nymph as best evidence of active infestation, hair-to-hair transmission, and no stigma. Fine-toothed comb helps with identification. Local school policies should be checked.",
+    "sources": [
+      [
+        "CDC – זיהוי כיני ראש",
+        "https://www.cdc.gov/lice/about/head-lice.html"
+      ],
+      [
+        "CDC – בדיקה ומעקב",
+        "https://www.cdc.gov/lice/caring-head/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Relaxed clothed child, parent inspecting hair by the ear, fine-toothed comb on table; no parasite or lesion depicted.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Relaxed clothed child, parent inspecting hair by the ear, fine-toothed comb on table; no parasite or lesion depicted.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "a94bb5abe528a65ced243b15d7f7c956113fad089e4fdcf343e48ab1851fb12e",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic landscape editorial photograph: calm fully clothed school-age child, parent gently parts child's hair at nape behind ear near bright window in Israeli apartment; a fine-toothed head lice comb on nearby table. Child comfortable, private respectful composition, realistic fingers and hair, natural daylight. No enlarged parasite, no visible louse, no rash, no brands, text or watermark. Single documentary scene.",
+    "sha256": "a94bb5abe528a65ced243b15d7f7c956113fad089e4fdcf343e48ab1851fb12e",
+    "path": "/images/articles/generated/guide-head-louse-pediculus-identify-a94bb5abe528.webp"
+  }
+}

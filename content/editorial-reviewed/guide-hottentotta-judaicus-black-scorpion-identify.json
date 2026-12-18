@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-hottentotta-judaicus-black-scorpion-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "c6b3c3d6dc90d1d72ef62f0b113e6ce8a2a28d7463cdcde2392db72d5e375145",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli species account distinguishes Hottentotta judaicus from other dark scorpions; KKL gives local habitat and size up to about 6 cm. Health Ministry recommends immediate 101 contact for every scorpion sting.",
+    "sources": [
+      [
+        "קק״ל – הכשות ועקיצות",
+        "https://www.kkl.org.il/education/field_active/take_action/bites-and-stings/"
+      ],
+      [
+        "מדע גדול בקטנה – עקרבי ישראל",
+        "https://www.lbscience.org/blog/2018/09/14/הכירו-את-עקרבי-ישראל/"
+      ],
+      [
+        "משרד הבריאות – עקיצות ונשיכות",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Small dark scorpion on single paving block near threshold screw; granular dorsal plates, paired slender pincers with long fingers, articulated tail and curved sting. Earlier oversized candidate rejected.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53718_hottentotta_judaicus.jpg",
+        "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53717_hottentotta_judaicus.jpg"
+      ],
+      "findings": "Small dark scorpion on single paving block near threshold screw; granular dorsal plates, paired slender pincers with long fingers, articulated tail and curved sting. Earlier oversized candidate rejected.",
+      "limitations": "Some segments and limb origins overlap from this perspective. Relative scale is plausible, not measured. Species cannot be independently determined from synthetic image.",
+      "imageSha256": "04187d2ba20f7bceb2433ecc2484d20130d05e7e8521c2d9b4b9272172d4ee0b",
+      "taxon": "Hottentotta judaicus",
+      "scientificReferences": [
+        "https://www.kkl.org.il/education/field_active/take_action/bites-and-stings/",
+        "https://www.lbscience.org/blog/2018/09/14/הכירו-את-עקרבי-ישראל/",
+        "https://me.health.gov.il/parenting/raising-children/safe-environment/first-aid/bites-and-stings-first-aid/"
+      ],
+      "observedFeatures": [
+        "Dark brown-black granular dorsal surface",
+        "Segmented ridged abdomen",
+        "Two fairly narrow pedipalps with elongated fingers",
+        "Slender jointed walking legs in natural arrangement",
+        "Curved articulated dark metasoma and sting"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic original field editorial photograph of a small adult Judean black scorpion Hottentotta judaicus beside the bottom of an exterior limestone wall near an Israeli home. Supplied real species photographs are for morphology alone. View from ABOVE diagonally, not low-angle enlarged foreground: include a clearly visible ordinary 10 cm wide paving block and a 5 mm metal screw head set into the door threshold nearby to establish scale. Animal including tail only about 5–6 cm, less than the width of one 10 cm paving block, positioned entirely on one block; the realistic small scorpion must occupy less than 22 percent of image width. Show exactly four pairs of walking legs, plus one pair of relatively narrow pedipalps with slender opposed fingers, very dark brown granular ridge texture, segmented abdomen, five anatomically separate tapering metasomal segments and one distinct oval telson with curved stinger. Normal nonaggressive position, legs spread naturally, head and tail distinguishable. Light-colored Israeli stone doorway context, natural daylight, horizontal landscape editorial photograph, no human, no contact, no logos, no letters or watermark.",
+    "sha256": "04187d2ba20f7bceb2433ecc2484d20130d05e7e8521c2d9b4b9272172d4ee0b",
+    "path": "/images/articles/generated/guide-hottentotta-judaicus-black-scorpion-identify-04187d2ba20f.webp"
+  }
+}
