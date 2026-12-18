@@ -1,11 +1,11 @@
 {
   "authored": 150,
-  "staged": 140,
-  "published": 140,
+  "staged": 150,
+  "published": 150,
   "total": 150,
-  "morphologyReviewed": 122,
+  "morphologyReviewed": 133,
   "morphologyTarget": 150,
-  "legacyReviewPending": 18,
+  "legacyReviewPending": 17,
   "mode": "offline-reviewed",
   "publication": "progressive",
   "updatedAt": "2026-12-18"
