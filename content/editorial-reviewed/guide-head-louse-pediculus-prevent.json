@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-head-louse-pediculus-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "ce684a0f7687e8c60aed844cc4080564508cfa61239fba0b0957e6abd7b39624",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms follow-up checks, product-specific retreatment intervals, need to avoid unnecessary repeated application, and targeted cleaning rather than environmental fumigation.",
+    "sources": [
+      [
+        "CDC – טיפול בכיני ראש",
+        "https://www.cdc.gov/lice/treatment/"
+      ],
+      [
+        "CDC – בדיקה ומעקב",
+        "https://www.cdc.gov/lice/caring-head/"
+      ],
+      [
+        "CDC – טיפול קליני",
+        "https://www.cdc.gov/lice/hcp/clinical-care/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Gentle follow-up combing with a fine-toothed comb, relaxed clothed child, clean bathroom context without chemical products or visible parasite.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Gentle follow-up combing with a fine-toothed comb, relaxed clothed child, clean bathroom context without chemical products or visible parasite.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "5b697ff2c7199a90b790e2a1b9700bf31ceccd16d35b626c61e5a5d4635040b2",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic landscape editorial photo in ordinary Israeli home bathroom, seated fully clothed relaxed school-age child, parent gently combs a small section of hair using a fine-toothed lice comb close to scalp, clean towel on counter and mirror out of focus. Natural unbranded fine-tooth comb clearly visible, realistic hands and hair, respectful non-stigmatizing look, no chemicals, no visible insect, no text or watermark. One natural scene.",
+    "sha256": "5b697ff2c7199a90b790e2a1b9700bf31ceccd16d35b626c61e5a5d4635040b2",
+    "path": "/images/articles/generated/guide-head-louse-pediculus-prevent-5b697ff2c719.webp"
+  }
+}

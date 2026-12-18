@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cave-tick-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "12b0d18f30ae2cb9331692aa3c559d12ac450a57af9f668045861eb1c30fca3d",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Israeli environmental ministry identifies Ornithodoros tholozani and relapsing fever risk. Israeli clinical research documents cave exposure; prompt medical evaluation of fever with relevant exposure history is appropriate.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה – קרצית המערות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterIndex=9"
+      ],
+      [
+        "מחקר ישראלי – קדחת חוזרת באזור ירושלים",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7510688/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Rocky limestone cave opening, dry scrub, distant visitors walking outdoors, no entry and no visible tick.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Rocky limestone cave opening, dry scrub, distant visitors walking outdoors, no entry and no visible tick.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "ff143540cae4d8fffc425714d046e0fc6dfb9289c54a51bbaccef336602bdfa9",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Natural documentary landscape photograph, dry Israeli limestone hillside (Judean foothills), distant existing rocky cave entrance visible from an outdoor hiking footpath, tiny adult visitors staying OUTSIDE at safe distance only, sunlit scrub and limestone terrain, shaded cave exterior, emphasize real exposure setting rather than a parasite. No visible tick, no person entering, no signs with writing, no overlay, no text or watermark. Horizontal.",
+    "sha256": "ff143540cae4d8fffc425714d046e0fc6dfb9289c54a51bbaccef336602bdfa9",
+    "path": "/images/articles/generated/guide-cave-tick-identify-ff143540cae4.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-cave-tick-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "c8e9551a9c20e0a58ab16bfb45a7f98e27faa131ffe266015e50b756478e84af",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Ministry of Environmental Protection and Israeli epidemiological study confirm risk in cave habitats; avoidance and compliance with site instructions, not visual assessment of a cave, are the primary practical controls.",
+    "sources": [
+      [
+        "המשרד להגנת הסביבה – קרצית המערות",
+        "https://www.gov.il/he/pages/protection_from_sanitary_pests?chapterIndex=9"
+      ],
+      [
+        "מחקר ישראלי – קדחת חוזרת באזור ירושלים",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7510688/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Hikers on clearly marked outdoor path with map, long trousers and shoes, cave opening at a distance. No tick or cave entry depicted.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Hikers on clearly marked outdoor path with map, long trousers and shoes, cave opening at a distance. No tick or cave entry depicted.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "93e9a9be7e8a16a0a64f63ade7abfcbca2c760cb6f6934ca39f5e2282b9708be",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original realistic landscape editorial photo of ordinary hiking group/family on outdoor marked hiking path in Israeli limestone hills, long trousers and normal hiking shoes, adults looking at folded paper route map, rocky cave entrance clearly visible at a safe distance to side, everyone remains OUTSIDE on path, no one entering or touching cave walls. Natural daylight, authentic geography. No visible tick, no written signage, no legible text or watermark.",
+    "sha256": "93e9a9be7e8a16a0a64f63ade7abfcbca2c760cb6f6934ca39f5e2282b9708be",
+    "path": "/images/articles/generated/guide-cave-tick-prevent-93e9a9be7e8a.webp"
+  }
+}

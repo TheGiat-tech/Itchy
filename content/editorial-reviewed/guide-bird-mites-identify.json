@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-bird-mites-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "c3d721e8e3dc9afcd3f1437b8fc817fa06a6fb8c35b406af1554d59accb61973",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "University extension sources confirm bird-associated mites are tiny, migrate after nestlings leave, may bite humans, and are often mistaken for other pests. Skin irritation alone is not diagnostic.",
+    "sources": [
+      [
+        "אוניברסיטת מרילנד – קרציוני עופות",
+        "https://www.extension.umd.edu/resource/bird-mites"
+      ],
+      [
+        "אוניברסיטת יוטה – קרציוני עופות",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/bird-mites"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Empty realistic twig nest outside closed apartment window, viewed safely from inside. No bird mite or skin lesion depicted.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Empty realistic twig nest outside closed apartment window, viewed safely from inside. No bird mite or skin lesion depicted.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "470ae6af80e846e09437a46de765cd9156c38447a7618a45fc4f2f48187da10d",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic landscape editorial scene inside an Israeli apartment, view out through a clearly CLOSED window with an indoor sill and curtain in foreground, showing a small realistic abandoned pigeon twig nest on the exterior ledge, outside the closed glass. No birds, no eggs or chicks, no mites visible, no person handling nest, realistic urban Israeli building, natural sunlight, understated natural composition. No text, logo, watermark, arrows or collage.",
+    "sha256": "470ae6af80e846e09437a46de765cd9156c38447a7618a45fc4f2f48187da10d",
+    "path": "/images/articles/generated/guide-bird-mites-identify-470ae6af80e8.webp"
+  }
+}

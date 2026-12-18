@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-dog-tick-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "fba8e5d20338561fd02bfb0995b394f87021c103d521f6a808d380838f5e1b09",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "CDC confirms routine checks near ears, indoor infestation by brown dog ticks, veterinary preventive products, and prompt removal of attached ticks in humans with fine-tipped tweezers.",
+    "sources": [
+      [
+        "CDC – מניעת קרציות בחיות מחמד",
+        "https://www.cdc.gov/ticks/prevention/preventing-ticks-on-pets.html"
+      ],
+      [
+        "CDC – הסרת קרצית שנצמדה לאדם",
+        "https://www.cdc.gov/ticks/after-a-tick-bite/"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Calm dog, manual ear-fur inspection, washable bed and baseboard in context. No tick depicted; no removal procedure or injury.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Calm dog, manual ear-fur inspection, washable bed and baseboard in context. No tick depicted; no removal procedure or injury.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "82ea160318edc41a057c47cd8c1f16883eb394c4673ffebc28db1a6430bf74b7",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Photorealistic landscape editorial image for an Israeli pest information guide. Adult owner carefully parts fur near relaxed medium-sized dog's ear, in ordinary Israeli living room with the washable dog bed and baseboard conspicuously visible. Gentle non-invasive inspection, no tool, no visible tick, no bites, no injury, no chemical treatment. Authentic human hands and dog fur, natural daylight, balanced horizontal framing. No text, logos, watermark or collage.",
+    "sha256": "82ea160318edc41a057c47cd8c1f16883eb394c4673ffebc28db1a6430bf74b7",
+    "path": "/images/articles/generated/guide-dog-tick-identify-82ea160318ed.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-bird-mites-prevent",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "c313640f62978936011e02bcc4b442b533af1155b307eb38cded1b1b891033dc",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "Extension sources confirm source-nest management and exclusion are central; residual activity merits identification. Avoid unsafe access or disturbing active nests; professional assistance when needed.",
+    "sources": [
+      [
+        "אוניברסיטת מרילנד – קרציוני עופות",
+        "https://www.extension.umd.edu/resource/bird-mites"
+      ],
+      [
+        "אוניברסיטת יוטה – קרציוני עופות",
+        "https://extension.usu.edu/planthealth/ipm/structural-pest-id-guide/bird-mites"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "AC condenser and empty twig nest outside window, view from interior, no handling, climbing, chemicals or visible mites.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "AC condenser and empty twig nest outside window, view from interior, no handling, climbing, chemicals or visible mites.",
+      "limitations": "Context-only editorial illustration: no arthropod is depicted; no anatomical or species identification is claimed.",
+      "imageSha256": "a308abf934d2d3785d7ec038c15fe5abf89a746a7b4af27dcbd8e9aee82f1fd4",
+      "noVisibleArthropod": true
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Original photorealistic landscape editorial image for pest prevention: from safely inside ordinary Israeli apartment at a utility balcony window, view external AC outdoor condenser on utility balcony next to wall, old empty pigeon twig nest visible at safe distance behind/beside condenser. No person climbing or reaching, no spray, no bird or mite visible. Authentic architecture, realistic unit and nest size, daylight. No text, logos, watermark, collage.",
+    "sha256": "a308abf934d2d3785d7ec038c15fe5abf89a746a7b4af27dcbd8e9aee82f1fd4",
+    "path": "/images/articles/generated/guide-bird-mites-prevent-a308abf934d2.webp"
+  }
+}
