@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-fruit-fly-prevent",
-  "draftSha256": "a41a6652e236865e6517d3d3c74123090d33deba675d8b6a63067e792bd53e99",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "5c4b208ea17df3b6bcf9c1bfae0c76292eb2a2764201de69caf56e26d0c98dc0",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",

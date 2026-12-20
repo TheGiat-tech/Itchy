@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-german-cockroach-prevent",
-  "draftSha256": "2be60436abfaa2340e35d4c01f0a4f0447afd3052b64e67e235b347847b7ead5",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "62944273df053a95280e8217f15acb5021b4af650ed4b75450db02b70d14cad1",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -26,19 +26,29 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "Direct inspection shows an adult using a flashlight at an accessible kitchen kickboard beside a dishwasher with a small cockroach at the seam. No dismantling, no exposed wiring, no text or overt chemical use.",
+    "findings": "At native resolution, an adult checks an accessible kickboard with a light beside a dishwasher. No cockroach or other visible arthropod and no risky appliance disassembly. Appropriate prevention context.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "imageSha256": "4ff9029fafc13678e2abeac3b647c07fc3b8520ab6087bc5086d29a3c7d8fd77",
+      "referenceImages": [],
+      "findings": "At native resolution, an adult checks an accessible kickboard with a light beside a dishwasher. No cockroach or other visible arthropod and no risky appliance disassembly. Appropriate prevention context.",
+      "limitations": "No species is depicted; this prevention scene demonstrates visual inspection only.",
+      "noVisibleArthropod": true
     }
   },
   "image": {
     "provider": "chatgpt-imagegen",
-    "prompt": "Create one ORIGINAL photorealistic landscape editorial photograph for a Hebrew public-facing pest prevention article. Realistic editorial photograph in a small but tidy Israeli kitchen. An adult is visually inspecting the accessible kickboard beside a dishwasher and sink using a small flashlight, with closed food storage containers in the background. Show natural apartment details and plausible perspective, no appliance disassembly, no exposed wiring, no pesticide bottles. A tiny German cockroach may be visible near the cabinet seam, accurately scaled and striped. Horizontal magazine photograph, soft indoor light, no text. Compose a natural 16:9 website hero image with the pictured environment and its relationship to the article clearly recognizable. Aim for believable anatomy, correct scale, natural photographic texture, and calm authoritative public education. No letters, captions, watermarks, branding, stock-photo collage or exaggerated pest size.",
-    "sha256": "fc756b1c99160a88fb8d7ac1dfa051a1bccabf5912f5334940f081983b882434",
-    "path": "/images/articles/generated/guide-german-cockroach-prevent-fc756b1c9916.webp"
+    "prompt": "Original realistic home kitchen prevention illustration with an adult crouched safely using a flashlight to inspect the cabinet toe-kick near a dishwasher and sink. Visible ordinary kitchen, no dismantling, no exposed wiring, no pesticide, no visible insect, text or watermark.",
+    "sha256": "4ff9029fafc13678e2abeac3b647c07fc3b8520ab6087bc5086d29a3c7d8fd77",
+    "path": "/images/articles/generated/guide-german-cockroach-prevent-4ff9029fafc1.webp"
   }
 }

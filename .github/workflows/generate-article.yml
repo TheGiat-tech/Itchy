@@ -5,6 +5,7 @@ on:
     paths:
       - 'content/editorial-reviewed/**'
       - 'content/editorial-publication-policy.json'
+      - 'public/images/articles/licensed/**'
       - 'scripts/editorial-*.mjs'
       - '.github/workflows/generate-article.yml'
   pull_request:
@@ -16,6 +17,8 @@ on:
       - 'content/articles/**'
       - 'content/editorial-reviewed/**'
       - 'public/images/articles/generated/**'
+      - 'public/images/articles/licensed/**'
+      - 'app/articles/**'
       - 'content/pests/**'
       - '.github/workflows/generate-article.yml'
       - '.github/workflows/fix-article-images.yml'

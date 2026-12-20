@@ -41,6 +41,29 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg",
+        "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus.jpg"
+      ],
+      "findings": "Native-resolution crop shows a stocky brown rodent with thick coarse fur, relatively small ears in relation to the rounded head, blunt muzzle, whiskers and thick-based tail. This is consistent with the named brown rat photograph and UC IPM description, in plausible ground and shrub habitat.",
+      "limitations": "Tail tip is obscured by vegetation, so the ratio of tail to head-and-body length cannot be established; species identity is illustrative only.",
+      "imageSha256": "5231f719798ce08011fc5b3e892580ba4c41dc9ec7ec372e197dd4ad43d70d4f",
+      "taxon": "Rattus norvegicus",
+      "scientificReferences": [
+        "https://ipm.ucanr.edu/home-and-landscape/rats/"
+      ],
+      "observedFeatures": [
+        "Stocky rounded brown body",
+        "Relatively small rounded ears",
+        "Blunt brown muzzle and whiskers",
+        "Thick-based bare tapering tail",
+        "Ground-level body posture"
+      ]
     }
   },
   "image": {

@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-termites-identify",
-  "draftSha256": "adac3aa57f7e2a597cbc4cc3992d5f12ad01123c85e28cd5a2007fb1a811cec0",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "e2545b308909f9aecd0ce4fab56fc69fd5a8f9c7e3c5704d212fb72e99f8a51c",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -26,19 +26,29 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "First version rejected for overly large wings. Replacement inspected: subtle scattered translucent shed wings on a broad windowsill adjacent to wooden jamb, with a narrow earthen-looking track at floor level. Contextual and suggestive rather than a diagnostic record, no text or watermark.",
+    "findings": "Inspected full scene and compared mud shelter tube appearance against Wikimedia Commons Termite_tubes-1.jpg and UC IPM subterranean termite guidance; a narrow earthen tube at the base of a wooden frame is plausible. No insect is depicted.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "imageSha256": "f821ec10ca8aedf8d5d235813db8f28cc561dd65a58f64a45b9dd3a250f9ed19",
+      "referenceImages": [],
+      "findings": "Inspected full scene and compared mud shelter tube appearance against Wikimedia Commons Termite_tubes-1.jpg and UC IPM subterranean termite guidance; a narrow earthen tube at the base of a wooden frame is plausible. No insect is depicted.",
+      "limitations": "This is an illustration of a suspicious sign, not confirmed termite activity or a species identification.",
+      "noVisibleArthropod": true
     }
   },
   "image": {
     "provider": "chatgpt-imagegen",
-    "prompt": "Original photorealistic horizontal 16:9 environmental editorial illustration of a modest Israeli apartment window and adjacent wooden door frame with minor signs of possible subterranean termite activity. On the windowsill, show only a very small scattered group of delicate translucent shed insect wings, each roughly 6–9 mm long in real-world scale and no larger than a grain of rice. The sill looks 15–20 cm deep. The wings should be subtle, not dominant, not leaves or giant insect wings; similar length and sparse fine veins. Along the lower edge of the nearby door jamb, show a discreet pencil-thin earthen shelter tube about 3–5 mm wide, following a natural crevice from floor to wood. Keep damage modest and plausible. The room and window are the primary context; no large bugs, no structural collapse, no words, overlays or branding. Soft daylight, natural documentary composition.",
-    "sha256": "680388a2fbdced2e1ae7f372687d87db1c1a7539c0ea3074ea59985599234573",
-    "path": "/images/articles/generated/guide-termites-identify-680388a2fbdc.webp"
+    "prompt": "Original signs-only realistic editorial photo showing a narrow brown earthen termite shelter tube running vertically at the lower junction of a wooden doorframe and white wall, beside a normal indoor tiled floor and skirting. Natural light, no visible insects, markings or text.",
+    "sha256": "f821ec10ca8aedf8d5d235813db8f28cc561dd65a58f64a45b9dd3a250f9ed19",
+    "path": "/images/articles/generated/guide-termites-identify-f821ec10ca8a.webp"
   }
 }

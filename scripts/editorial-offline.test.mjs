@@ -4,11 +4,11 @@ import fs from "node:fs";
 import path from "node:path";
 import {authoredDrafts} from "./editorial-bot.mjs";
 import {verifyRecord, manuscriptHash, morphologyReviewPassed, seedMorphologyReady, seedPublicationAllowed} from "./editorial-offline.mjs";
-const p="content/editorial-reviewed/guide-house-ants-identify.json";
+const p="content/editorial-reviewed/guide-german-cockroach-identify.json";
 const r=JSON.parse(fs.readFileSync(p,"utf8"));
 const d=authoredDrafts().get(r.id);
 const b=fs.readFileSync(path.join("public",r.image.path));
-test("actual original kitchen image and authored article are bound to review evidence",()=>{
+test("actual original generated kitchen image and authored article are bound to review evidence",()=>{
  assert.equal(verifyRecord(r,d,b),true);
  assert.equal(r.draftSha256,manuscriptHash(d));
 });
@@ -48,4 +48,24 @@ test("progressive release permits only the exact previously approved legacy imag
  assert.equal(seedMorphologyReady([legacy],1),false);
  const context={...r,visualReview:{...r.visualReview,morphology:{version:1,pass:true,mode:"context-only",imageSha256:r.image.sha256,noVisibleArthropod:true,referenceImages:[],findings:"Synthetic fixture for a prevention scene without animals.",limitations:"No species is depicted in this synthetic test."}}};
  assert.equal(seedPublicationAllowed(context,{}),true);
+});
+
+test("only the seven exact owner-approved licensed documentary photos pass, with attribution and morphology",()=>{
+ const policy=JSON.parse(fs.readFileSync("content/editorial-publication-policy.json","utf8"));
+ const approvals=policy.licensedImageApprovals;
+ assert.equal(Object.keys(approvals).length,7);
+ assert.deepEqual(policy.legacyImageHashes,{});
+ for(const id of Object.keys(approvals)){
+  const row=JSON.parse(fs.readFileSync("content/editorial-reviewed/"+id+".json","utf8"));
+  const draft=authoredDrafts().get(id), image=fs.readFileSync(path.join("public",row.image.path));
+  assert.equal(verifyRecord(row,draft,image,approvals),true);
+  assert.equal(morphologyReviewPassed(row),true);
+  assert.throws(()=>verifyRecord(row,draft,image,{}),"unapproved photo cannot pass");
+  assert.throws(()=>verifyRecord({...row,image:{...row.image,author:"not verified"}},draft,image,approvals));
+  assert.throws(()=>verifyRecord({...row,image:{...row.image,license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0/"}},draft,image,approvals));
+  assert.throws(()=>verifyRecord({...row,image:{...row.image,originalSha256:"0".repeat(64)}},draft,image,approvals));
+  assert.throws(()=>verifyRecord({...row,kind:"weekly"},draft,image,approvals));
+  const corrupt=Buffer.from(image);corrupt[100]^=1;
+  assert.throws(()=>verifyRecord(row,draft,corrupt,approvals));
+ }
 });

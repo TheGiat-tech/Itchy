@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-little-fire-ant-identify",
-  "draftSha256": "0d7e23cc8c4f54b57c9e478c3cc106a599090e100c8efa12ff157afe4dba6765",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "c868f311e2348be5862415d172760eea8b209d6e0192e3c528bdf42f46f0ba88",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -26,19 +26,49 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "The original draft image was rejected for oversized dark ants. Replacement directly inspected: terrace and planting pot with tiny pale amber ants on the rim at unobtrusive scale, no handling or text. Illustrative scene, not a taxonomic diagnostic photograph.",
+    "findings": "Living worker photographed on human skin at Tel Aviv University, identified as Wasmannia auropunctata in source. Orange-brown body, narrow segmented waist and fine jointed appendages are visible; hairs communicate tiny scale.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
-      "originalGeneration": true
+      "originalGeneration": false,
+      "ownerApprovedLicensedPhoto": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "519e3023436e0c898f2344a453c1911b62640161174cbe8a0fa3439e7010e5a7",
+      "taxon": "Wasmannia auropunctata",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Wasmannia.jpg"
+      ],
+      "scientificReferences": [
+        "https://www.gov.il/he/pages/fire-ant"
+      ],
+      "findings": "Living worker photographed on human skin at Tel Aviv University, identified as Wasmannia auropunctata in source. Orange-brown body, narrow segmented waist and fine jointed appendages are visible; hairs communicate tiny scale.",
+      "limitations": "Exact spines, antenna club and complete leg count cannot be resolved from this angle; use as contextual identification illustration, not definitive confirmation.",
+      "observedFeatures": [
+        "Orange brown worker coloration",
+        "Distinct head and thorax",
+        "Narrow waist separating abdomen",
+        "Fine jointed legs visible",
+        "Very small relative to human hairs"
+      ]
     }
   },
   "image": {
-    "provider": "chatgpt-imagegen",
-    "prompt": "A natural original wide 16:9 editorial photo of a bright Israeli balcony, a terracotta pot with soil and foliage in the foreground and balcony furniture visible further away. On the pot lip there is a barely discernible small cluster of TINY pale amber-yellow, almost translucent little fire ant workers (Wasmannia auropunctata), about 1.5 mm long in the real scene — much less than the diameter of a soil pebble, individually barely visible in this wide environmental composition. Avoid any large visible ant bodies. Not a macrophotograph or an identification chart; a quiet illustration of inspecting new planting pots. Soft natural daylight, subtle realistic detail, no person, labels or text.",
-    "sha256": "0d17add5db65048f4aff20e18030f4823d1c8f628ecfc7e9c80ede8cadca58e2",
-    "path": "/images/articles/generated/guide-little-fire-ant-identify-0d17add5db65.webp"
+    "provider": "licensed-photograph",
+    "path": "/images/articles/licensed/guide-little-fire-ant-identify-519e3023436e.webp",
+    "sha256": "519e3023436e0c898f2344a453c1911b62640161174cbe8a0fa3439e7010e5a7",
+    "originalSha256": "c63842fa957f8c84d8ac512b30dca661482a96c016b311064f9b8d4b448d2ed0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasmannia.jpg",
+    "author": "Plegadis",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Converted to WebP, resized within 1800px if needed; no crop or substantive editing.",
+    "taxon": "Wasmannia auropunctata",
+    "sourceNote": "Photographed on human skin at Tel Aviv University, Israel."
   }
 }

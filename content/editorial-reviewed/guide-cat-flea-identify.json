@@ -41,6 +41,16 @@
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "context-only",
+      "referenceImages": [],
+      "findings": "Native-size image inspected: resting cat, textile bed, rug and flea comb on a table. No visible flea or other arthropod, and no anatomical identification is represented.",
+      "limitations": "Contextual household illustration only: no visible arthropod, no anatomical or species identification claimed.",
+      "imageSha256": "8ef0346e8b07a0a7ab0f5ee67653355e242306798bee25e8a81ad641842a1c0f",
+      "noVisibleArthropod": true
     }
   },
   "image": {

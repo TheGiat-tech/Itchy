@@ -3,7 +3,7 @@
     "id": "guide-silverfish-identify",
     "title": "דג כסף באמבטיה: האם החרק הכסוף הזה באמת מזיק?",
     "subtitle": "היצור הקטן שנעלם כשמדליקים את האור אינו דג. מה הוא מחפש בבית, ומתי הופעתו מצדיקה בדיקה?",
-    "imageAlt": "זנבזיף כסוף בגודל טבעי על רצפת חדר רחצה לצד חיבור האריחים והפנל",
+    "imageAlt": "זנבזיף הבתים בגוון כסוף על קיר פנימי, עם שני מחושים ושלושה זיפי זנב",
     "imageBrief": "A photorealistic horizontal editorial illustration of an ordinary Israeli apartment bathroom, viewed at low but natural floor level. A single small silvery silverfish with a tapered flattened body, long antennae and three fine tail filaments moves near the junction of pale tiles and the baseboard. A bathroom cabinet and bath mat establish recognizable environmental context. The insect is about a centimeter long, not enlarged into a monster. Soft evening light, no chemical products, labels, lettering or collage.",
     "sources": [
       [
@@ -47,7 +47,7 @@
     "id": "guide-rice-weevil-identify",
     "title": "נקודות חומות זזות בתוך האורז: איך מזהים חדקונית?",
     "subtitle": "החיפושית הקטנה במזווה יכולה להתפתח בתוך גרגיר שלם, ולכן לא תמיד רואים את הבעיה בתחילתה.",
-    "imageAlt": "גרגירי אורז יבש על צלחת במטבח עם חדקונית זעירה ליד הגרגירים ואריזה פתוחה ברקע",
+    "imageAlt": "חדקוניות אורז בתצלום תקריב על גרגירי דגן",
     "imageBrief": "Wide editorial photograph on the counter of an ordinary Israeli kitchen, showing a shallow white dish of uncooked rice next to an opened unbranded rice bag. A tiny reddish brown rice weevil with a recognizable elongated snout is visible among the grains, with believable scale comparable to the rice grains. Include pantry shelves and countertop as context rather than an isolated insect macro. Soft natural daylight, no text, no brands, no pesticide products, no exaggerated infestation.",
     "sources": [
       [
@@ -97,9 +97,9 @@
   },
   {
     "id": "guide-fruit-fly-identify",
-    "title": "ענן קטן מעל קערת הפירות: לא כל זבוב במטבח מגיע מהחלון",
-    "subtitle": "זבובי תסיסה מנצלים מקורות מזון לחים. כך מבדילים בינם לבין מעופפים אחרים ומחפשים את המקור.",
-    "imageAlt": "זבובי תסיסה קטנים סביב בננה בשלה וקערת פירות על שיש במטבח ביתי",
+    "title": "זבוב התסיסה (דרוזופילה): איך מזהים אותו ליד קערת הפירות?",
+    "subtitle": "זבובי תסיסה (דרוזופילה) מנצלים מקורות מזון לחים. כך מבדילים בינם לבין מעופפים אחרים ומחפשים את המקור.",
+    "imageAlt": "דרוזופילה בתצלום תקריב מהצד, בעלת עיניים אדומות וגוף צהבהב",
     "imageBrief": "A realistic wide editorial photograph of an everyday Israeli kitchen with a ceramic fruit bowl containing ripe bananas and peaches on a stone countertop. A few extremely small tan fruit flies hover close to one overripe fruit, at natural millimeter scale. Show the nearby sink, daylight through a window and recognizable kitchen context. No oversized insects, no exaggerated rotten food or dirt, no text, watermarks, products or staged advertising aesthetic.",
     "sources": [
       [
@@ -123,8 +123,8 @@
   },
   {
     "id": "guide-fruit-fly-prevent",
-    "title": "הזבובונים חוזרים מדי בוקר? בדקו את חמש הפינות האלה במטבח",
-    "subtitle": "משגרת מיחזור הבקבוקים ועד לפח ולירקות המאוחסנים: דרכים מעשיות לצמצם זבובי תסיסה.",
+    "title": "זבובי תסיסה (דרוזופילה) חוזרים מדי בוקר? בדקו חמש פינות במטבח",
+    "subtitle": "משגרת מיחזור הבקבוקים ועד לפח ולירקות המאוחסנים: דרכים מעשיות לצמצם זבובי תסיסה (דרוזופילה).",
     "imageAlt": "אדם שוטף בקבוקים למיחזור ליד כיור מטבח, כשקערת פירות ופח סגור נראים בסביבה",
     "imageBrief": "Wide photorealistic editorial lifestyle photograph in a normal Israeli apartment kitchen. An adult rinses an empty drink bottle beside the sink before placing it in a recycling container. A fruit bowl and closed waste bin are visible elsewhere in the same scene, tying the practical activity to potential fruit fly sources. Realistic hand anatomy and household scale, natural morning light, no logos, no lettering, no chemicals, no oversized insect or collage.",
     "sources": [

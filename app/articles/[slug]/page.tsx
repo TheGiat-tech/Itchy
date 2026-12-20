@@ -180,6 +180,14 @@ export default async function ArticlePage({ params }: Props) {
               className="w-full h-auto object-cover"
               loading="lazy"
             />
+            {frontmatter.imageProvider === "Licensed documentary photograph" && frontmatter.imageCredit && frontmatter.imageSource && frontmatter.imageLicense && frontmatter.imageLicenseUrl && (
+              <div className="px-4 py-3 text-xs leading-relaxed text-gray-600 border-t border-gray-100 bg-gray-50" dir="rtl">
+                צילום: <a className="underline" href={frontmatter.imageSource} target="_blank" rel="noopener noreferrer">{frontmatter.imageCredit}</a>
+                {" · "}<a className="underline" href={frontmatter.imageLicenseUrl} target="_blank" rel="noopener noreferrer">{frontmatter.imageLicense}</a>
+                {" · "}{frontmatter.imageTaxon}
+                {" · הותאם לפורמט WebP ולגודל תצוגה, ללא שינוי בתוכן הצילום."}
+              </div>
+            )}
           </div>
         )}
 

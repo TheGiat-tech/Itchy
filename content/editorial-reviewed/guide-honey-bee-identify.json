@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "kind": "seed",
+  "id": "guide-honey-bee-identify",
+  "reviewedAt": "2026-12-18",
+  "draftSha256": "7dab382dbdfe024dd55d07c1862e915d6eb9eebdd1aad059552712e957ccd188",
+  "textReview": {
+    "pass": true,
+    "method": "web-research",
+    "findings": "UMN Extension describes a temporary cluster on a branch before relocation; Israeli Ministry of Environmental Protection guidance prioritizes non-destructive handling and limits pesticide treatment.",
+    "sources": [
+      [
+        "אוניברסיטת מינסוטה – דבורים וצרעות",
+        "https://extension.umn.edu/som/node/16611"
+      ],
+      [
+        "המשרד להגנת הסביבה – טיפול בדבורי דבש",
+        "https://www.gov.il/he/pages/professional_guidelines_for_pesticide?chapterIndex=6"
+      ]
+    ]
+  },
+  "visualReview": {
+    "pass": true,
+    "method": "direct-visual-inspection",
+    "findings": "Compact irregular hanging cluster of many overlapping small amber-brown workers, supported by a tree branch; no exposed wax comb, enclosed hive or human contact. Composition depicts the colony-level clue rather than a diagnostic worker portrait.",
+    "criteria": {
+      "context": true,
+      "naturalScale": true,
+      "plausibleAnatomy": true,
+      "noTextOrWatermark": true,
+      "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Bee_swarm_on_great_maple.JPG",
+        "https://commons.wikimedia.org/wiki/File:Bee_swarm_day2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Apis_mellifera_on_work.jpg"
+      ],
+      "findings": "Compact irregular hanging cluster of many overlapping small amber-brown workers, supported by a tree branch; no exposed wax comb, enclosed hive or human contact. Composition depicts the colony-level clue rather than a diagnostic worker portrait.",
+      "limitations": "Individual wing, leg and antennal counts are not resolvable within a distant living swarm; species cannot be confirmed solely from cluster shape.",
+      "imageSha256": "1d58afb8099982407d328c10054b290b7e262e835542f987162b4b96f02f4f99",
+      "taxon": "Apis mellifera swarm",
+      "scientificReferences": [
+        "https://extension.umn.edu/som/node/16611",
+        "https://www.gov.il/he/pages/professional_guidelines_for_pesticide?chapterIndex=6"
+      ],
+      "observedFeatures": [
+        "Dense pendant cluster of numerous small bees",
+        "Irregular surface formed by overlapping workers",
+        "Dark and amber-brown coloration",
+        "No exposed comb",
+        "Branch provides realistic context"
+      ]
+    }
+  },
+  "image": {
+    "provider": "chatgpt-imagegen",
+    "prompt": "Create an original horizontal editorial photograph showing a living natural Apis mellifera honeybee swarm temporarily clustered on a citrus tree branch in an Israeli residential garden, using actual swarm images strictly for structure and worker photo as morphology reference. Distinct pendant irregular compact dark amber-brown mass of many small individually plausible workers overlapping densely, rough textured surface, no exposed wax honeycomb, no enclosed paper hive or giant insects. Normal 1–1.5 cm bee bodies, dark striped abdomen, tiny folded wings, natural sunlit foliage and paving, branch convincingly supports cluster approx 20–35 cm long. View from safely several meters away, no posing people or interaction, no text or watermarks.",
+    "sha256": "1d58afb8099982407d328c10054b290b7e262e835542f987162b4b96f02f4f99",
+    "path": "/images/articles/generated/guide-honey-bee-identify-1d58afb80999.webp"
+  }
+}

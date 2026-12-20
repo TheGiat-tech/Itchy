@@ -2,8 +2,8 @@
   "schema": 1,
   "kind": "seed",
   "id": "guide-asian-tiger-mosquito-identify",
-  "draftSha256": "083f644cacf1c5f8f183f9a54c9df4feb1b50eaafff2ec1d738e9bed5313ac39",
-  "reviewedAt": "2026-12-17",
+  "draftSha256": "b38f578b80c8f8abfa4736be0d386785f1604b1bfd41b10f1724ee76d2a80519",
+  "reviewedAt": "2026-12-18",
   "textReview": {
     "pass": true,
     "method": "web-research",
@@ -34,19 +34,41 @@
   "visualReview": {
     "pass": true,
     "method": "direct-visual-inspection",
-    "findings": "Two earlier versions rejected for exaggerated size or fly-like insects. Final direct inspection shows a dark small white-marked mosquito on a sunlit balcony table with coffee cup, hand for scale, and potted plants. Contextual illustration, not taxonomic identification; no wound, text or watermark.",
+    "findings": "Compared with downloaded Commons specimen and ECDC description: black body, pale single longitudinal dorsal thorax marking, white-banded jointed legs and paired clear overlapping wings; nearby finger provides approximate scale.",
     "criteria": {
       "context": true,
       "naturalScale": true,
       "plausibleAnatomy": true,
       "noTextOrWatermark": true,
       "originalGeneration": true
+    },
+    "morphology": {
+      "version": 1,
+      "pass": true,
+      "mode": "visible-subject",
+      "imageSha256": "0aef140772bcf7d9a077f8f653413b0841518a7eb3021c31c063d8802076f0c5",
+      "referenceImages": [
+        "https://commons.wikimedia.org/wiki/File:Aedes_Albopictus.jpg"
+      ],
+      "findings": "Compared with downloaded Commons specimen and ECDC description: black body, pale single longitudinal dorsal thorax marking, white-banded jointed legs and paired clear overlapping wings; nearby finger provides approximate scale.",
+      "limitations": "Far-side legs overlap and cannot be counted individually; mouthpart details are unresolved. Generated illustration is not a diagnostic specimen.",
+      "taxon": "Aedes albopictus",
+      "scientificReferences": [
+        "https://www.ecdc.europa.eu/en/disease-vectors/facts/mosquito-factsheets/aedes-albopictus"
+      ],
+      "observedFeatures": [
+        "Black thorax with pale longitudinal stripe",
+        "White bands on black legs",
+        "Paired translucent wings overlap",
+        "Slender proboscis and antennae",
+        "Plausible scale against fingertip"
+      ]
     }
   },
   "image": {
     "provider": "chatgpt-imagegen",
-    "prompt": "Create one photorealistic original 16:9 editorial magazine photograph in an Israeli sunny apartment balcony during daylight, conveying a daytime Asian tiger mosquito encounter. Medium-close environmental framing: a person's relaxed forearm and hand rests on a wooden outdoor table near a coffee cup, with green potted plants, balcony railing and apartment setting recognizable in the softly focused background. One small anatomically plausible Aedes albopictus mosquito perches on the table next to the hand, NOT biting skin. Show the insect at realistic 4–6 mm body length, around one quarter the width of a nearby fingertip, the total leg spread about a fingertip width. The insect has a slender dark body, thin white stripe down its thorax, six long thin legs with pale bands, two delicate translucent narrow wings and a fine proboscis. Show it in believable focus without exaggerating it, no other insects, no wounds, no text or logos. Natural lifestyle documentary photo, calm composition.",
-    "sha256": "e9f7382e8904a1ad92eca7d426b05a17a88249309aa0bd8406dd05cb5f742c43",
-    "path": "/images/articles/generated/guide-asian-tiger-mosquito-identify-e9f7382e8904.webp"
+    "prompt": "Original realistic macro editorial illustration of a small Aedes albopictus mosquito outdoors on a wooden surface near a blurred fingertip, on an ordinary residential patio. Black body with single dorsal white stripe, white banded legs, paired transparent wings and slender antennae, plausible small size. No labels or watermark.",
+    "sha256": "0aef140772bcf7d9a077f8f653413b0841518a7eb3021c31c063d8802076f0c5",
+    "path": "/images/articles/generated/guide-asian-tiger-mosquito-identify-0aef140772bc.webp"
   }
 }
